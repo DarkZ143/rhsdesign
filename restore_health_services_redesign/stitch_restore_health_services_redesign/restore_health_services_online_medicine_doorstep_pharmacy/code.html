@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-primary": "#ffffff",
+          "inverse-surface": "#2a322f",
+          "tertiary-fixed-dim": "#ffb77d",
+          "outline": "#717974",
+          "secondary-fixed": "#6ffbbe",
+          "on-secondary-container": "#00714d",
+          "on-primary-fixed-variant": "#274e3f",
+          "amber-highlight": "#F59E0B",
+          "on-secondary": "#ffffff",
+          "surface-container-high": "#e2eae5",
+          "secondary-fixed-dim": "#4edea3",
+          "surface-variant": "#dce5df",
+          "on-error-container": "#93000a",
+          "primary-fixed-dim": "#a5d0bc",
+          "secondary": "#006c49",
+          "on-primary-container": "#79a28f",
+          "surface-card": "#FFFFFF",
+          "surface-tint": "#3f6656",
+          "primary-container": "#0f382a",
+          "on-tertiary-container": "#e48015",
+          "surface-container-low": "#edf6f0",
+          "surface-container": "#e7f0eb",
+          "primary-fixed": "#c1ecd7",
+          "emerald-deep": "#0A291E",
+          "border-glow": "rgba(16, 185, 129, 0.25)",
+          "background": "#f3fbf6",
+          "on-surface": "#151d1a",
+          "on-tertiary-fixed-variant": "#6e3900",
+          "surface-canvas": "#F8FAF8",
+          "on-secondary-fixed": "#002113",
+          "inverse-on-surface": "#eaf3ee",
+          "error-container": "#ffdad6",
+          "inverse-primary": "#a5d0bc",
+          "on-error": "#ffffff",
+          "on-tertiary": "#ffffff",
+          "on-surface-variant": "#414844",
+          "surface-bright": "#f3fbf6",
+          "tertiary-container": "#4f2700",
+          "outline-variant": "#c1c8c3",
+          "on-secondary-fixed-variant": "#005236",
+          "secondary-container": "#6cf8bb",
+          "primary": "#002217",
+          "gold-light": "#FEF3C7",
+          "error": "#ba1a1a",
+          "on-tertiary-fixed": "#2f1500",
+          "on-primary-fixed": "#002116",
+          "tertiary": "#301600",
+          "tertiary-fixed": "#ffdcc3",
+          "mint-subtle": "#E8F5E9",
+          "on-background": "#151d1a",
+          "surface-dim": "#d3dcd7",
+          "surface-container-lowest": "#ffffff",
+          "surface": "#f3fbf6",
+          "surface-container-highest": "#dce5df",
+          "border-glass": "rgba(15, 56, 42, 0.08)"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-lg": "1.5rem",
+          "space-xs": "0.25rem",
+          "margin-mobile": "1.25rem",
+          "space-xl": "2.5rem",
+          "space-2xl": "4rem",
+          "space-md": "1rem",
+          "gutter": "1.5rem",
+          "margin": "3rem",
+          "gutter-mobile": "1rem",
+          "space-sm": "0.5rem"
+        },
+        "fontFamily": {
+          "display-lg-mobile": [
+            "Plus Jakarta Sans"
+          ],
+          "title-md": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-xl-mobile": [
+            "Plus Jakarta Sans"
+          ],
+          "body-md": [
+            "Plus Jakarta Sans"
+          ],
+          "body-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "label-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-xl": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "label-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "body-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "display-lg": [
+            "Plus Jakarta Sans"
+          ]
+        },
+        "fontSize": {
+          "display-lg-mobile": [
+            "36px",
+            {
+              "lineHeight": "44px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "800"
+            }
+          ],
+          "title-md": [
+            "18px",
+            {
+              "lineHeight": "26px",
+              "letterSpacing": "-0.005em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-xl-mobile": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "body-md": [
+            "15px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-lg": [
+            "18px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "400"
+            }
+          ],
+          "label-lg": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-xl": [
+            "40px",
+            {
+              "lineHeight": "48px",
+              "letterSpacing": "-0.025em",
+              "fontWeight": "700"
+            }
+          ],
+          "headline-sm": [
+            "20px",
+            {
+              "lineHeight": "28px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-sm": [
+            "11px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.06em",
+              "fontWeight": "700"
+            }
+          ],
+          "body-sm": [
+            "13px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg": [
+            "30px",
+            {
+              "lineHeight": "38px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "display-lg": [
+            "56px",
+            {
+              "lineHeight": "64px",
+              "letterSpacing": "-0.03em",
+              "fontWeight": "800"
+            }
+          ]
+        }
+      },
+    },
+  }</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 w-full z-50 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="bg-primary-container text-on-primary font-label-sm text-label-sm py-2 px-6"><div class="max-w-7xl mx-auto flex items-center justify-between"><div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-secondary-fixed animate-pulse"></span><span class="tracking-wide">24/7 Clinical Emergency Hotline: <a class="font-bold underline text-secondary-fixed hover:text-white transition-colors" href="tel:18004195868">1800-419-5868</a>  |  WhatsApp Prescription Desk Active</span></div><div class="hidden md:flex items-center gap-4 text-on-primary-container"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">verified</span>NABH &amp; ISO Verified Network</span></div></div></div><div class="h-20 bg-surface/90 backdrop-blur-xl"><div class="h-full max-w-7xl mx-auto px-6 flex items-center justify-between gap-4"><div class="flex items-center gap-3 shrink-0"><img alt="Image from https://restorehealthservices.in/_next/image?url=%2Flogo2.png&amp;w=640&amp;q=75" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCFoQTAH0OUzZDDKu_FZkfAGQY1-NK5lYuTV27qVXkteUc5c8i6_LiVXEZ6ONGm-6t8LEJoc9E2D6Yc9H6kCC8J9crPIZp1LvycWmJDvZ12K7D5bDQyk0ccnpxFtZtTEhJMvBNKJO_CVfzlN9c9Ph4VqvSC_ESjoGkYP2FTF-auYimWxs2Tn60HC7klTtNWG_WPC1G8zGLuSw7G3E47ft9eUu_RK1RRFDWlTM9qCNaZ"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm tracking-tight text-primary leading-none">Restore Health</span><span class="font-label-sm text-label-sm tracking-wider uppercase text-on-surface-variant font-bold leading-tight">Services</span></div></div><nav class="hidden xl:flex items-center gap-1 text-on-surface-variant font-label-lg text-label-lg" data-active-classes="bg-mint-subtle text-primary font-bold rounded-full px-3 py-1.5"><a class="px-3 py-1.5 text-on-surface-variant hover:text-primary transition-colors" data-path="home" href="#">Home</a><a class="px-3 py-1.5 text-on-surface-variant hover:text-primary transition-colors" data-path="blood-test" href="#">Blood Test</a><a class="px-3 py-1.5 text-on-surface-variant hover:text-primary transition-colors" data-path="hospicash" href="#">Hospicash</a><a aria-current="page" class="transition-colors bg-mint-subtle text-primary font-bold rounded-full px-3 py-1.5" data-path="online-medicine" href="#">Online Medicine</a><a class="px-3 py-1.5 text-on-surface-variant hover:text-primary transition-colors" data-path="doctors" href="#">Doctors</a><a class="px-3 py-1.5 text-on-surface-variant hover:text-primary transition-colors" data-path="accident-cover" href="#">Accident Cover</a><a class="px-3 py-1.5 text-on-surface-variant hover:text-primary transition-colors" data-path="certifications" href="#">Certifications</a><a class="px-3 py-1.5 text-on-surface-variant hover:text-primary transition-colors" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-3 shrink-0"><div class="hidden sm:flex items-center gap-2 bg-mint-subtle px-3 py-1.5 rounded-full"><span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span><span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-secondary">Emergency Triage</span></div><a class="hidden sm:inline-flex px-4 py-2 rounded-full text-primary font-label-lg text-label-lg hover:bg-mint-subtle hover:text-secondary transition-colors" data-path="login" href="#">Login</a><a class="inline-flex items-center justify-center bg-primary-container text-on-primary px-4 py-2 rounded-full font-label-lg text-label-lg hover:bg-primary transition-colors shadow-sm" data-path="order-prescription" href="#">Order Prescription</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-28 bg-surface"><div class="flex flex-col w-full">
+<!-- Top Ambient Glow Field (Contained) -->
+<div class="relative w-full overflow-hidden bg-gradient-to-b from-surface-container-low/60 via-surface to-background pb-12">
+<div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[850px] h-[360px] bg-secondary-fixed/20 rounded-full blur-[110px] pointer-events-none"></div>
+<div class="absolute top-48 right-10 w-[380px] h-[280px] bg-gold-light/40 rounded-full blur-[90px] pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-6 relative z-10">
+<!-- Over-header Micro Badge -->
+<div class="pt-6 pb-4 flex flex-wrap items-center gap-2">
+<span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+          100% GENUINE LICENSED MEDICINES • TEMPERATURE-CONTROLLED COLD CHAIN
+        </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gold-light text-on-tertiary-container font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+          ABHA / HIPAA Compliant Dispensing
+        </span>
+</div>
+<!-- Hero Grid: Editorial Typography + Interactive Visual Preview -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pt-2 pb-10">
+<!-- Left: Copy & Actions (7 Cols) -->
+<div class="lg:col-span-7 flex flex-col gap-6">
+<div class="flex flex-col gap-3">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-widest">Doorstep Pharmacy &amp; Essentials</span>
+<h1 class="font-headline-xl text-headline-xl text-primary font-extrabold tracking-tight leading-tight">
+              Doorstep Pharmacy &amp; Prescription Essentials. <span class="text-secondary">Delivered in Hours.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+              Order certified prescription drugs, chronic disease regimens, and wellness essentials with absolute confidence. Every order verified by licensed clinical pharmacists and delivered in sealed, tamper-evident temperature-monitored packaging.
+            </p>
+</div>
+<!-- Hero Action Buttons -->
+<div class="flex flex-wrap items-center gap-4 pt-1">
+<a class="inline-flex items-center gap-2 px-7 py-4 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-md hover:bg-primary hover:shadow-lg transition-all" href="#prescription-fast-track">
+<span class="material-symbols-outlined text-[20px]">upload_file</span>
+              Upload Prescription Now
+            </a>
+<a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-surface-container-high text-primary font-label-lg text-label-lg hover:bg-surface-variant transition-colors" href="#essentials-catalog">
+<span class="material-symbols-outlined text-[20px]">search</span>
+              Explore Medicine Catalog
+            </a>
+</div>
+<!-- Quick Medicine Search Bar -->
+<div class="bg-surface-container-lowest p-2 rounded-2xl shadow-md flex flex-col sm:flex-row items-center gap-2 max-w-2xl">
+<div class="flex items-center gap-3 px-3 w-full py-1.5">
+<span class="material-symbols-outlined text-secondary text-[22px]">medication</span>
+<input class="w-full bg-transparent font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none" id="medicineQuickSearch" placeholder="Search medicine name, salt e.g. Metformin 500mg, Telmisartan, Montair-LC..." type="text"/>
+</div>
+<button class="shrink-0 px-5 py-2.5 rounded-xl bg-secondary text-on-secondary font-label-lg text-label-lg flex items-center gap-1.5 hover:bg-secondary/90 transition-all" onclick="handleQuickSearch()">
+<span>Search</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+<!-- Popular Category Chips -->
+<div class="flex items-center flex-wrap gap-2 pt-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold uppercase tracking-wide">Popular:</span>
+<button class="px-3 py-1 rounded-full bg-mint-subtle text-primary font-label-sm text-label-sm hover:bg-secondary-fixed transition-colors" onclick="filterCategory('Chronic Care &amp; Diabetes')">Chronic Care &amp; Diabetes</button>
+<button class="px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-variant transition-colors" onclick="filterCategory('Cardiac &amp; Blood Pressure')">Cardiac &amp; Blood Pressure</button>
+<button class="px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-variant transition-colors" onclick="filterCategory('Antibiotics &amp; Acute')">Antibiotics &amp; Acute</button>
+<button class="px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-variant transition-colors" onclick="filterCategory('Vitamins &amp; Immunity')">Vitamins &amp; Immunity</button>
+<button class="px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-variant transition-colors" onclick="filterCategory('Elderly Care')">Elderly Care</button>
+</div>
+</div>
+<!-- Right: Real Image with Glassmorphic Floating Telemetry Badges (5 Cols) -->
+<div class="lg:col-span-5 relative">
+<!-- Main Photographic Frame -->
+<div class="relative rounded-3xl overflow-hidden shadow-xl bg-surface-container-high aspect-[4/3] group">
+<img alt="Licensed clinical pharmacist carefully reviewing temperature controlled sealed medicine packages in clean clinical facility" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy1XYDL_dv5yiNDFOgcNYQi2xLtMaFLZmYihyz3cRjdcna7lvJvDkiPYyRpBP1Gche4apmQj_HufNtFMsCEwQMG3dQpxkNQB15ch8_JV7dLCahI6bKDnivCkOe-Gco0mL5kBTiDLSxzbJFSrnU2SmnBkrzjiZiPOEwHtlT0ACRaRuAmmh-5FTmGzjwuOOmvhVzyg2LWNHBVzwG2CCB3UQXSg0A1U35xhmzN8-7UgI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-primary/20 to-transparent"></div>
+<!-- Floating Badge Top Left: Temperature Telemetry -->
+<div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur-md px-3.5 py-2 rounded-2xl shadow-lg flex items-center gap-2.5 max-w-[280px]">
+<div class="w-8 h-8 rounded-xl bg-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-[18px]">ac_unit</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm font-bold text-primary truncate">Cold-Chain 4.2°C Active</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant leading-tight">Live IoT thermal sensors active</span>
+</div>
+</div>
+<!-- Floating Badge Bottom: Licensed Review -->
+<div class="absolute bottom-4 left-4 right-4 bg-surface-container-lowest/95 backdrop-blur-md p-3.5 rounded-2xl shadow-xl flex items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-mint-subtle flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-[22px]" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Dr. Ananya Sen, B.Pharm</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">Verified Pharmacist • Reg: WB-84910</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold shrink-0">
+                VETTED
+              </span>
+</div>
+</div>
+<!-- Additional Offset Glass Pill -->
+<div class="absolute -bottom-5 -right-3 hidden md:flex items-center gap-2 bg-primary text-on-primary px-4 py-2 rounded-full shadow-lg">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px]">qr_code_scanner</span>
+<span class="font-label-sm text-label-sm">Tamper-Evident QR Barcoded</span>
+</div>
+</div>
+</div>
+<!-- Trust Metrics Strip (4 Column High-Contrast Grid) -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-4">
+<div class="bg-surface-container-lowest p-4 rounded-2xl shadow-sm flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-mint-subtle text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">verified_user</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">100% Genuine</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Accredited pharma sourced</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-2xl shadow-sm flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-mint-subtle text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">bolt</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">2 - 4 Hours</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Metro express dispatch</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-2xl shadow-sm flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-mint-subtle text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">clinical_notes</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">Double-Vetted</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Certified pharmacists only</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-2xl shadow-sm flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-gold-light text-on-tertiary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">4.9 / 5 Rating</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">50,000+ orders fulfilled</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Prescription Fast-Track Upload Card & Banner -->
+<section class="w-full py-12 bg-surface-container-low/70" id="prescription-fast-track">
+<div class="max-w-7xl mx-auto px-6">
+<div class="bg-surface-container-lowest rounded-3xl p-8 lg:p-10 shadow-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<!-- Left Details (5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-mint-subtle text-primary font-label-sm text-label-sm w-fit font-bold">
+<span class="material-symbols-outlined text-[16px] text-secondary">flash_on</span>
+              RAPID Rx DESK
+            </div>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold leading-tight">
+              Fast-Track Prescription Fulfillment
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Skip typing lengthy generic names. Upload your paper prescription, e-prescription slip, or doctor note. Our clinical pharmacists will decipher the dosage and call you within 10 minutes.
+            </p>
+<div class="flex flex-col gap-2.5 pt-2">
+<div class="flex items-center gap-2 text-primary font-label-lg text-label-lg">
+<span class="material-symbols-outlined text-secondary text-[20px]">lock</span>
+                Strictly Confidential • ABHA / HIPAA Certified Safe
+              </div>
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-outline text-[18px]">gavel</span>
+                Valid doctor prescription required for Schedule H &amp; X formulations.
+              </div>
+</div>
+<!-- Direct WhatsApp Hotline Fast Action -->
+<div class="mt-4 p-4 rounded-2xl bg-surface-container-high/60 flex items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Prefer WhatsApp?</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Snap &amp; send directly to pharmacy</span>
+</div>
+</div>
+<a class="px-4 py-2 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm font-bold hover:bg-secondary/90 transition-colors shrink-0" href="https://wa.me/919205456671?text=Hello%20Restore%20Health,%20I%20would%20like%20to%20order%20medicines%20from%20my%20prescription." rel="noopener noreferrer" target="_blank">
+                +91 9205456671
+              </a>
+</div>
+</div>
+<!-- Right Upload Dropzone Interactive Area (7 cols) -->
+<div class="lg:col-span-7 flex flex-col gap-4">
+<div class="relative group bg-surface-container rounded-2xl p-8 flex flex-col items-center justify-center text-center cursor-pointer transition-all hover:bg-mint-subtle/50" id="dropzoneArea">
+<input accept=".jpg,.jpeg,.png,.pdf" class="hidden" id="prescriptionFileInput" onchange="handleFileSelect(event)" type="file"/>
+<div class="w-16 h-16 rounded-full bg-mint-subtle text-secondary flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[32px]">cloud_upload</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold">
+                Drag &amp; Drop Prescription Photo or PDF
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm mt-1">
+                Supports JPG, PNG, PDF up to 15MB. Ensure patient name, doctor registration number, and date are readable.
+              </p>
+<button class="mt-4 px-6 py-2.5 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-sm hover:bg-primary-container transition-all" onclick="document.getElementById('prescriptionFileInput').click()" type="button">
+                Browse Files From Device
+              </button>
+<div class="hidden mt-4 px-4 py-2 rounded-lg bg-surface-container-lowest text-secondary font-label-sm text-label-sm items-center gap-2" id="fileUploadStatus">
+<span class="material-symbols-outlined text-[18px]">task_alt</span>
+<span id="fileNameDisplay">prescription_scan.pdf selected</span>
+</div>
+</div>
+<!-- Upload Meta Quick Inputs -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+<div class="flex items-center gap-2 bg-surface-container px-3.5 py-2.5 rounded-xl">
+<span class="material-symbols-outlined text-outline text-[18px]">phone</span>
+<input class="w-full bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none" id="patientContactPhone" placeholder="Mobile Number for Pharmacist Call" type="tel"/>
+</div>
+<div class="flex items-center gap-2 bg-surface-container px-3.5 py-2.5 rounded-xl">
+<span class="material-symbols-outlined text-outline text-[18px]">pin_drop</span>
+<input class="w-full bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none" id="deliveryPincode" placeholder="Delivery Pincode (e.g. 201301)" type="text"/>
+</div>
+</div>
+<button class="w-full py-3.5 rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg font-bold shadow-md hover:bg-secondary/90 transition-all flex items-center justify-center gap-2" onclick="submitPrescriptionFlow()">
+<span class="material-symbols-outlined text-[20px]">phone_in_talk</span>
+<span>Confirm Upload &amp; Get Call in 10 Mins</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Curated Medicine & Health Packages / Essential Categories -->
+<section class="w-full py-16 bg-surface" id="essentials-catalog">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+<div class="flex flex-col gap-2">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Evidence-Based Essentials • Authentic &amp; Certified</span>
+<h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight">Curated Daily Care &amp; Chronic Regimens</h2>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sourced exclusively through verified pharma supply chains</span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+</div>
+<!-- 4 Rich Glossy Plan / Medicine Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Card 1: Chronic Regimen Pack -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded-full bg-gold-light text-on-tertiary-container font-label-sm text-label-sm font-bold">FLAT 15% OFF</span>
+<span class="material-symbols-outlined text-secondary text-[20px]" title="Temperature Protected">thermostat</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold uppercase tracking-wider">Chronic Care Package</span>
+<h3 class="font-title-md text-title-md text-primary font-bold group-hover:text-secondary transition-colors">
+                Chronic Regimen Pack
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Monthly Diabetes &amp; Hypertension Essentials. Stabilized formulation with sugar strip pack.
+              </p>
+</div>
+<!-- Price Strip -->
+<div class="flex items-baseline gap-2 pt-2">
+<span class="font-headline-sm text-headline-sm text-primary font-extrabold">₹1,240</span>
+<span class="font-body-sm text-body-sm text-outline line-through">₹1,460</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Save ₹220</span>
+</div>
+<!-- Micro feature list -->
+<ul class="flex flex-col gap-2 pt-2 font-body-sm text-body-sm text-on-surface">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>Free Delivery + Pill Organizer Box</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>Batch QR Authenticity Code</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>Pharmacist Refill Scheduling</span>
+</li>
+</ul>
+</div>
+<div class="pt-6">
+<button class="w-full py-3 rounded-full bg-surface-container text-primary font-label-lg text-label-lg font-bold group-hover:bg-primary-container group-hover:text-on-primary transition-all flex items-center justify-center gap-2" onclick="handleAddToCart('Chronic Regimen Pack', 1240)">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<span>Quick Order</span>
+</button>
+</div>
+</div>
+<!-- Card 2: Essential Cardiac Shield -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded-full bg-gold-light text-on-tertiary-container font-label-sm text-label-sm font-bold">FLAT 15% OFF</span>
+<span class="material-symbols-outlined text-secondary text-[20px]" title="Licensed Clinical Dispatch">shield_with_heart</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold uppercase tracking-wider">Cardiovascular</span>
+<h3 class="font-title-md text-title-md text-primary font-bold group-hover:text-secondary transition-colors">
+                Essential Cardiac Shield
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Daily Cardiovascular &amp; Lipid Management essentials prescribed for coronary wellness.
+              </p>
+</div>
+<!-- Price Strip -->
+<div class="flex items-baseline gap-2 pt-2">
+<span class="font-headline-sm text-headline-sm text-primary font-extrabold">₹1,820</span>
+<span class="font-body-sm text-body-sm text-outline line-through">₹2,150</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Save ₹330</span>
+</div>
+<!-- Micro feature list -->
+<ul class="flex flex-col gap-2 pt-2 font-body-sm text-body-sm text-on-surface">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>Licensed Pharmacist Free Tele-Consult</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>Includes Blood Pressure Log Card</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>Cold Chain Delivery Compliant</span>
+</li>
+</ul>
+</div>
+<div class="pt-6">
+<button class="w-full py-3 rounded-full bg-surface-container text-primary font-label-lg text-label-lg font-bold group-hover:bg-primary-container group-hover:text-on-primary transition-all flex items-center justify-center gap-2" onclick="handleAddToCart('Essential Cardiac Shield', 1820)">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<span>Quick Order</span>
+</button>
+</div>
+</div>
+<!-- Card 3: Respiratory & Allergy Care -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded-full bg-mint-subtle text-secondary font-label-sm text-label-sm font-bold">FLAT 12% OFF</span>
+<span class="material-symbols-outlined text-secondary text-[20px]" title="Fast Action">bolt</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold uppercase tracking-wider">Pulmonary Care</span>
+<h3 class="font-title-md text-title-md text-primary font-bold group-hover:text-secondary transition-colors">
+                Respiratory &amp; Allergy Care
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Certified Inhalers, Antihistamines, Nebulizer Ampoules, and Spacers delivered promptly.
+              </p>
+</div>
+<!-- Price Strip -->
+<div class="flex items-baseline gap-2 pt-2">
+<span class="font-headline-sm text-headline-sm text-primary font-extrabold">₹890</span>
+<span class="font-body-sm text-body-sm text-outline line-through">₹1,020</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Save ₹130</span>
+</div>
+<!-- Micro feature list -->
+<ul class="flex flex-col gap-2 pt-2 font-body-sm text-body-sm text-on-surface">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>Express 2-Hour Delivery Available</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>Sterile &amp; Sealed Foil Packaging</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>Dosage Counseling Included</span>
+</li>
+</ul>
+</div>
+<div class="pt-6">
+<button class="w-full py-3 rounded-full bg-surface-container text-primary font-label-lg text-label-lg font-bold group-hover:bg-primary-container group-hover:text-on-primary transition-all flex items-center justify-center gap-2" onclick="handleAddToCart('Respiratory &amp; Allergy Care', 890)">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<span>Quick Order</span>
+</button>
+</div>
+</div>
+<!-- Card 4: Senior Vitality & Bone Health -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded-full bg-gold-light text-on-tertiary-container font-label-sm text-label-sm font-bold">FLAT 18% OFF</span>
+<span class="material-symbols-outlined text-secondary text-[20px]" title="Refill Supported">autorenew</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold uppercase tracking-wider">Geriatric Support</span>
+<h3 class="font-title-md text-title-md text-primary font-bold group-hover:text-secondary transition-colors">
+                Senior Vitality &amp; Bone Health
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                High-absorption Calcium D3, Multivitamins, Glucosamine, and joint health nutrition.
+              </p>
+</div>
+<!-- Price Strip -->
+<div class="flex items-baseline gap-2 pt-2">
+<span class="font-headline-sm text-headline-sm text-primary font-extrabold">₹1,450</span>
+<span class="font-body-sm text-body-sm text-outline line-through">₹1,780</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Save ₹330</span>
+</div>
+<!-- Micro feature list -->
+<ul class="flex flex-col gap-2 pt-2 font-body-sm text-body-sm text-on-surface">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>Monthly Auto-Refill Guarantee</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>No Swallow Difficulty Coated Tablets</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>Verified Direct from Cipla / Sun Pharma</span>
+</li>
+</ul>
+</div>
+<div class="pt-6">
+<button class="w-full py-3 rounded-full bg-surface-container text-primary font-label-lg text-label-lg font-bold group-hover:bg-primary-container group-hover:text-on-primary transition-all flex items-center justify-center gap-2" onclick="handleAddToCart('Senior Vitality &amp; Bone Health', 1450)">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<span>Quick Order</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Autonomous 4-Step Fulfillment Protocol -->
+<section class="w-full py-16 bg-surface-container-low/50">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Clinical Rigor in Motion</span>
+<h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">Autonomous 4-Step Fulfillment Protocol</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+          From prescription deciphering to temperature-controlled bedside delivery, see how our zero-error clinical pipeline works.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Step 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-sm flex flex-col gap-3 relative">
+<div class="flex items-center justify-between">
+<span class="w-9 h-9 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center">01</span>
+<span class="material-symbols-outlined text-secondary text-[24px]">document_scanner</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold pt-2">Upload Prescription</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Snap a clear photo via camera, upload a PDF slip, or send straight to our WhatsApp desk in under 30 seconds.
+          </p>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-sm flex flex-col gap-3 relative">
+<div class="flex items-center justify-between">
+<span class="w-9 h-9 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center">02</span>
+<span class="material-symbols-outlined text-secondary text-[24px]">verified</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold pt-2">Licensed Pharmacist Vetted</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Certified senior pharmacist reviews dosage, contraindications, and verified expiry batches before pack approval.
+          </p>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-sm flex flex-col gap-3 relative">
+<div class="flex items-center justify-between">
+<span class="w-9 h-9 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center">03</span>
+<span class="material-symbols-outlined text-secondary text-[24px]">kitchen</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold pt-2">Cold-Chain Secure Packing</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Packaged in tamper-proof barcoded seals with insulated cold packs for temperature-sensitive drugs (2°C - 8°C).
+          </p>
+</div>
+<!-- Step 4 -->
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-sm flex flex-col gap-3 relative">
+<div class="flex items-center justify-between">
+<span class="w-9 h-9 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center">04</span>
+<span class="material-symbols-outlined text-secondary text-[24px]">home_pin</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold pt-2">Doorstep Handover</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Trained delivery executive verifies recipient identity and delivers right to your room or home with real-time GPS tracking.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Mandatory Statutory Disclosure & Refund Policy Box (Glowing & Distinct) -->
+<section class="w-full py-8 bg-surface">
+<div class="max-w-7xl mx-auto px-6">
+<div class="relative overflow-hidden rounded-3xl bg-gradient-to-r from-primary-container via-primary to-primary-container text-on-primary p-8 md:p-10 shadow-xl">
+<div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-secondary/20 blur-3xl pointer-events-none"></div>
+<div class="absolute -left-20 -top-20 w-80 h-80 rounded-full bg-amber-highlight/10 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-2xl bg-amber-highlight/20 text-gold-light flex items-center justify-center shrink-0 mt-1">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">security_update_warning</span>
+</div>
+<div class="flex flex-col gap-2 max-w-3xl">
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-widest text-secondary-fixed">Statutory Disclosure &amp; Consumer Protection</span>
+<span class="px-2 py-0.5 rounded bg-amber-highlight/30 text-gold-light font-label-sm text-label-sm">Mandatory Protocol</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-primary font-bold">Refund Policy &amp; 7-Day Freelook Guarantee</h3>
+<p class="font-body-md text-body-md text-on-primary-container leading-relaxed">
+                After the service or policy is issued, the applicable amount is transferred to the respective service partner. Therefore, there will be no policy cancellation and no refund after the service/policy has been issued. Freelook period is 7 working days from enrollment.
+              </p>
+</div>
+</div>
+<a class="px-6 py-3 rounded-full bg-surface-container-lowest text-primary font-label-lg text-label-lg font-bold shrink-0 hover:bg-mint-subtle transition-colors shadow-md" data-path="home" href="#">
+            Review Policy Terms
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Key Service Features & Differentiators -->
+<section class="w-full py-16 bg-surface">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Left: Feature Cards Grid (7 cols) -->
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-sm flex flex-col gap-3">
+<div class="w-12 h-12 rounded-2xl bg-mint-subtle text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[26px]">policy</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold">Licensed Pharmacist Vetted</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Zero automated mis-dispensing. Every single strip is audited against prescription dosages and salt allergies.
+            </p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-sm flex flex-col gap-3">
+<div class="w-12 h-12 rounded-2xl bg-mint-subtle text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[26px]">ac_unit</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold">Cold-Chain Temperature Controlled</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Insulin, biologics, and live probiotics stay safely within 2°C - 8°C utilizing medical grade phase packs.
+            </p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-sm flex flex-col gap-3">
+<div class="w-12 h-12 rounded-2xl bg-mint-subtle text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[26px]">verified</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold">100% Authentic &amp; Tamper-Proof</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Direct procurement from certified manufacturers like Sun Pharma, Cipla, and Dr. Reddy's with serial tracing.
+            </p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-sm flex flex-col gap-3">
+<div class="w-12 h-12 rounded-2xl bg-mint-subtle text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[26px]">event_repeat</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold">Monthly Refill Automation</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Never skip a chronic dose. Seamless recurring delivery 3 days before your current monthly supply is exhausted.
+            </p>
+</div>
+</div>
+<!-- Right: Why Choose Restore Narrative (5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-widest">Why Choose Restore Pharmacy?</span>
+<h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight leading-tight">
+              Engineered for Absolute Accuracy and Compassionate Care.
+            </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+              Unlike generic delivery platforms that route orders to unknown street stores, Restore operates clinical dispatch hubs adhering strictly to WHO and Good Distribution Practice (GDP) standards.
+            </p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[24px]">verified_user</span>
+<span class="font-label-lg text-label-lg text-primary font-bold">Institutional Pharmacy License</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Operated under Food &amp; Drugs Control Administration (FDCA) valid licenses with periodic batch lab cross-examinations.
+            </p>
+</div>
+<div>
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-primary-container transition-all" href="tel:18004195868">
+<span class="material-symbols-outlined text-[20px]">call</span>
+              Speak with a Senior Pharmacist Now
+            </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Comparative Matrix: Traditional Chemist vs Restore Pharmacy -->
+<section class="w-full py-16 bg-surface-container-low/40">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Clear Clinical Superiority</span>
+<h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">Traditional Local Chemist vs. Restore Doorstep Pharmacy</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+          Experience the peace of mind that comes with enterprise-grade clinical oversight and verified authentic medicines.
+        </p>
+</div>
+<!-- Comparative Table Container -->
+<div class="overflow-x-auto rounded-3xl shadow-md bg-surface-container-lowest">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container">
+<th class="py-5 px-6 font-title-md text-title-md text-primary font-bold w-1/3">Evaluation Metric</th>
+<th class="py-5 px-6 font-title-md text-title-md text-on-surface-variant font-semibold w-1/3">Traditional Local Chemist</th>
+<th class="py-5 px-6 font-title-md text-title-md text-secondary font-bold w-1/3 bg-mint-subtle/70">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[22px]">verified</span>
+<span>Restore Health Pharmacy</span>
+</div>
+</th>
+</tr>
+</thead>
+<tbody class="divide-y-0">
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="py-4 px-6 font-label-lg text-label-lg text-primary font-bold">
+                Stock Availability
+              </td>
+<td class="py-4 px-6 font-body-sm text-body-sm text-on-surface-variant">
+                Frequent out-of-stock; substitutes sold without doctor consent
+              </td>
+<td class="py-4 px-6 font-body-sm text-body-sm text-primary font-semibold bg-mint-subtle/30">
+                Pan-India multi-hub connected inventory with 99.4% first-pass fill
+              </td>
+</tr>
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="py-4 px-6 font-label-lg text-label-lg text-primary font-bold">
+                Storage &amp; Temperature Control
+              </td>
+<td class="py-4 px-6 font-body-sm text-body-sm text-on-surface-variant">
+                Ambient shelf storage; basic domestic refrigerators vulnerable to blackouts
+              </td>
+<td class="py-4 px-6 font-body-sm text-body-sm text-primary font-semibold bg-mint-subtle/30">
+                IoT-monitored pharmaceutical 2°C - 8°C storage with cold-pack delivery boxes
+              </td>
+</tr>
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="py-4 px-6 font-label-lg text-label-lg text-primary font-bold">
+                Prescription Scrutiny
+              </td>
+<td class="py-4 px-6 font-body-sm text-body-sm text-on-surface-variant">
+                Often skipped or handed by non-pharmacist shop assistants
+              </td>
+<td class="py-4 px-6 font-body-sm text-body-sm text-primary font-semibold bg-mint-subtle/30">
+                Mandatory double verification by licensed B.Pharm / M.Pharm specialists
+              </td>
+</tr>
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="py-4 px-6 font-label-lg text-label-lg text-primary font-bold">
+                Doorstep Delivery Service
+              </td>
+<td class="py-4 px-6 font-body-sm text-body-sm text-on-surface-variant">
+                Limited neighbourhood radius, unreliable schedules, no tracking
+              </td>
+<td class="py-4 px-6 font-body-sm text-body-sm text-primary font-semibold bg-mint-subtle/30">
+                2-4 hour express metro delivery with real-time GPS dispatch telemetry
+              </td>
+</tr>
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="py-4 px-6 font-label-lg text-label-lg text-primary font-bold">
+                Monthly Chronic Refills
+              </td>
+<td class="py-4 px-6 font-body-sm text-body-sm text-on-surface-variant">
+                Manual patient effort each month with high risk of missing doses
+              </td>
+<td class="py-4 px-6 font-body-sm text-body-sm text-primary font-semibold bg-mint-subtle/30">
+                Automated monthly refill protocol with reminder alerts &amp; discounts
+              </td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- Interactive Accordion: Frequently Asked Questions -->
+<section class="w-full py-16 bg-surface">
+<div class="max-w-4xl mx-auto px-6">
+<div class="text-center mb-10">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Patient Inquiries</span>
+<h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">Frequently Asked Questions</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+          Everything you need to know regarding prescription fulfillment, authenticity, and cold-chain standards.
+        </p>
+</div>
+<div class="flex flex-col gap-3.5" id="faqAccordionGroup">
+<!-- FAQ 1 -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm overflow-hidden">
+<button class="w-full p-5 text-left flex items-center justify-between gap-4 font-title-md text-title-md text-primary font-bold hover:text-secondary transition-colors" onclick="toggleAccordion('faq1')">
+<span>Can I buy medicines without a doctor's prescription?</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-200" id="faq1-icon">expand_more</span>
+</button>
+<div class="hidden px-5 pb-5 text-on-surface-variant font-body-md text-body-md leading-relaxed border-t-0" id="faq1-content">
+            Over-the-counter (OTC) supplements, wellness items, and first-aid essentials do not require a prescription. However, in strict accordance with the Drugs and Cosmetics Act of India, Schedule H, H1, and X medicines (such as prescription antibiotics, cardiac regimens, and psychiatric formulations) mandatorily require a verified prescription from a registered medical practitioner. If you do not have one, you can book an instant tele-consultation with one of our certified doctors.
+          </div>
+</div>
+<!-- FAQ 2 -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm overflow-hidden">
+<button class="w-full p-5 text-left flex items-center justify-between gap-4 font-title-md text-title-md text-primary font-bold hover:text-secondary transition-colors" onclick="toggleAccordion('faq2')">
+<span>How do you guarantee that medicines are 100% genuine and authentic?</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-200" id="faq2-icon">expand_more</span>
+</button>
+<div class="hidden px-5 pb-5 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq2-content">
+            Restore Health Services procures all medicinal inventory exclusively from authorized primary distributors and certified pharmaceutical manufacturers (including Sun Pharma, Cipla, Torrent, and Abbott). Every dispatch batch comes stamped with verifiable manufacturing numbers, barcode tracking, and guaranteed non-expired shelf lives.
+          </div>
+</div>
+<!-- FAQ 3 -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm overflow-hidden">
+<button class="w-full p-5 text-left flex items-center justify-between gap-4 font-title-md text-title-md text-primary font-bold hover:text-secondary transition-colors" onclick="toggleAccordion('faq3')">
+<span>How does temperature-sensitive medicine delivery work?</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-200" id="faq3-icon">expand_more</span>
+</button>
+<div class="hidden px-5 pb-5 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq3-content">
+            For cold-chain items like insulin vials, peptide pens, and biologic injections, we employ specialized temperature-controlled delivery cases equipped with frozen eutectic gel packs. These insulated systems maintain internal temperatures strictly between 2°C and 8°C for up to 12 hours during transit.
+          </div>
+</div>
+<!-- FAQ 4 -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm overflow-hidden">
+<button class="w-full p-5 text-left flex items-center justify-between gap-4 font-title-md text-title-md text-primary font-bold hover:text-secondary transition-colors" onclick="toggleAccordion('faq4')">
+<span>What is the delivery turnaround time and coverage?</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-200" id="faq4-icon">expand_more</span>
+</button>
+<div class="hidden px-5 pb-5 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq4-content">
+            In primary Tier-1 metro regions (including Delhi NCR, Mumbai, Bengaluru, and Kolkata), express prescription orders are delivered within 2 to 4 hours. Pan-India pin codes are typically serviced via our priority medical air cargo partners within 24 to 48 hours with door-to-door tracking.
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- High-Impact Urgent Order / WhatsApp Dispatch Banner -->
+<section class="w-full py-12 bg-surface-container-high/60">
+<div class="max-w-7xl mx-auto px-6">
+<div class="bg-primary-container rounded-3xl p-8 md:p-12 text-on-primary flex flex-col lg:flex-row items-center justify-between gap-8 shadow-xl">
+<div class="flex flex-col gap-3 text-center lg:text-left max-w-xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm w-fit mx-auto lg:mx-0 font-bold">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed animate-ping"></span>
+            24/7 CLINICAL TRIAGE DESK
+          </div>
+<h2 class="font-headline-xl text-headline-xl text-on-primary font-bold tracking-tight">
+            Need Urgent Prescription Fulfillment or Chronic Refill?
+          </h2>
+<p class="font-body-md text-body-md text-on-primary-container">
+            Connect immediately with our on-duty clinical pharmacist. We ensure instant verification, substitution checks, and prioritized emergency dispatch.
+          </p>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-4 shrink-0">
+<a class="inline-flex items-center gap-2.5 px-6 py-4 rounded-full bg-surface-container-lowest text-primary font-label-lg text-label-lg font-bold shadow-lg hover:bg-mint-subtle transition-all" href="tel:18004195868">
+<span class="material-symbols-outlined text-secondary text-[22px]">phone_in_talk</span>
+<span>Call 1800-419-5868</span>
+</a>
+<a class="inline-flex items-center gap-2.5 px-6 py-4 rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg font-bold shadow-lg hover:bg-secondary/90 transition-all" href="https://wa.me/919205456671?text=Hello%20Restore%20Health,%20I%20need%20urgent%20medicine%20delivery." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[22px]">chat</span>
+<span>Chat on WhatsApp (+91 9205456671)</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Scripts for Client-Side Micro-Interactions -->
+<script>
+    function handleFileSelect(event) {
+      const files = event.target.files;
+      if (files && files.length > 0) {
+        const file = files[0];
+        const statusBox = document.getElementById('fileUploadStatus');
+        const nameDisplay = document.getElementById('fileNameDisplay');
+        if (statusBox && nameDisplay) {
+          nameDisplay.textContent = file.name + ' (' + (file.size / (1024 * 1024)).toFixed(2) + ' MB)';
+          statusBox.classList.remove('hidden');
+          statusBox.classList.add('flex');
+        }
+      }
+    }
+
+    function submitPrescriptionFlow() {
+      const phoneInput = document.getElementById('patientContactPhone');
+      const pincodeInput = document.getElementById('deliveryPincode');
+      const phone = phoneInput ? phoneInput.value.trim() : '';
+      const pincode = pincodeInput ? pincodeInput.value.trim() : '';
+
+      if (!phone || phone.length < 10) {
+        alert('Please enter a valid 10-digit mobile number so our pharmacist can call you.');
+        if (phoneInput) phoneInput.focus();
+        return;
+      }
+
+      alert('Prescription received! A Restore Health licensed clinical pharmacist will call ' + phone + ' within 10 minutes to verify your order.');
+    }
+
+    function handleQuickSearch() {
+      const input = document.getElementById('medicineQuickSearch');
+      if (input && input.value.trim() !== '') {
+        const query = input.value.trim();
+        alert('Searching certified catalog for: ' + query + '. Redirecting to active inventory match...');
+      } else {
+        alert('Please enter a medicine or salt name (e.g. Metformin, Telmisartan).');
+      }
+    }
+
+    function filterCategory(categoryName) {
+      const input = document.getElementById('medicineQuickSearch');
+      if (input) {
+        input.value = categoryName;
+        input.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }
+
+    function handleAddToCart(packageName, price) {
+      alert(packageName + ' (₹' + price + ') added to your prescription draft cart. Our pharmacist will contact you for dispatch confirmation.');
+    }
+
+    function toggleAccordion(id) {
+      const content = document.getElementById(id + '-content');
+      const icon = document.getElementById(id + '-icon');
+      if (content) {
+        const isHidden = content.classList.contains('hidden');
+        if (isHidden) {
+          content.classList.remove('hidden');
+          if (icon) icon.style.transform = 'rotate(180deg)';
+        } else {
+          content.classList.add('hidden');
+          if (icon) icon.style.transform = 'rotate(0deg)';
+        }
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low text-on-surface py-space-2xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="max-w-7xl mx-auto px-6"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl pb-space-xl"><div class="lg:col-span-2 flex flex-col gap-4"><div class="flex items-center gap-3"><img alt="Image from https://restorehealthservices.in/_next/image?url=%2Flogo2.png&amp;w=640&amp;q=75" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCFoQTAH0OUzZDDKu_FZkfAGQY1-NK5lYuTV27qVXkteUc5c8i6_LiVXEZ6ONGm-6t8LEJoc9E2D6Yc9H6kCC8J9crPIZp1LvycWmJDvZ12K7D5bDQyk0ccnpxFtZtTEhJMvBNKJO_CVfzlN9c9Ph4VqvSC_ESjoGkYP2FTF-auYimWxs2Tn60HC7klTtNWG_WPC1G8zGLuSw7G3E47ft9eUu_RK1RRFDWlTM9qCNaZ"/><span class="font-headline-sm text-headline-sm text-primary font-bold">Restore Health</span></div><p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">RESTORE HEALTH SERVICES (OPC) PRIVATE LIMITED delivers institutional-grade healthcare access, doorstep pharmacy fulfillment, certified lab diagnostics, and 24/7 emergency response across India.</p><div class="flex flex-col gap-2 pt-2"><div class="flex items-center gap-2 font-label-lg text-label-lg text-primary"><span class="material-symbols-outlined text-[18px] text-secondary">phone_in_talk</span><span>Helpline: 1800-419-5868 (24/7 Triage)</span></div><div class="flex items-center gap-2 font-label-lg text-label-lg text-primary"><span class="material-symbols-outlined text-[18px] text-secondary">chat</span><span>WhatsApp: +91 9205456671</span></div></div></div><div class="flex flex-col gap-3"><h4 class="font-title-md text-title-md text-primary font-bold">Clinical Services</h4><ul class="flex flex-col gap-2 font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-primary transition-colors"><a data-path="online-medicine" href="#">Online Medicine Fulfillment</a></li><li class="hover:text-primary transition-colors"><a data-path="blood-test" href="#">Certified Blood Tests</a></li><li class="hover:text-primary transition-colors"><a data-path="hospicash" href="#">Hospicash Protection</a></li><li class="hover:text-primary transition-colors"><a data-path="accident-cover" href="#">Accident Cover Plans</a></li><li class="hover:text-primary transition-colors"><a data-path="doctors" href="#">Doctor Consultations</a></li></ul></div><div class="flex flex-col gap-3"><h4 class="font-title-md text-title-md text-primary font-bold">Quick Links</h4><ul class="flex flex-col gap-2 font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-primary transition-colors"><a data-path="home" href="#">About Organization</a></li><li class="hover:text-primary transition-colors"><a data-path="certifications" href="#">Accreditations &amp; Certs</a></li><li class="hover:text-primary transition-colors"><a data-path="order-prescription" href="#">Order Prescription</a></li><li class="hover:text-primary transition-colors"><a data-path="contact" href="#">Institutional Contact</a></li><li class="hover:text-primary transition-colors"><a data-path="login" href="#">Patient Portal Login</a></li></ul></div><div class="flex flex-col gap-3"><h4 class="font-title-md text-title-md text-primary font-bold">Registered Office</h4><div class="font-body-sm text-body-sm text-on-surface-variant flex flex-col gap-2"><p>Office No. S-204, Second Floor, A-1, Sector 59, Noida, Gautam Buddha Nagar, Uttar Pradesh, 201301</p><p class="pt-2 font-label-sm text-label-sm text-on-surface"><strong class="text-primary">CIN:</strong> U86909UW2026OPC257013<br/><strong class="text-primary">GSTIN:</strong> 09AAQCR1885F1ZU</p></div></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-on-surface-variant"><p>© 2026 Restore Health Services Private Limited. All clinical rights reserved.</p><div class="flex flex-wrap gap-4 font-label-sm text-label-sm"><a class="hover:text-primary transition-colors" data-path="home" href="#">About</a><a class="hover:text-primary transition-colors" data-path="certifications" href="#">Accreditations &amp; Certs</a><a class="hover:text-primary transition-colors" data-path="home" href="#">Privacy Policy</a><a class="hover:text-primary transition-colors" data-path="home" href="#">Terms &amp; Conditions</a><a class="hover:text-primary transition-colors" data-path="home" href="#">Cancellation and Refund Policy</a></div></div></div></footer></body></html>

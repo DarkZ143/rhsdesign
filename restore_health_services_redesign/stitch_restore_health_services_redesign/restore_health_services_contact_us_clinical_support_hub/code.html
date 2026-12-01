@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-fixed": "#002113", "surface-variant": "#dce5df", "on-secondary-fixed-variant": "#005236", "amber-highlight": "#F59E0B", "secondary-fixed": "#6ffbbe", "outline": "#717974", "on-error-container": "#93000a", "secondary-fixed-dim": "#4edea3", "surface-card": "#FFFFFF", "secondary": "#006c49", "surface-container-low": "#edf6f0", "border-glass": "rgba(15, 56, 42, 0.08)", "surface-container": "#e7f0eb", "on-tertiary-fixed-variant": "#6e3900", "on-primary": "#ffffff", "border-glow": "rgba(16, 185, 129, 0.25)", "on-tertiary-fixed": "#2f1500", "primary-fixed-dim": "#a5d0bc", "on-tertiary": "#ffffff", "tertiary-container": "#4f2700", "surface-container-high": "#e2eae5", "mint-subtle": "#E8F5E9", "surface-tint": "#3f6656", "surface-container-lowest": "#ffffff", "error": "#ba1a1a", "error-container": "#ffdad6", "surface-bright": "#f3fbf6", "primary-fixed": "#c1ecd7", "inverse-primary": "#a5d0bc", "on-secondary": "#ffffff", "on-background": "#151d1a", "surface-canvas": "#F8FAF8", "on-primary-fixed": "#002116", "primary-container": "#0f382a", "primary": "#002217", "on-secondary-container": "#00714d", "on-surface-variant": "#414844", "tertiary-fixed": "#ffdcc3", "on-error": "#ffffff", "on-primary-fixed-variant": "#274e3f", "gold-light": "#FEF3C7", "inverse-on-surface": "#eaf3ee", "emerald-deep": "#0A291E", "surface": "#f3fbf6", "tertiary": "#301600", "outline-variant": "#c1c8c3", "on-primary-container": "#79a28f", "tertiary-fixed-dim": "#ffb77d", "surface-dim": "#d3dcd7", "on-surface": "#151d1a", "on-tertiary-container": "#e48015", "secondary-container": "#6cf8bb", "background": "#f3fbf6", "surface-container-highest": "#dce5df", "inverse-surface": "#2a322f" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin": "3rem", "space-lg": "1.5rem", "space-2xl": "4rem", "space-sm": "0.5rem", "gutter": "1.5rem", "space-xl": "2.5rem", "space-xs": "0.25rem", "margin-mobile": "1.25rem", "gutter-mobile": "1rem", "space-md": "1rem" }, "fontFamily": { "display-lg-mobile": [ "Plus Jakarta Sans" ], "body-lg": [ "Plus Jakarta Sans" ], "title-md": [ "Plus Jakarta Sans" ], "display-lg": [ "Plus Jakarta Sans" ], "label-sm": [ "Plus Jakarta Sans" ], "headline-sm": [ "Plus Jakarta Sans" ], "headline-lg": [ "Plus Jakarta Sans" ], "body-sm": [ "Plus Jakarta Sans" ], "label-lg": [ "Plus Jakarta Sans" ], "headline-xl-mobile": [ "Plus Jakarta Sans" ], "body-md": [ "Plus Jakarta Sans" ], "headline-xl": [ "Plus Jakarta Sans" ] }, "fontSize": { "display-lg-mobile": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "title-md": [ "18px", { "lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "600" } ], "display-lg": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800" } ], "label-sm": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "700" } ], "headline-sm": [ "20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "headline-lg": [ "30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "body-sm": [ "13px", { "lineHeight": "20px", "fontWeight": "400" } ], "label-lg": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "headline-xl-mobile": [ "28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "body-md": [ "15px", { "lineHeight": "24px", "fontWeight": "400" } ], "headline-xl": [ "40px", { "lineHeight": "48px", "letterSpacing": "-0.025em", "fontWeight": "700" } ] } } } };</script></head><body class="bg-surface-canvas font-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="w-full bg-emerald-deep text-on-primary py-1.5 px-gutter"><div class="max-w-7xl mx-auto flex items-center justify-between font-label-sm text-label-sm tracking-wide"><div class="flex items-center gap-space-sm"><span class="flex h-2 w-2 relative"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-fixed opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary-fixed"></span></span><span class="text-primary-fixed">24/7 Clinical Emergency Hotline:</span><a class="hover:underline text-on-primary font-bold" href="tel:18004195868">1800-419-5868</a><span class="text-outline-variant hidden sm:inline">|</span><span class="hidden sm:inline text-primary-fixed">WhatsApp Grievance Desk:</span><a class="hidden sm:inline hover:underline text-on-primary font-bold" href="https://wa.me/919205456671" target="_blank">+91 9205456671</a></div><div class="hidden md:flex items-center gap-space-md"><span class="bg-primary-container px-2 py-0.5 rounded text-primary-fixed-dim font-label-sm text-label-sm">MCA &amp; ISO 9001:2015 Certified</span><span class="text-secondary-fixed flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">bolt</span>Average Response Time &lt; 15 Mins</span></div></div></div><div class="h-20 bg-surface/90 backdrop-blur-xl"><div class="max-w-7xl mx-auto h-full px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-shrink-0"><img alt="Restore Health Services Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCKAa3UI8WI8FTj4B1lP3XA34rQoJo0bNutFWGn8gNHdOTthIue3lRtYGT-MQAYJ55tq4mAMFq3KAJaAHgVnfKz2Ey8h1ClxdjsRqv_bZHFeG99CY-50Zl_IzfEz8EA9TzGF80KP2pdYVa255Gb399yqBBdGnPjSwdCnCe8UXjpPxR93syYdafIPd-7My348X884H4twqv2qNZpoD7QR7t-V-OiuUEewf2dBGFAj8_F"/><div class="flex flex-col"><span class="font-label-lg text-label-lg text-primary font-bold tracking-tight leading-tight">Restore Health Services</span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium tracking-normal text-[10px]">(OPC) PVT. LTD.</span></div></div><nav class="hidden xl:flex items-center gap-4 text-center" data-active-classes="bg-mint-subtle text-secondary font-bold px-3 py-1.5 rounded-full"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1.5" data-path="home" href="#">Home</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1.5" data-path="blood-test" href="#">Blood Test</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1.5" data-path="hospicash" href="#">Hospicash</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1.5" data-path="online-medicine" href="#">Online Medicine</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1.5" data-path="doctor-consultation" href="#">Doctor Consultation</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1.5" data-path="accident-cover" href="#">Accident Cover</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1.5" data-path="certifications" href="#">Certifications</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1.5" data-path="cancellation-and-refund-policy" href="#">Canc. &amp; Refund Policy</a><a aria-current="page" class="transition-colors bg-mint-subtle text-secondary font-bold px-3 py-1.5 rounded-full" data-path="contact-us" href="#">Contact Us</a></nav><div class="flex items-center gap-3 flex-shrink-0"><a class="hidden lg:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-gold-light text-tertiary-container hover:bg-gold-light/90 transition-colors font-label-sm text-label-sm" data-path="emergency-triage" href="#"><span class="material-symbols-outlined text-[16px] text-amber-highlight">emergency</span>Emergency Triage 24/7</a><a class="hidden md:inline-block font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors px-2" data-path="login" href="#">Login</a><a class="flex items-center gap-1.5 px-4 py-2 rounded-full bg-primary-container text-on-primary hover:bg-primary transition-colors font-label-lg text-label-lg shadow-sm" data-path="raise-query-complaint" href="#"><span class="material-symbols-outlined text-[16px]">support_agent</span><span class="hidden sm:inline">Raise a Query / Complaint</span><span class="sm:hidden">Query</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-28 bg-surface-canvas"><div class="flex flex-col w-full">
+<!-- Urgent Emergency Sticky Notification Strip -->
+<section class="w-full bg-emerald-deep text-on-primary border-b border-primary-container/40">
+<div class="max-w-7xl mx-auto px-gutter py-2.5 flex flex-col md:flex-row items-center justify-between gap-3 text-center md:text-left">
+<div class="flex items-center gap-2 justify-center">
+<span class="flex h-2.5 w-2.5 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-fixed opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary-fixed"></span>
+</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary-fixed">Clinical Alert Line:</span>
+<span class="font-body-sm text-body-sm text-surface-bright font-medium">Need Immediate Clinical Advice or Urgent Grievance Escalation?</span>
+</div>
+<div class="flex items-center gap-3 flex-wrap justify-center">
+<a class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-container text-secondary-fixed font-label-sm text-label-sm font-bold hover:bg-primary transition-colors shadow-sm" href="tel:18004195868">
+<span class="material-symbols-outlined text-[16px]">call</span>
+          1800-419-5868 (Toll-Free)
+        </a>
+<a class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary text-on-primary font-label-sm text-label-sm font-bold hover:bg-secondary/90 transition-colors shadow-sm" href="https://wa.me/919205456671" target="_blank">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+          WhatsApp +91 9205456671
+        </a>
+</div>
+</div>
+</section>
+<!-- Hero Section & Real-Time Operational Telemetry -->
+<section class="relative w-full bg-surface-canvas overflow-hidden pt-space-xl pb-space-2xl">
+<!-- Ambient organic gradient accents -->
+<div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[720px] h-[340px] bg-secondary-fixed/20 rounded-full blur-3xl pointer-events-none -z-0"></div>
+<div class="absolute top-48 right-0 w-[420px] h-[420px] bg-mint-subtle/80 rounded-full blur-2xl pointer-events-none -z-0"></div>
+<div class="relative z-10 max-w-7xl mx-auto px-gutter">
+<!-- Top Clinical Trust Badge -->
+<div class="flex items-center justify-start mb-space-md">
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-card shadow-sm border border-border-glass">
+<span class="h-2 w-2 rounded-full bg-secondary-fixed-dim"></span>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-secondary">
+            24/7 Dedicated Care Team • 4.9 / 5 Rated Service • 100% Secure &amp; Private
+          </span>
+</div>
+</div>
+<!-- Hero Header & Visual Presentation Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Hero Text & Quick Action CTAs -->
+<div class="lg:col-span-7 flex flex-col space-y-space-md">
+<h1 class="font-headline-xl text-headline-xl lg:text-display-lg font-extrabold text-primary tracking-tight leading-tight">
+            Let's Talk About Your Health. <br/>
+<span class="text-secondary font-bold">Compassionate Care, Always Within Reach.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed max-w-2xl">
+            Have questions about our health plans, diagnostic home collections, pharmacy dispatches, hospicash support, or policy issuance? Our specialized clinical advisory and customer care teams are active round-the-clock across India.
+          </p>
+<!-- Primary Contact CTAs -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-md pt-space-sm">
+<a class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-emerald-deep text-on-primary hover:bg-primary font-label-lg text-label-lg font-bold shadow-md hover:shadow-lg transition-all duration-200" href="https://wa.me/919205456671" target="_blank">
+<span class="material-symbols-outlined text-[20px] text-secondary-fixed">chat</span>
+              Connect on WhatsApp (+91 9205456671)
+            </a>
+<a class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-surface-card text-primary border border-border-glass hover:bg-mint-subtle font-label-lg text-label-lg font-bold shadow-sm transition-all duration-200" href="tel:18004195868">
+<span class="material-symbols-outlined text-[20px] text-secondary">call</span>
+              Call Toll-Free (1800-419-5868)
+            </a>
+</div>
+<!-- Live Operational Telemetry Pill Strip -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-space-md">
+<div class="p-3 bg-surface-card rounded-xl border border-border-glass shadow-sm">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span class="font-label-sm text-label-sm font-bold text-primary">24/7/365</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[11px] mt-0.5">Active Care Desk</p>
+</div>
+<div class="p-3 bg-surface-card rounded-xl border border-border-glass shadow-sm">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[18px]">speed</span>
+<span class="font-label-sm text-label-sm font-bold text-primary">&lt; 15 Mins</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[11px] mt-0.5">Average Turnaround</p>
+</div>
+<div class="p-3 bg-surface-card rounded-xl border border-border-glass shadow-sm">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[18px]">translate</span>
+<span class="font-label-sm text-label-sm font-bold text-primary">Pan-India</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[11px] mt-0.5">Hindi &amp; English</p>
+</div>
+<div class="p-3 bg-surface-card rounded-xl border border-border-glass shadow-sm">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+<span class="font-label-sm text-label-sm font-bold text-primary">100% Encrypted</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[11px] mt-0.5">Customer Privacy</p>
+</div>
+</div>
+</div>
+<!-- Hero Visual Frame with Glassmorphic Floating Badges -->
+<div class="lg:col-span-5 relative mt-space-lg lg:mt-0">
+<div class="relative rounded-3xl overflow-hidden shadow-xl bg-surface-card border border-border-glass">
+<img class="w-full h-[440px] object-cover" data-alt="A professional Indian female healthcare coordinator wearing a headset smiling warmly in an ultra-modern glass healthcare command center with digital medical dashboard monitors, lush indoor plants, clean warm timber desk, and gentle sunlight in deep emerald tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7w6diHxJEKIk-L_76quExR5zwYON6a9oI_aZ6IL8GL-INSAFKnIvlXEhxp0PPml9mpoQ2GbmQSmYpgcyawCp5PAuwG4F9Q_p90w0laqsWcR8F7BG5Iwus1RyqNZH90y-J1zdd5bpte3Jp34HG-02iX0jUIzDyxCxYz502slfngz3_-IHqmXN9Kj8jF-hLj8dG7e7Vn9v_kHWDqyRhPZTkXPiFmzH-8MCk7bhqjNw"/>
+<!-- Ambient Gradient Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-emerald-deep/80 via-transparent to-transparent"></div>
+<!-- Floating Badge Top Right -->
+<div class="absolute top-4 right-4 bg-surface-card/90 backdrop-blur-md px-3.5 py-2 rounded-full border border-border-glass shadow-md flex items-center gap-2">
+<span class="h-2 w-2 rounded-full bg-secondary-fixed animate-pulse"></span>
+<span class="font-label-sm text-label-sm font-bold text-primary">Live Dispatch Triage Active</span>
+</div>
+<!-- Floating Badge Bottom Floating Card -->
+<div class="absolute bottom-4 left-4 right-4 bg-surface-card/95 backdrop-blur-lg p-3.5 rounded-2xl border border-border-glass shadow-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-full bg-mint-subtle flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">support_agent</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg font-bold text-primary leading-tight">Average Call Pickup: 18 Sec</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[12px]">Nodal Escalation SLA: 24–48 Hours</p>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded bg-gold-light text-tertiary font-label-sm text-label-sm font-bold">Tier-1 Support</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Official Direct Contact Channels (Glossy High-Priority Cards) -->
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="mb-space-lg flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Dedicated Gateways</span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-primary tracking-tight mt-1">
+            Official Direct Contact Channels
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+            Choose your dedicated department for swift, specialized healthcare support and policy servicing.
+          </p>
+</div>
+<div class="hidden sm:flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+          Verified Corporate Helplines
+        </div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Card 1: Helpline & Triage -->
+<div class="bg-surface-card rounded-2xl p-space-lg border border-border-glass shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-xl bg-mint-subtle text-secondary flex items-center justify-center mb-space-md group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[26px]">medical_services</span>
+</div>
+<div class="inline-block px-2.5 py-0.5 rounded-full bg-secondary-fixed/20 text-secondary font-label-sm text-label-sm font-bold mb-2">
+              Primary Gateway
+            </div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary mb-2">
+              General Healthcare &amp; Triage Helpline
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md leading-relaxed">
+              For diagnostic home test appointments, teleconsultation schedules, medicine dispatches, and emergency hospitalization navigation.
+            </p>
+<div class="space-y-3 pt-space-xs border-t border-border-glass">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">mail</span>
+<a class="font-body-sm text-body-sm font-semibold text-primary hover:text-secondary truncate" href="mailto:helpline@restorehealthservices.in">
+                  helpline@restorehealthservices.in
+                </a>
+</div>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">call</span>
+<a class="font-body-sm text-body-sm font-semibold text-primary hover:text-secondary" href="tel:+919205456671">
+                  +91 92054 56671
+                </a>
+</div>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">schedule</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+                  Operational: <strong>24/7, 365 Days</strong>
+</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2 mt-space-lg pt-2">
+<a class="py-2.5 px-3 rounded-xl bg-secondary text-on-primary text-center font-label-sm text-label-sm font-bold hover:bg-secondary/90 flex items-center justify-center gap-1.5 shadow-sm" href="https://wa.me/919205456671" target="_blank">
+<span class="material-symbols-outlined text-[16px]">chat</span> Chat
+            </a>
+<a class="py-2.5 px-3 rounded-xl bg-surface-container-high text-primary text-center font-label-sm text-label-sm font-bold hover:bg-surface-variant flex items-center justify-center gap-1.5" href="tel:+919205456671">
+<span class="material-symbols-outlined text-[16px]">call</span> Call Now
+            </a>
+</div>
+</div>
+<!-- Card 2: Policy Issuance & Desk -->
+<div class="bg-surface-card rounded-2xl p-space-lg border border-border-glass shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-xl bg-gold-light text-tertiary flex items-center justify-center mb-space-md group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[26px]">badge</span>
+</div>
+<div class="inline-block px-2.5 py-0.5 rounded-full bg-gold-light text-tertiary font-label-sm text-label-sm font-bold mb-2">
+              Underwriting &amp; Issuance
+            </div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary mb-2">
+              Policy Issuance &amp; Partner Desk
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md leading-relaxed">
+              Certificate generation, member health ID card downloads, policy endorsement requests, and freelook validation inquiries.
+            </p>
+<div class="space-y-3 pt-space-xs border-t border-border-glass">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">mail</span>
+<a class="font-body-sm text-body-sm font-semibold text-primary hover:text-secondary truncate" href="mailto:issuance@restorehealthservices.in">
+                  issuance@restorehealthservices.in
+                </a>
+</div>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">call</span>
+<a class="font-body-sm text-body-sm font-semibold text-primary hover:text-secondary" href="tel:+918448507406">
+                  +91 8448507406
+                </a>
+</div>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">schedule</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+                  Mon – Sat, <strong>9:00 AM – 7:00 PM</strong>
+</span>
+</div>
+</div>
+</div>
+<div class="mt-space-lg pt-2">
+<a class="w-full py-2.5 px-4 rounded-xl bg-primary-container text-on-primary text-center font-label-sm text-label-sm font-bold hover:bg-primary flex items-center justify-center gap-1.5 shadow-sm" href="tel:+918448507406">
+<span class="material-symbols-outlined text-[16px]">call</span> Call Issuance Desk
+            </a>
+</div>
+</div>
+<!-- Card 3: Grievance Redressal & Institutional Escalation -->
+<div class="bg-surface-card rounded-2xl p-space-lg border border-border-glass shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-xl bg-mint-subtle text-secondary flex items-center justify-center mb-space-md group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[26px]">gavel</span>
+</div>
+<div class="inline-block px-2.5 py-0.5 rounded-full bg-mint-subtle text-secondary font-label-sm text-label-sm font-bold mb-2">
+              Official Ombudsman
+            </div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary mb-2">
+              Grievance Redressal &amp; Escalation
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md leading-relaxed">
+              Statutory 7-day freelook reviews, refund claims investigation, formal escalation, and direct regulatory communication.
+            </p>
+<div class="space-y-3 pt-space-xs border-t border-border-glass">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">mail</span>
+<a class="font-body-sm text-body-sm font-semibold text-primary hover:text-secondary truncate" href="mailto:care@restorehealthservices.in">
+                  care@restorehealthservices.in
+                </a>
+</div>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">location_on</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+                  Nodal Officer: Sector 59, Noida Hub
+                </span>
+</div>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">timer</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+                  Guaranteed SLA: <strong>24 – 48 Hours</strong>
+</span>
+</div>
+</div>
+</div>
+<div class="mt-space-lg pt-2">
+<a class="w-full py-2.5 px-4 rounded-xl bg-surface-container text-primary hover:bg-surface-variant text-center font-label-sm text-label-sm font-bold flex items-center justify-center gap-1.5" href="mailto:care@restorehealthservices.in?subject=Formal%20Grievance%20Escalation">
+<span class="material-symbols-outlined text-[16px]">report_problem</span> Lodge Formal Complaint
+            </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Direct Inquiry & Consultation Booking Form -->
+<section class="w-full py-space-2xl bg-surface-canvas relative">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left Column: Form Card -->
+<div class="lg:col-span-7 bg-surface-card rounded-3xl p-space-lg md:p-space-xl border border-border-glass shadow-xl">
+<div class="mb-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Direct Digital Dispatch</span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-primary tracking-tight mt-1">
+              How Can We Assist Your Health Today?
+            </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Fill in your inquiry below. Submitting routes your request straight to our clinical triage coordinators and generates an immediate callback ticket.
+            </p>
+</div>
+<form class="space-y-4" id="contactForm" onsubmit="event.preventDefault(); handleFormSubmit();">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-sm text-label-sm font-bold text-primary mb-1" for="fullName">
+                  Full Name <span class="text-error">*</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[18px]">person</span>
+<input class="w-full pl-10 pr-3.5 py-3 rounded-xl bg-surface-canvas text-on-surface font-body-sm text-body-sm border border-outline-variant focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-colors" id="fullName" placeholder="e.g. Dr. Rajesh Sharma" required="" type="text"/>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm font-bold text-primary mb-1" for="phoneNumber">
+                  Phone Number <span class="text-error">*</span>
+</label>
+<div class="relative">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 font-label-sm text-label-sm font-bold text-on-surface-variant">+91</span>
+<input class="w-full pl-12 pr-3.5 py-3 rounded-xl bg-surface-canvas text-on-surface font-body-sm text-body-sm border border-outline-variant focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-colors" id="phoneNumber" pattern="[0-9]{10}" placeholder="9876543210" required="" type="tel"/>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-sm text-label-sm font-bold text-primary mb-1" for="emailAddress">
+                  Email Address <span class="text-error">*</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[18px]">mail</span>
+<input class="w-full pl-10 pr-3.5 py-3 rounded-xl bg-surface-canvas text-on-surface font-body-sm text-body-sm border border-outline-variant focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-colors" id="emailAddress" placeholder="name@domain.com" required="" type="email"/>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm font-bold text-primary mb-1" for="inquiryCategory">
+                  Inquiry Category <span class="text-error">*</span>
+</label>
+<div class="relative">
+<select class="w-full px-3.5 py-3 rounded-xl bg-surface-canvas text-on-surface font-body-sm text-body-sm border border-outline-variant focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-colors appearance-none" id="inquiryCategory" required="">
+<option disabled="" selected="" value="">Select department / service</option>
+<option value="General Health Inquiry">General Health Inquiry</option>
+<option value="Diagnostic Blood Test">Diagnostic Blood Test (Home Collection)</option>
+<option value="Hospicash Protection Claim">Hospicash Claim / Status Tracking</option>
+<option value="Online Doctor Consultation">Online Doctor Consultation</option>
+<option value="Doorstep Medicine Delivery">Doorstep Medicine Delivery</option>
+<option value="Policy Cancellation / Freelook">Policy Cancellation / 7-Day Freelook</option>
+<option value="Corporate / Group Health">Corporate / Enterprise Health Plan</option>
+</select>
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm font-bold text-primary mb-1" for="userMessage">
+                Your Health Message or Policy Details <span class="text-error">*</span>
+</label>
+<textarea class="w-full p-3.5 rounded-xl bg-surface-canvas text-on-surface font-body-sm text-body-sm border border-outline-variant focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-colors" id="userMessage" placeholder="Describe your question, prescription details, preferred sample pickup time, or policy ID..." required="" rows="4"></textarea>
+</div>
+<div class="flex items-start gap-2.5 pt-1">
+<input class="mt-1 h-4 w-4 rounded border-outline-variant text-secondary focus:ring-secondary cursor-pointer" id="privacyConsent" required="" type="checkbox"/>
+<label class="font-body-sm text-body-sm text-on-surface-variant leading-tight cursor-pointer" for="privacyConsent">
+                I agree to receive health updates, appointment confirmations, and clinical support via WhatsApp and Email in compliance with Restore Health Privacy Policy.
+              </label>
+</div>
+<div class="pt-2">
+<button class="w-full py-4 px-6 rounded-full bg-emerald-deep text-on-primary hover:bg-primary font-label-lg text-label-lg font-bold shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2" id="submitBtn" type="submit">
+<span class="material-symbols-outlined text-[20px] text-secondary-fixed">send</span>
+<span>Submit Direct Message &amp; Get Call Back</span>
+</button>
+<p class="font-body-sm text-body-sm text-center text-on-surface-variant text-[12px] mt-2 flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-secondary text-[16px]">bolt</span>
+                Average phone callback within 10 minutes during active hours
+              </p>
+</div>
+</form>
+<!-- Form Success State Overlay -->
+<div class="hidden mt-4 p-4 rounded-2xl bg-mint-subtle text-primary border border-secondary/20 flex items-start gap-3" id="formSuccessMessage">
+<span class="material-symbols-outlined text-secondary text-[24px]">task_alt</span>
+<div>
+<p class="font-label-lg text-label-lg font-bold">Query Logged Successfully!</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">A case token has been generated. A healthcare coordinator will contact your registered phone number shortly.</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Institutional Features & Value Pillars -->
+<div class="lg:col-span-5 flex flex-col space-y-4">
+<div class="p- space-lg bg-surface-card rounded-3xl p-6 border border-border-glass shadow-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">The Restore Standard</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary tracking-tight mt-1 mb-4">
+              Why Patients Rely on Restore Health Support
+            </h3>
+<div class="space-y-4">
+<div class="flex items-start gap-3.5">
+<div class="w-10 h-10 rounded-full bg-mint-subtle text-secondary flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">person_heart</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-primary">Direct Access to Medical Advisors</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                    Speak directly with trained clinical coordinators and pharmacists, bypassing generic automated answering loops.
+                  </p>
+</div>
+</div>
+<div class="flex items-start gap-3.5">
+<div class="w-10 h-10 rounded-full bg-mint-subtle text-secondary flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">timer</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-primary">Rapid 15-Minute Turnaround</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                    Dedicated ticket queues ensure diagnostic inquiries, prescription reviews, and emergency requests are prioritized immediately.
+                  </p>
+</div>
+</div>
+<div class="flex items-start gap-3.5">
+<div class="w-10 h-10 rounded-full bg-mint-subtle text-secondary flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">shield</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-primary">Strictly Secure &amp; Confidential</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                    All lab orders, teleconsult records, and medical files adhere to ABHA digital standards and Indian patient data compliance.
+                  </p>
+</div>
+</div>
+<div class="flex items-start gap-3.5">
+<div class="w-10 h-10 rounded-full bg-mint-subtle text-secondary flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">hub</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-primary">Pan-India Diagnostic Network</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                    Integrated with certified pathology laboratories and logistics fleets across Delhi NCR, Mumbai, Bengaluru, and 80+ tier-2 cities.
+                  </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick WhatsApp Connect Micro-Card -->
+<div class="p-6 bg-gradient-to-br from-emerald-deep to-primary rounded-3xl text-on-primary shadow-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed/20 text-secondary-fixed font-label-sm text-label-sm font-bold">
+                  Instant Messaging
+                </span>
+<span class="material-symbols-outlined text-secondary-fixed text-[24px]">forum</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm font-bold text-on-primary">Prefer WhatsApp Assistance?</h4>
+<p class="font-body-sm text-body-sm text-primary-fixed leading-relaxed mt-1">
+                Upload your doctor's prescription, request home blood draw slots, or query your active Hospicash status in seconds.
+              </p>
+</div>
+<a class="mt-4 w-full py-3 px-4 rounded-full bg-secondary text-on-primary font-label-lg text-label-lg font-bold text-center hover:bg-secondary/90 transition-colors shadow-sm flex items-center justify-center gap-2" href="https://wa.me/919205456671" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+              Chat Directly on +91 9205456671
+            </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Registered Corporate Office & Physical Location Card -->
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="bg-surface-card rounded-3xl p-space-lg md:p-space-xl border border-border-glass shadow-lg">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Corporate Details & Legal Registrations -->
+<div class="lg:col-span-7 space-y-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-[16px] text-secondary">domain</span>
+              Corporate Headquarters
+            </div>
+<h2 class="font-headline-lg text-headline-lg font-bold text-primary tracking-tight">
+              Restore Health Services (OPC) Private Limited
+            </h2>
+<div class="space-y-3 pt-2">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">location_on</span>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-primary">Registered Office</h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                    Office No. S-204, Second Floor, A-1, Sector 59, Noida, Gautam Buddha Nagar, Uttar Pradesh — 201301
+                  </p>
+<p class="font-label-sm text-label-sm text-secondary font-bold mt-1">
+                    Landmark: 500 Meters from Noida Sector 59 Metro Station (Blue Line)
+                  </p>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3 border-t border-border-glass">
+<div class="p-3 bg-surface-canvas rounded-xl border border-border-glass">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Corporate Identity (CIN)</span>
+<p class="font-label-lg text-label-lg font-bold text-primary">U86909UW2026OPC257013</p>
+</div>
+<div class="p-3 bg-surface-canvas rounded-xl border border-border-glass">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">GSTIN Registration</span>
+<p class="font-label-lg text-label-lg font-bold text-primary">09AAQCR1885F1ZU</p>
+</div>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">calendar_clock</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+                  Visiting &amp; Institutional Liaison Hours: <strong>Monday to Friday, 10:00 AM – 5:00 PM IST</strong> (By prior appointment)
+                </span>
+</div>
+</div>
+</div>
+<!-- Interactive Corporate Map Visual -->
+<div class="lg:col-span-5">
+<div class="relative rounded-2xl overflow-hidden shadow-md border border-border-glass">
+<div class="w-full h-72 bg-cover bg-center" data-location="Sector 59, Noida, Uttar Pradesh, India" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCG0gbQRyfDr_WYpNIddn39HCsbbU1MBJSRsSqbYq9dn78IhvBWqbD-K3sN3hLH92LN9Ej_OKlmw-qUV3YkDtIt2FksIV6_ujCxuREiWq0P7Gu4i6V545Hq-eOMRq66U9kRVutFN-ba4gVOF3AOMsoXe0iuAsSZqE32HXiE5KbEf50QSPmb8nlDWF3mG9tumAuTWFKTYDIjuYcKtUzllVbSVrAmFKJyuw7946Z6FZA')"></div>
+<!-- Direction Overlay Badge -->
+<div class="absolute bottom-3 left-3 right-3 bg-surface-card/95 backdrop-blur-md p-3 rounded-xl border border-border-glass flex items-center justify-between">
+<div>
+<p class="font-label-sm text-label-sm font-bold text-primary">Noida Operational Centre</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[11px]">Sector 59 Metro Hub (Blue Line)</p>
+</div>
+<a class="px-3 py-1.5 rounded-lg bg-emerald-deep text-on-primary font-label-sm text-label-sm font-bold hover:bg-primary flex items-center gap-1" href="https://maps.google.com/?q=Sector+59+Noida" target="_blank">
+<span class="material-symbols-outlined text-[14px]">directions</span> Navigate
+                </a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Statutory Disclosure & 7-Day Freelook Guarantee Banner -->
+<section class="w-full py-space-md bg-mint-subtle/70 border-y border-secondary-fixed-dim/30">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="flex flex-col md:flex-row items-start md:items-center gap-space-md p-space-md rounded-2xl bg-surface-card border border-border-glass shadow-sm">
+<div class="w-12 h-12 rounded-xl bg-gold-light text-tertiary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[28px] text-amber-highlight">gavel</span>
+</div>
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<h4 class="font-label-lg text-label-lg font-bold text-primary">Statutory Disclosure &amp; 7-Day Freelook Guarantee</h4>
+<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-mint-subtle text-secondary uppercase">Compliance Notice</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            After the policy or service enrollment is issued and active, the applicable amount is transferred to the respective service partner. Therefore, there will be no policy cancellation and no refund after the service/policy has been issued. The official freelook evaluation period spans 7 working days from the date of enrollment. Once this period elapses, the policy premium is non-refundable and cannot be revoked.
+          </p>
+</div>
+<div class="flex-shrink-0 self-stretch md:self-center flex items-center">
+<a class="w-full md:w-auto px-4 py-2 rounded-xl bg-surface-container text-primary font-label-sm text-label-sm font-bold hover:bg-surface-variant transition-colors text-center whitespace-nowrap" data-path="cancellation-and-refund-policy" href="#">
+            Read Policy Terms
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Frequently Asked Questions (FAQ) Accordion Section -->
+<section class="w-full py-space-2xl bg-surface-canvas">
+<div class="max-w-4xl mx-auto px-gutter">
+<div class="text-center mb-space-xl">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Frequently Asked Questions</span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-primary tracking-tight mt-1">
+          Everything You Need to Know About Contact &amp; Grievance
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-xl mx-auto">
+          Clear answers regarding turnaround speeds, instant WhatsApp booking, claims servicing, and cancellation protocols.
+        </p>
+</div>
+<div class="space-y-3" id="faqAccordionGroup">
+<!-- Item 1 -->
+<div class="bg-surface-card rounded-2xl border border-border-glass shadow-sm overflow-hidden transition-colors">
+<button class="w-full p-space-md text-left flex items-center justify-between gap-4 font-headline-sm text-headline-sm text-primary font-bold hover:text-secondary focus:outline-none" onclick="toggleFaq('faq1')" type="button">
+<span>How quickly will an advisor connect with me after submitting the contact form?</span>
+<span class="material-symbols-outlined text-outline text-[22px] transition-transform duration-200" id="faq1-icon">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md pt-0 font-body-md text-body-md text-on-surface-variant leading-relaxed border-t border-border-glass/40" id="faq1-content">
+            During standard hours (8:00 AM to 10:00 PM IST), our dedicated healthcare triage desk initiates callbacks within an average of 10 to 15 minutes. For submissions during late-night hours, our 24/7 on-call trauma coordinator handles urgent queries, while routine inquiries receive priority queue status at 8:00 AM.
+          </div>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-card rounded-2xl border border-border-glass shadow-sm overflow-hidden transition-colors">
+<button class="w-full p-space-md text-left flex items-center justify-between gap-4 font-headline-sm text-headline-sm text-primary font-bold hover:text-secondary focus:outline-none" onclick="toggleFaq('faq2')" type="button">
+<span>Can I book blood tests or order medicines directly over WhatsApp?</span>
+<span class="material-symbols-outlined text-outline text-[22px] transition-transform duration-200" id="faq2-icon">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md pt-0 font-body-md text-body-md text-on-surface-variant leading-relaxed border-t border-border-glass/40" id="faq2-content">
+            Yes, absolutely. Our WhatsApp concierge (+91 9205456671) is fully integrated with our dispatch network. You can send a photo of your doctor's prescription or tell us which diagnostic panel you need. A coordinator verifies the prescription, shares booking slots, and confirms home collection or pharmacy dispatch right in the chat.
+          </div>
+</div>
+<!-- Item 3 -->
+<div class="bg-surface-card rounded-2xl border border-border-glass shadow-sm overflow-hidden transition-colors">
+<button class="w-full p-space-md text-left flex items-center justify-between gap-4 font-headline-sm text-headline-sm text-primary font-bold hover:text-secondary focus:outline-none" onclick="toggleFaq('faq3')" type="button">
+<span>Whom should I contact if I have a question about policy issuance or certificates?</span>
+<span class="material-symbols-outlined text-outline text-[22px] transition-transform duration-200" id="faq3-icon">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md pt-0 font-body-md text-body-md text-on-surface-variant leading-relaxed border-t border-border-glass/40" id="faq3-content">
+            Please direct all policy document, member ID card, endorsement, or underwriting questions directly to our Issuance Desk via email at <strong class="text-primary">issuance@restorehealthservices.in</strong> or phone at <strong class="text-primary">+91 8448507406</strong> (Monday to Saturday, 9:00 AM to 7:00 PM).
+          </div>
+</div>
+<!-- Item 4 -->
+<div class="bg-surface-card rounded-2xl border border-border-glass shadow-sm overflow-hidden transition-colors">
+<button class="w-full p-space-md text-left flex items-center justify-between gap-4 font-headline-sm text-headline-sm text-primary font-bold hover:text-secondary focus:outline-none" onclick="toggleFaq('faq4')" type="button">
+<span>How do I initiate a query under the 7-day freelook cancellation window?</span>
+<span class="material-symbols-outlined text-outline text-[22px] transition-transform duration-200" id="faq4-icon">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md pt-0 font-body-md text-body-md text-on-surface-variant leading-relaxed border-t border-border-glass/40" id="faq4-content">
+            To exercise your statutory 7-day freelook review, you must send an email to <strong class="text-primary">care@restorehealthservices.in</strong> within 7 working days from your initial date of enrollment, clearly citing your Policy/Enrollment Number and reason. The Grievance Desk processes compliant requests strictly within our audited 24–48 hour regulatory SLA.
+          </div>
+</div>
+<!-- Item 5 -->
+<div class="bg-surface-card rounded-2xl border border-border-glass shadow-sm overflow-hidden transition-colors">
+<button class="w-full p-space-md text-left flex items-center justify-between gap-4 font-headline-sm text-headline-sm text-primary font-bold hover:text-secondary focus:outline-none" onclick="toggleFaq('faq5')" type="button">
+<span>Is 24/7 emergency trauma assistance available through the helpline?</span>
+<span class="material-symbols-outlined text-outline text-[22px] transition-transform duration-200" id="faq5-icon">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md pt-0 font-body-md text-body-md text-on-surface-variant leading-relaxed border-t border-border-glass/40" id="faq5-content">
+            Yes. Our toll-free emergency hotline at <strong class="text-primary">1800-419-5868</strong> operates continuously 24 hours a day, 7 days a week, 365 days a year. Our clinical triage managers assist with immediate ambulance routing, admission desk clearances, and hospicash intimation.
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive JavaScript -->
+<script>
+    function toggleFaq(id) {
+      const content = document.getElementById(id + '-content');
+      const icon = document.getElementById(id + '-icon');
+      if (content.classList.contains('hidden')) {
+        content.classList.remove('hidden');
+        icon.classList.add('rotate-180');
+      } else {
+        content.classList.add('hidden');
+        icon.classList.remove('rotate-180');
+      }
+    }
+
+    function handleFormSubmit() {
+      const btn = document.getElementById('submitBtn');
+      const msg = document.getElementById('formSuccessMessage');
+      
+      btn.disabled = true;
+      btn.innerHTML = '<span class="material-symbols-outlined animate-spin text-[20px]">refresh</span> Transmitting Request...';
+      
+      setTimeout(() => {
+        btn.innerHTML = '<span class="material-symbols-outlined text-[20px]">check</span> Message Transmitted';
+        btn.classList.remove('bg-emerald-deep');
+        btn.classList.add('bg-secondary');
+        msg.classList.remove('hidden');
+        document.getElementById('contactForm').reset();
+      }, 1000);
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container text-on-surface-variant mt-space-2xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="bg-mint-subtle py-4 px-gutter"><div class="max-w-7xl mx-auto flex items-center gap-space-sm font-body-sm text-body-sm text-primary"><span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0">verified_user</span><p class="font-medium leading-relaxed"><strong class="font-bold">Statutory Notice &amp; 7-Day Freelook Period:</strong> All memberships carry an unconditional 7-day freelook cancellation &amp; full refund window from policy inception. Services compliant with clinical safety norms and digital grievance protocols under Indian healthcare regulations.</p></div></div><div class="max-w-7xl mx-auto px-gutter py-space-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter"><div class="space-y-space-sm"><div class="flex items-center gap-space-sm"><img alt="Restore Health Services Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCKAa3UI8WI8FTj4B1lP3XA34rQoJo0bNutFWGn8gNHdOTthIue3lRtYGT-MQAYJ55tq4mAMFq3KAJaAHgVnfKz2Ey8h1ClxdjsRqv_bZHFeG99CY-50Zl_IzfEz8EA9TzGF80KP2pdYVa255Gb399yqBBdGnPjSwdCnCe8UXjpPxR93syYdafIPd-7My348X884H4twqv2qNZpoD7QR7t-V-OiuUEewf2dBGFAj8_F"/><span class="font-headline-sm text-headline-sm text-primary font-bold">Restore Health</span></div><p class="font-body-sm text-body-sm leading-relaxed text-on-surface-variant">Pioneering responsive clinical triage, emergency hospitalization assistance, and transparent digital health governance across India.</p><div class="pt-space-xs font-label-sm text-label-sm space-y-1 text-on-surface-variant"><p><span class="font-bold text-on-surface">CIN:</span> U86909UW2026OPC257013</p><p><span class="font-bold text-on-surface">GSTIN:</span> 09AAQCR1885F1ZU</p></div></div><div class="space-y-space-sm"><h4 class="font-label-lg text-label-lg font-bold text-on-surface uppercase tracking-wider">Registered Office</h4><div class="flex items-start gap-2 font-body-sm text-body-sm"><span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">location_on</span><p class="leading-relaxed">Office No. S-204, Second Floor, A-1, Sector 59, Noida, Gautam Buddha Nagar, Uttar Pradesh 201301</p></div><div class="pt-2 flex items-center gap-2 font-body-sm text-body-sm"><span class="material-symbols-outlined text-secondary text-[18px]">schedule</span><span>Emergency Support: 24 Hours / 7 Days</span></div></div><div class="space-y-space-sm"><h4 class="font-label-lg text-label-lg font-bold text-on-surface uppercase tracking-wider">Emergency &amp; Support</h4><ul class="space-y-2 font-body-sm text-body-sm"><li><a class="flex items-center gap-2 text-primary font-bold hover:underline" href="tel:18004195868"><span class="material-symbols-outlined text-secondary text-[18px]">call</span>1800-419-5868 (Toll-Free)</a></li><li><a class="flex items-center gap-2 hover:text-on-surface" href="https://wa.me/919205456671" target="_blank"><span class="material-symbols-outlined text-secondary text-[18px]">chat</span>WhatsApp: +91 9205456671</a></li><li><a class="flex items-center gap-2 hover:text-on-surface" href="mailto:care@restorehealthservices.in"><span class="material-symbols-outlined text-secondary text-[18px]">mail</span>care@restorehealthservices.in</a></li><li><a class="flex items-center gap-2 hover:text-on-surface" href="mailto:helpline@restorehealthservices.in"><span class="material-symbols-outlined text-secondary text-[18px]">contact_support</span>helpline@restorehealthservices.in</a></li><li><a class="flex items-center gap-2 hover:text-on-surface" href="mailto:issuance@restorehealthservices.in"><span class="material-symbols-outlined text-secondary text-[18px]">assignment</span>issuance@restorehealthservices.in</a></li></ul></div><div class="space-y-space-sm"><h4 class="font-label-lg text-label-lg font-bold text-on-surface uppercase tracking-wider">Quick Navigation</h4><ul class="space-y-2 font-body-sm text-body-sm"><li><a class="hover:text-primary transition-colors" data-path="blood-test" href="#">Diagnostic Blood Tests</a></li><li><a class="hover:text-primary transition-colors" data-path="hospicash" href="#">Hospicash Insurance Plans</a></li><li><a class="hover:text-primary transition-colors" data-path="online-medicine" href="#">E-Pharmacy &amp; Prescriptions</a></li><li><a class="hover:text-primary transition-colors" data-path="accident-cover" href="#">Accident Protection Cover</a></li><li><a class="hover:text-primary transition-colors" data-path="certifications" href="#">Clinical Accreditation &amp; Audits</a></li><li><a class="hover:text-primary transition-colors font-medium text-secondary" data-path="cancellation-and-refund-policy" href="#">Cancellation &amp; Refund Terms</a></li></ul></div></div><div class="bg-surface-container-high py-space-sm px-gutter"><div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-on-surface-variant"><p>© 2026 Restore Health Services (OPC) Pvt. Ltd. All rights reserved.</p><div class="flex items-center gap-space-md font-label-sm text-label-sm"><a class="hover:underline" data-path="cancellation-and-refund-policy" href="#">Refund Protocol</a><span>•</span><a class="hover:underline" data-path="contact-us" href="#">Grievance Redressal</a></div></div></div></footer></body></html>

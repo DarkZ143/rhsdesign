@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "primary-fixed-dim": "#a5d0bc",
+        "secondary-fixed": "#6ffbbe",
+        "emerald-deep": "#0A291E",
+        "tertiary": "#301600",
+        "gold-light": "#FEF3C7",
+        "on-primary-container": "#79a28f",
+        "surface": "#f3fbf6",
+        "surface-container-lowest": "#ffffff",
+        "on-error": "#ffffff",
+        "surface-dim": "#d3dcd7",
+        "error-container": "#ffdad6",
+        "primary-fixed": "#c1ecd7",
+        "on-primary-fixed": "#002116",
+        "outline-variant": "#c1c8c3",
+        "inverse-primary": "#a5d0bc",
+        "tertiary-container": "#4f2700",
+        "tertiary-fixed-dim": "#ffb77d",
+        "primary-container": "#0f382a",
+        "on-tertiary": "#ffffff",
+        "surface-canvas": "#F8FAF8",
+        "on-surface": "#151d1a",
+        "on-secondary-fixed-variant": "#005236",
+        "on-tertiary-container": "#e48015",
+        "on-tertiary-fixed-variant": "#6e3900",
+        "on-secondary-container": "#00714d",
+        "surface-container-high": "#e2eae5",
+        "surface-container-low": "#edf6f0",
+        "mint-subtle": "#E8F5E9",
+        "on-error-container": "#93000a",
+        "border-glass": "rgba(15, 56, 42, 0.08)",
+        "primary": "#002217",
+        "on-primary": "#ffffff",
+        "on-surface-variant": "#414844",
+        "background": "#f3fbf6",
+        "tertiary-fixed": "#ffdcc3",
+        "on-secondary": "#ffffff",
+        "surface-tint": "#3f6656",
+        "on-primary-fixed-variant": "#274e3f",
+        "outline": "#717974",
+        "border-glow": "rgba(16, 185, 129, 0.25)",
+        "secondary": "#006c49",
+        "surface-container": "#e7f0eb",
+        "surface-container-highest": "#dce5df",
+        "surface-card": "#FFFFFF",
+        "surface-variant": "#dce5df",
+        "amber-highlight": "#F59E0B",
+        "secondary-container": "#6cf8bb",
+        "on-tertiary-fixed": "#2f1500",
+        "surface-bright": "#f3fbf6",
+        "secondary-fixed-dim": "#4edea3",
+        "inverse-on-surface": "#eaf3ee",
+        "inverse-surface": "#2a322f",
+        "error": "#ba1a1a",
+        "on-secondary-fixed": "#002113",
+        "on-background": "#151d1a"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
+      },
+      "spacing": {
+        "space-xs": "0.25rem",
+        "space-sm": "0.5rem",
+        "gutter": "1.5rem",
+        "space-xl": "2.5rem",
+        "space-lg": "1.5rem",
+        "gutter-mobile": "1rem",
+        "margin-mobile": "1.25rem",
+        "margin": "3rem",
+        "space-2xl": "4rem",
+        "space-md": "1rem"
+      },
+      "fontFamily": {
+        "body-sm": ["Plus Jakarta Sans"],
+        "display-lg": ["Plus Jakarta Sans"],
+        "label-sm": ["Plus Jakarta Sans"],
+        "display-lg-mobile": ["Plus Jakarta Sans"],
+        "headline-xl": ["Plus Jakarta Sans"],
+        "headline-xl-mobile": ["Plus Jakarta Sans"],
+        "label-lg": ["Plus Jakarta Sans"],
+        "headline-lg": ["Plus Jakarta Sans"],
+        "body-lg": ["Plus Jakarta Sans"],
+        "headline-sm": ["Plus Jakarta Sans"],
+        "body-md": ["Plus Jakarta Sans"],
+        "title-md": ["Plus Jakarta Sans"]
+      },
+      "fontSize": {
+        "body-sm": ["13px", {"lineHeight": "20px", "fontWeight": "400"}],
+        "display-lg": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+        "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "700"}],
+        "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+        "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.025em", "fontWeight": "700"}],
+        "headline-xl-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+        "headline-lg": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+        "headline-sm": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+        "body-md": ["15px", {"lineHeight": "24px", "fontWeight": "400"}],
+        "title-md": ["18px", {"lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "600"}]
+      }
+    }
+  }
+}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><div class="fixed top-0 left-0 w-full z-50"><div class="bg-primary-container text-on-primary font-label-sm text-label-sm uppercase tracking-wider py-1.5 px-4 shadow-sm"><div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-1 text-center md:text-left"><span>Official Compliance &amp; Verification Desk: 1800-419-5868 | WhatsApp Grievance Cell: +91 9205456671 | MCA &amp; ISO 9001:2015 Certified | 7-Day Freelook Guaranteed</span><span class="hidden lg:inline-flex items-center gap-1.5 text-on-primary-container"><span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed animate-pulse"></span>Real-Time Clinical Telemetry Operational</span></div></div><header class="w-full bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] border-b border-border-glass"><div class="h-20 max-w-7xl mx-auto px-4 lg:px-8 flex items-center justify-between gap-3"><a class="flex items-center gap-2.5 shrink-0" data-path="home" href="#"><img alt="Restore Health Services Logo" class="h-9 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDwwtDhMt6XbDGTH0gEw33LsXxTwYMewe4xPRwnBY95NwYTN8fNFaQJn7ZDmoHyQ4inClpodygXoSOn08ieC85mU78kYBpvGKpK7Vj0hQZ9NdlJygMBEWgi-1AE5o4kOJuzjlYdEvkdsZ5o01ScO2ItWE5G585vmGxbQxR72KqOuGKNrIzTM-b98XP-D6MhNhcR0g5w3wPHFdz2w1BH6dBLG6Afv5TKu8yZZswl-onn"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary leading-tight font-bold tracking-tight">Restore Health</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Services (OPC) Pvt. Ltd.</span></div></a><nav class="hidden 2xl:flex items-center gap-1 overflow-x-auto py-1" data-active-classes="bg-mint-subtle text-primary font-bold rounded-full shadow-[0_0_0_1px_rgba(15,56,42,0.12)]"><a class="px-2.5 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap" data-path="home" href="#">Home</a><a class="px-2.5 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap" data-path="about" href="#">About</a><a class="px-2.5 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap" data-path="blood-test" href="#">Blood Test</a><a class="px-2.5 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap" data-path="hospicash" href="#">Hospicash</a><a class="px-2.5 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap" data-path="online-medicine" href="#">Online Medicine</a><a class="px-2.5 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap" data-path="doctor-consultation" href="#">Doctor Consultation</a><a class="px-2.5 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap" data-path="accident-cover" href="#">Accident Cover</a><a class="px-2.5 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap" data-path="certifications" href="#">Certifications</a><a class="px-2.5 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap" data-path="canc-and-refund-policy" href="#">Canc. &amp; Refund Policy</a><a aria-current="page" class="px-2.5 py-1.5 transition-all whitespace-nowrap bg-mint-subtle text-primary font-bold rounded-full shadow-[0_0_0_1px_rgba(15,56,42,0.12)]" data-path="terms-and-conditions" href="#">Terms &amp; Conditions</a><a class="px-2.5 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap" data-path="contact-us" href="#">Contact Us</a></nav><div class="flex items-center gap-2.5 shrink-0"><div class="hidden md:flex items-center gap-1.5 bg-error-container text-on-error-container px-2.5 py-1.5 rounded-full font-label-sm text-label-sm"><span class="w-2 h-2 rounded-full bg-error animate-ping"></span><span>Triage 24/7</span></div><a class="hidden sm:inline-block px-3 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="login" href="#">Login</a><a class="px-3.5 py-2 rounded-full bg-primary-container font-label-lg text-label-lg text-on-primary hover:bg-primary transition-all shadow-[0_2px_6px_rgba(15,56,42,0.15)] flex items-center gap-1.5" data-path="verify-credentials-grievance" href="#"><span>Verify Credentials / Grievance</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header></div><main class="w-full pt-[112px] bg-surface min-h-[calc(100vh-112px)]"><div class="flex flex-col w-full">
+<!-- Top Statutory Breadcrumb & Context Banner -->
+<section class="w-full bg-surface-canvas py-6 px-4 sm:px-6 lg:px-12">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-4">
+<nav class="flex items-center gap-2 font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase">
+<a class="hover:text-primary transition-colors flex items-center gap-1" data-path="home" href="#">
+<span class="material-symbols-outlined text-[16px]">home</span> Home
+        </a>
+<span class="text-outline-variant">/</span>
+<span class="text-on-surface-variant">Legal &amp; Regulatory</span>
+<span class="text-outline-variant">/</span>
+<span class="text-primary font-bold">Terms and Conditions</span>
+</nav>
+<div class="flex flex-wrap items-center gap-2.5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-mint-subtle text-primary font-label-sm text-label-sm tracking-wide font-bold">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+          STATUTORY CONSUMER CHARTER • 100% REGULATORY TRANSPARENCY
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+          Official v1.0.1 • Effective: 19 August 2026
+        </span>
+</div>
+</div>
+</section>
+<!-- Hero Telemetry & Compliance Section -->
+<section class="w-full py-10 px-4 sm:px-6 lg:px-12 bg-surface">
+<div class="max-w-7xl mx-auto">
+<!-- Title & Headline Block -->
+<div class="max-w-3xl mb-10">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-low text-secondary font-label-sm text-label-sm mb-4">
+<span class="material-symbols-outlined text-[16px]">gavel</span>
+<span>Statutory Platform Agreement</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-primary tracking-tight mb-4">
+          Terms and Conditions
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+          These Terms and Conditions govern your access to and use of the Restore Health Services platform, patient care memberships, diagnostic bookings, and tele-clinical digital services provided by Restore Health Services (OPC) Pvt. Ltd.
+        </p>
+</div>
+<!-- 4 Statutory KPI Metric Pills -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
+<div class="p-4 rounded-xl bg-surface-card shadow-sm flex items-start gap-3">
+<div class="w-10 h-10 rounded-full bg-mint-subtle text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">location_on</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-wider block">Jurisdiction</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">Gautam Buddha Nagar</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-0.5">Uttar Pradesh, India</span>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-card shadow-sm flex items-start gap-3">
+<div class="w-10 h-10 rounded-full bg-gold-light text-tertiary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase text-tertiary-container tracking-wider block">Freelook Guarantee</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">7 Working Days</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-0.5">Unconditional Evaluation</span>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-card shadow-sm flex items-start gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">corporate_fare</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-wider block">Corporate Registry</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">CIN U86909</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-0.5">UW2026OPC257013</span>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-card shadow-sm flex items-start gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container text-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">security</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-wider block">Data Protection</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">ISO 27001</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-0.5">&amp; ABHA Standards Compliant</span>
+</div>
+</div>
+</div>
+<!-- Split Hero Card: Essential Notice & Showcase Image -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch mb-16">
+<!-- Left: Legal Notice & Actionable CTAs -->
+<div class="lg:col-span-6 bg-surface-card rounded-3xl p-8 lg:p-10 shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-3 mb-6">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<span class="font-label-lg text-label-lg text-primary uppercase font-bold tracking-wider">Statutory User Enrolment Notice</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4 leading-tight">
+              A transparent, legally binding framework for patient care &amp; tele-health.
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              By accessing or utilizing any Restore Health Services subscription or service, you accept these terms. All third-party fulfillment via authorized doctors, accredited labs (Practo &amp; Redcliffe), pharmacies, and licensed underwriters adheres strictly to statutory protocols and the unconditional 7-Day Freelook period prior to issuance.
+            </p>
+<div class="p-4 rounded-xl bg-surface-container-low mb-8 space-y-2">
+<div class="flex items-center gap-2 text-primary font-label-lg text-label-lg font-bold">
+<span class="material-symbols-outlined text-secondary text-[20px]">verified</span>
+                Indian Information Technology Act, 2000
+              </div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                This electronic record is generated by an automated computer system and does not require any physical or digital signatures. Access is governed under Rule 3(1) of Information Technology (Intermediaries Guidelines) Rules.
+              </p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-3 pt-4">
+<button class="px-6 py-3 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg font-bold hover:bg-primary transition-all shadow-sm flex items-center gap-2" onclick="window.print()">
+<span class="material-symbols-outlined text-[18px]">download</span>
+              Download Legal PDF
+            </button>
+<a class="px-6 py-3 rounded-full bg-surface-container-high text-primary font-label-lg text-label-lg font-bold hover:bg-surface-container transition-all flex items-center gap-2" href="tel:+919205456671">
+<span class="material-symbols-outlined text-[18px]">call</span>
+              Contact Legal Desk (+91 9205456671)
+            </a>
+</div>
+</div>
+<!-- Right: Executive Compliance Showcase Image -->
+<div class="lg:col-span-6 relative rounded-3xl overflow-hidden min-h-[380px] lg:min-h-full shadow-sm bg-surface-container-high">
+<img alt="Restore Health Services Executive Legal Counsel Reviewing Patient Charter" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaFaDrnaUfrGfl4iQy8hrPw41K-dzgPXQrwnbQooE3ze8ZqR9dCYP-9GKqMHVP1SxeVE5f9_d0l66A8v-Bop9SLXNkViaDv5D3-sniNGd-hJWZtkaS3m2Xk9JTh3XzQEbf0eSZl4nosVtU-w6X8x7UMXR5go2VZ7z30-FLD1u2D5vqg1RvwI8gQ__zRSE7l0JjI6TVoRVKOiIGKpdwAn5FhupZ14BPbD491QsCUJs"/>
+<!-- Floating Badge Top Right -->
+<div class="absolute top-6 right-6 backdrop-blur-md bg-surface-card/90 rounded-2xl p-3 shadow-md max-w-xs">
+<div class="flex items-center gap-2 text-primary font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-secondary text-[18px]">policy</span>
+              Legal Protocol
+            </div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">100% Statutory Alignment • MCA Recognized Oversight</p>
+</div>
+<!-- Floating Badge Bottom Left -->
+<div class="absolute bottom-6 left-6 backdrop-blur-md bg-primary-container/90 rounded-2xl p-4 shadow-lg text-on-primary max-w-sm">
+<div class="flex items-center gap-2 font-label-sm text-label-sm text-secondary-fixed font-bold uppercase tracking-wider">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed animate-ping"></span>
+              Encrypted Trust Seal
+            </div>
+<p class="font-body-sm text-body-sm text-on-primary/90 mt-1 font-medium">256-Bit Digital Governance &amp; ABHA EHR Vault Protocol Operational</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Document Navigation & Live Search Bar -->
+<section class="sticky top-20 z-40 bg-surface-card/95 backdrop-blur-md py-4 px-4 sm:px-6 lg:px-12 shadow-sm">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+<!-- Quick Filter Pills -->
+<div class="flex items-center gap-2 overflow-x-auto w-full md:w-auto pb-1 md:pb-0" id="filter-pills">
+<button class="filter-btn active-filter px-4 py-2 rounded-full font-label-sm text-label-sm font-bold bg-primary text-on-primary transition-all whitespace-nowrap" onclick="filterClauses('all', this)">
+          All 19 Clauses
+        </button>
+<button class="filter-btn px-4 py-2 rounded-full font-label-sm text-label-sm font-bold bg-surface-container-high text-on-surface-variant hover:text-primary transition-all whitespace-nowrap" onclick="filterClauses('cat-core', this)">
+          01-05 Core Services
+        </button>
+<button class="filter-btn px-4 py-2 rounded-full font-label-sm text-label-sm font-bold bg-surface-container-high text-on-surface-variant hover:text-primary transition-all whitespace-nowrap" onclick="filterClauses('cat-plans', this)">
+          06-09 Plans &amp; Partners
+        </button>
+<button class="filter-btn px-4 py-2 rounded-full font-label-sm text-label-sm font-bold bg-surface-container-high text-on-surface-variant hover:text-primary transition-all whitespace-nowrap" onclick="filterClauses('cat-security', this)">
+          10-14 User Ethics &amp; Security
+        </button>
+<button class="filter-btn px-4 py-2 rounded-full font-label-sm text-label-sm font-bold bg-surface-container-high text-on-surface-variant hover:text-primary transition-all whitespace-nowrap" onclick="filterClauses('cat-jurisdiction', this)">
+          15-19 Liabilities &amp; Law
+        </button>
+</div>
+<!-- Real-Time Search Bar -->
+<div class="relative w-full md:w-80 shrink-0">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">search</span>
+<input class="w-full pl-10 pr-4 py-2 rounded-full bg-surface-container text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-card shadow-inner transition-all" id="terms-search" oninput="searchClauses()" placeholder="Search terms (e.g. refund, Practo, dispute)..." type="text"/>
+</div>
+</div>
+</section>
+<!-- 19 Comprehensive Clauses Structured Grid -->
+<section class="w-full py-12 px-4 sm:px-6 lg:px-12 bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="flex items-center justify-between mb-8 pb-4">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Standard Form Contract</span>
+<h2 class="font-headline-xl text-headline-xl text-primary font-bold">Regulatory Clause Directory</h2>
+</div>
+<span class="font-label-lg text-label-lg font-bold text-on-surface-variant bg-surface-container-high px-4 py-1.5 rounded-full" id="clause-counter">
+          Showing 19 of 19 Clauses
+        </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="clauses-container">
+<!-- Clause 01 -->
+<article class="clause-card cat-core bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="acceptance terms agreement electronic acknowledge internet it act binding">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-mint-subtle text-primary font-label-sm text-label-sm font-bold flex items-center justify-center">01</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Core Protocol</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Acceptance of Terms</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              By accessing or using the website, healthcare services, memberships, plans, diagnostic bookings or tele-clinical portals offered through Restore Health Services, you acknowledge that you have read, understood, and unconditionally agreed to be bound by these Terms and Conditions.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Enforceable under IT Act 2000</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+</div>
+</article>
+<!-- Clause 02 -->
+<article class="clause-card cat-core bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="services platform doctors hospitals laboratories pharmacies insurers partners wellness diagnostics">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-mint-subtle text-primary font-label-sm text-label-sm font-bold flex items-center justify-center">02</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Core Protocol</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">About Our Services</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Restore Health Services provides access to healthcare-related services, wellness benefits, consultations, diagnostics, medicines, and memberships. Certain services are coordinated directly while clinical testing, diagnostics, and cash indemnities are fulfilled through authorized doctors, accredited labs, pharmacies, and licensed underwriters.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Clinical Ecosystem Coordination</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">hub</span>
+</div>
+</article>
+<!-- Clause 03 -->
+<article class="clause-card cat-core bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="eligibility accurate information prescription details name age contact requirements">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-mint-subtle text-primary font-label-sm text-label-sm font-bold flex items-center justify-center">03</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Core Protocol</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Eligibility and Accurate Information</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              You are responsible for providing authentic, accurate, complete, and current information when utilizing our website or requesting healthcare fulfillment. Providing incorrect, incomplete, or misleading information may affect diagnostic validity, medication dispensations, or cancel benefit processing.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>User Accuracy Mandate</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">fact_check</span>
+</div>
+</article>
+<!-- Clause 04 -->
+<article class="clause-card cat-core bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="healthcare medical advice disclaimer emergency qualified doctor professional">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-mint-subtle text-primary font-label-sm text-label-sm font-bold flex items-center justify-center">04</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Core Protocol</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Healthcare &amp; Advisory Disclaimer</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Information on this platform provides general educational context and should not substitute for formal professional medical diagnosis or clinical treatment. Medical decisions must be made in consultation with certified doctors. In acute emergencies, please report immediately to your nearest emergency facility.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Not an Emergency Triage Service</span>
+<span class="material-symbols-outlined text-error text-[18px]">medical_services</span>
+</div>
+</article>
+<!-- Clause 05 -->
+<article class="clause-card cat-core bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="service availability modifications location geography operating hours network">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-mint-subtle text-primary font-label-sm text-label-sm font-bold flex items-center justify-center">05</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Core Protocol</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Service Availability &amp; Modifications</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Availability of diagnostic phlebotomists, home sample pickups, pharmacy couriers, and specialist tele-consultations depends upon your geographic PIN code, operating hours, and partner network capacities. We reserve the right to modify or adjust coverage footprints reasonably where necessary.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Pan-India Geographical Matrix</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">pin_drop</span>
+</div>
+</article>
+<!-- Clause 06 -->
+<article class="clause-card cat-plans bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="plans memberships benefits coverage limits validity credits exclusions">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center">06</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Plans &amp; Partners</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Plans, Memberships &amp; Benefits</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Healthcare plans, subscription packages, and outpatient benefits embody specific validity terms, coverage caps, claim caps, and partner restrictions. Users must evaluate detailed schedule brochures before purchase. Plan benefits are non-transferable and apply exclusively to registered beneficiaries.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Defined Benefit Schedules</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">card_membership</span>
+</div>
+</article>
+<!-- Clause 07 -->
+<article class="clause-card cat-plans bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="pricing payments gst taxes gateway transaction bank confirmation">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center">07</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Plans &amp; Partners</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Pricing, Taxes &amp; Payments</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              All subscription tariffs listed incorporate applicable statutory taxes (GST 18% where mandated). Payments operate strictly via authorized Reserve Bank of India regulated gateways. Subscriptions activate immediately upon verifiable gateway reconciliation.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>PCI-DSS Secured Gateways</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">payments</span>
+</div>
+</article>
+<!-- Clause 08 -->
+<article class="clause-card cat-plans bg-gold-light/40 p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="cancellation refund policy freelook 7 days period underwriting issued">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-tertiary-container text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center">08</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-gold-light text-tertiary font-bold">Priority Notice</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Cancellation &amp; Refund Policy</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Governed strictly by our Cancellation &amp; Refund Policy. After the subscription or service enrollment is issued and active, funds are allocated to institutional underwriter partners. Thus, no cancellation or refund can be granted post-issuance beyond the statutory 7-day freelook review window.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between">
+<a class="text-secondary font-label-sm text-label-sm font-bold hover:underline flex items-center gap-1" data-path="canc-and-refund-policy" href="#">
+              Read 7-Day Refund Policy <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<span class="material-symbols-outlined text-amber-highlight text-[18px]">lock_clock</span>
+</div>
+</article>
+<!-- Clause 09 -->
+<article class="clause-card cat-plans bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="third-party service partners practo redcliffe laboratories pharmacies insurers technology">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center">09</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Plans &amp; Partners</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Third-Party Service Partners</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Diagnostics and telehealth consultations are facilitated in partnership with certified diagnostic labs (e.g. Redcliffe Labs), doctor networks (e.g. Practo), licensed pharmacies, and registered general insurers. Partner-specific clinical protocols and terms govern onsite laboratory procedures.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>NABL / CAP Lab Integration</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">handshake</span>
+</div>
+</article>
+<!-- Clause 10 -->
+<article class="clause-card cat-security bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="user responsibilities prohibited conduct fraud identity security tampering misuse">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-surface-container-highest text-primary font-label-sm text-label-sm font-bold flex items-center justify-center">10</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Ethics &amp; Security</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">User Responsibilities &amp; Conduct</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Users agree never to: submit forged prescriptions; falsify biometric or medical data; impersonate another citizen; introduce malicious software or attempt breach vectors on the digital portal; or violate Indian penal and intellectual property laws.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Zero-Tolerance Fraud Policy</span>
+<span class="material-symbols-outlined text-error text-[18px]">block</span>
+</div>
+</article>
+<!-- Clause 11 -->
+<article class="clause-card cat-security bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="account security credentials password login otp unauthorized access breach">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-surface-container-highest text-primary font-label-sm text-label-sm font-bold flex items-center justify-center">11</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Ethics &amp; Security</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Account &amp; Access Security</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              You are solely responsible for maintaining confidential possession of login passwords and One-Time Passwords (OTPs). All transactions authorized under your credentials are presumed legally conducted by you until prompt notification to our grievance team of a confirmed breach.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>2FA OTP Enforcement</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">password</span>
+</div>
+</article>
+<!-- Clause 12 -->
+<article class="clause-card cat-security bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="intellectual property trademarks copyright branding logo proprietary assets">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-surface-container-highest text-primary font-label-sm text-label-sm font-bold flex items-center justify-center">12</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Ethics &amp; Security</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Intellectual Property Rights</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              All branding, trade dress, logos, telemetry algorithms, portal graphics, and proprietary database architectures of Restore Health Services (OPC) Pvt. Ltd. remain exclusive property under Indian Copyright and Trademark legislation. Commercial scraping or reproduction is expressly barred.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Protected Proprietary Assets</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">copyright</span>
+</div>
+</article>
+<!-- Clause 13 -->
+<article class="clause-card cat-security bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="privacy personal information data ehr abha dpdp health records">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-surface-container-highest text-primary font-label-sm text-label-sm font-bold flex items-center justify-center">13</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Ethics &amp; Security</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Privacy &amp; Personal Health Data</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Patient personal data and clinical reports are handled in strict alignment with the Digital Personal Data Protection Act, 2023, and our published Privacy Policy. Patient telemetry is encrypted both in transit (TLS 1.3) and at rest (AES-256).
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between">
+<a class="text-secondary font-label-sm text-label-sm font-bold hover:underline" href="#">View Privacy Policy</a>
+<span class="material-symbols-outlined text-secondary text-[18px]">shield</span>
+</div>
+</article>
+<!-- Clause 14 -->
+<article class="clause-card cat-security bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="website availability maintenance downtime tele-portal uptime technical fail">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-surface-container-highest text-primary font-label-sm text-label-sm font-bold flex items-center justify-center">14</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Ethics &amp; Security</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Website &amp; Telemetry Availability</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              While we engineer high service resilience, intermittent service pauses may occur for scheduled infrastructure maintenance, telecommunication network anomalies, or system enhancements. Maintenance windows are posted in advance on our consumer banner.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Target 99.8% Uptime SLA</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">cloud_done</span>
+</div>
+</article>
+<!-- Clause 15 -->
+<article class="clause-card cat-jurisdiction bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="limitation responsibility liability third-party network failure force majeure">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-bold flex items-center justify-center">15</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Legal Liabilities</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Limitation of Responsibility</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              To the fullest extent authorized by applicable statutes, Restore Health Services disclaims liability for interruptions arising from independent carrier failures, partner clinical diagnostic delays, banking server downtimes, or events classified under Force Majeure.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Statutory Safe Harbor Provisions</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">rule</span>
+</div>
+</article>
+<!-- Clause 16 -->
+<article class="clause-card cat-jurisdiction bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="suspension termination account close fraud security violation breach">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-bold flex items-center justify-center">16</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Legal Liabilities</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Suspension or Termination</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              We reserve the statutory authority to suspend or revoke account access without advance notice in circumstances involving documented fraud, prescription falsification, cyber harassment of doctors, or material infringement of these terms.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Corporate Protective Sanctions</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">person_off</span>
+</div>
+</article>
+<!-- Clause 17 -->
+<article class="clause-card cat-jurisdiction bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="changes terms amendments policy update revision notice versioning">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-bold flex items-center justify-center">17</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Legal Liabilities</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Changes &amp; Amendments</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              These Terms may be revised periodically to incorporate evolutions in healthcare laws, regulatory compliance orders, or platform improvements. Material revisions are signaled on this registry with a refreshed timestamp and version index.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Formal Version Control (v1.0.1)</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">history_edu</span>
+</div>
+</article>
+<!-- Clause 18 -->
+<article class="clause-card cat-jurisdiction bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="governing law dispute jurisdiction courts india uttar pradesh noida gautam buddha nagar">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-bold flex items-center justify-center">18</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Legal Liabilities</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Governing Law &amp; Jurisdiction</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              These terms are construed strictly under the laws of the Republic of India. In the event of an unresolved legal proceeding or arbitration dispute, exclusive jurisdiction resides with the competent judicial courts of Gautam Buddha Nagar (Noida), Uttar Pradesh.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Courts of Gautam Buddha Nagar, UP</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">balance</span>
+</div>
+</article>
+<!-- Clause 19 -->
+<article class="clause-card cat-jurisdiction bg-surface-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-keywords="contact us legal support escalation grievance desk email phone address">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-8 h-8 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-bold flex items-center justify-center">19</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">Legal Liabilities</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-3">Official Escalation &amp; Legal Notices</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Official legal inquiries or formal compliance communications may be directed to our Legal Compliance Officer at <strong class="text-primary">care@restorehealthservices.in</strong> or served physically at Office No. S-204, Second Floor, A-1, Sector 59, Noida, UP 201301.
+            </p>
+</div>
+<div class="mt-6 pt-4 flex items-center justify-between">
+<a class="text-secondary font-label-sm text-label-sm font-bold hover:underline flex items-center gap-1" data-path="contact-us" href="#">
+              Contact Compliance Desk <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<span class="material-symbols-outlined text-secondary text-[18px]">mail</span>
+</div>
+</article>
+</div>
+<!-- No Search Results Fallback (Hidden by default) -->
+<div class="hidden text-center py-16 bg-surface-card rounded-2xl" id="no-search-results">
+<span class="material-symbols-outlined text-[48px] text-outline-variant mb-2">find_in_page</span>
+<h4 class="font-headline-sm text-headline-sm text-primary font-bold">No Matching Clauses Found</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Try searching for keywords like "refund", "emergency", "liability", or "Practo".</p>
+<button class="mt-4 px-4 py-2 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold" onclick="clearSearch()">
+          Reset Filter &amp; Search
+        </button>
+</div>
+</div>
+</section>
+<!-- Mandatory Statutory Disclosure & 7-Day Freelook Banner -->
+<section class="w-full py-8 px-4 sm:px-6 lg:px-12 bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="bg-gradient-to-r from-gold-light via-gold-light/80 to-surface-card rounded-3xl p-8 lg:p-10 shadow-sm flex flex-col lg:flex-row items-center justify-between gap-8">
+<div class="flex items-start gap-5">
+<div class="w-14 h-14 rounded-2xl bg-amber-highlight text-primary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[32px] text-tertiary">verified_user</span>
+</div>
+<div class="space-y-2">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-tertiary text-on-tertiary font-label-sm text-label-sm uppercase font-bold tracking-wider">Statutory Notice</span>
+<span class="font-label-sm text-label-sm text-tertiary-container font-bold">Free-Look Cancellation Guarantee</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-tertiary font-bold leading-tight">
+              7-Day Unconditional Evaluation Period Guarantee
+            </h3>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed max-w-4xl">
+<strong>Statutory Disclosure &amp; 7-Day Freelook Guarantee:</strong> After the policy or service enrollment is issued and active, the applicable amount is transferred directly to the respective institutional service underwriting partner. Therefore, there will be no policy cancellation and no refund after the service/policy has been issued. The official freelook evaluation period spans 7 working days from enrollment.
+            </p>
+</div>
+</div>
+<div class="shrink-0 flex flex-col sm:flex-row lg:flex-col gap-3 w-full lg:w-auto">
+<a class="px-6 py-3.5 rounded-full bg-primary text-on-primary font-label-lg text-label-lg font-bold text-center hover:bg-primary-container transition-all shadow-sm" data-path="canc-and-refund-policy" href="#">
+            View Full Refund Protocol
+          </a>
+<a class="px-6 py-3.5 rounded-full bg-surface-card text-tertiary font-label-lg text-label-lg font-bold text-center hover:bg-gold-light transition-all shadow-sm" data-path="verify-credentials-grievance" href="#">
+            File Free-Look Grievance
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive FAQ Accordions & Grievance Assistance Hub -->
+<section class="w-full py-16 px-4 sm:px-6 lg:px-12 bg-surface-canvas">
+<div class="max-w-7xl mx-auto">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Clarity &amp; Recourse</span>
+<h2 class="font-headline-xl text-headline-xl text-primary font-bold mt-1">Frequently Asked Legal Questions</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+          Concise explanations of user entitlements, partner responsibilities, and statutory governance.
+        </p>
+</div>
+<div class="max-w-4xl mx-auto space-y-4 mb-16">
+<!-- FAQ 1 -->
+<div class="bg-surface-card rounded-2xl shadow-sm overflow-hidden transition-all">
+<button class="w-full p-6 text-left flex items-center justify-between gap-4 font-title-md text-title-md text-primary font-bold focus:outline-none" onclick="toggleFaq('faq-1')">
+<span class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px]">medical_services</span>
+              Are online teleconsultations covered under Indian telemedicine practice guidelines?
+            </span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200" id="icon-faq-1">expand_more</span>
+</button>
+<div class="hidden px-6 pb-6 pt-0 font-body-md text-body-md text-on-surface-variant leading-relaxed" id="faq-1">
+            Yes. Every registered medical practitioner facilitating video or audio teleconsultations via the Restore Health ecosystem operates under the Telemedicine Practice Guidelines issued by the Medical Council of India / National Medical Commission (NMC). Teleconsultations are suitable for primary triage, routine symptom evaluations, and follow-up care, and do not replace physical emergency rooms.
+          </div>
+</div>
+<!-- FAQ 2 -->
+<div class="bg-surface-card rounded-2xl shadow-sm overflow-hidden transition-all">
+<button class="w-full p-6 text-left flex items-center justify-between gap-4 font-title-md text-title-md text-primary font-bold focus:outline-none" onclick="toggleFaq('faq-2')">
+<span class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px]">verified</span>
+              How does the 7-day freelook evaluation period protect consumers?
+            </span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200" id="icon-faq-2">expand_more</span>
+</button>
+<div class="hidden px-6 pb-6 pt-0 font-body-md text-body-md text-on-surface-variant leading-relaxed" id="faq-2">
+            The statutory 7-Day Freelook period enables members to thoroughly inspect the terms of their digital healthcare membership, benefit limits, and exclusions. If you discover that the plan does not meet your healthcare profile, you may initiate a 100% refund request through our portal within 7 working days, provided no clinical or cash claims have been availed.
+          </div>
+</div>
+<!-- FAQ 3 -->
+<div class="bg-surface-card rounded-2xl shadow-sm overflow-hidden transition-all">
+<button class="w-full p-6 text-left flex items-center justify-between gap-4 font-title-md text-title-md text-primary font-bold focus:outline-none" onclick="toggleFaq('faq-3')">
+<span class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px]">biotech</span>
+              What third-party partners fulfill diagnostic tests and pharmacy deliveries?
+            </span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200" id="icon-faq-3">expand_more</span>
+</button>
+<div class="hidden px-6 pb-6 pt-0 font-body-md text-body-md text-on-surface-variant leading-relaxed" id="faq-3">
+            Diagnostic sample pick-ups and biochemical blood analysis are conducted in partnership with NABL/CAP-accredited laboratories including Redcliffe Labs. Consultations are coordinated via certified practitioner platforms such as Practo, while home prescription medicines are dispensed by registered retail and wholesale pharmacies adhering to the Drugs and Cosmetics Act.
+          </div>
+</div>
+<!-- FAQ 4 -->
+<div class="bg-surface-card rounded-2xl shadow-sm overflow-hidden transition-all">
+<button class="w-full p-6 text-left flex items-center justify-between gap-4 font-title-md text-title-md text-primary font-bold focus:outline-none" onclick="toggleFaq('faq-4')">
+<span class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px]">gavel</span>
+              Where can legal notices or formal dispute communications be served?
+            </span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200" id="icon-faq-4">expand_more</span>
+</button>
+<div class="hidden px-6 pb-6 pt-0 font-body-md text-body-md text-on-surface-variant leading-relaxed" id="faq-4">
+            Legal notices must be addressed to the Compliance &amp; Legal Cell, Restore Health Services (OPC) Private Limited, Office No. S-204, Second Floor, A-1, Sector 59, Noida, Gautam Buddha Nagar, Uttar Pradesh 201301. Electronic service is accepted at care@restorehealthservices.in with subject line: "ATTN: STATUTORY LEGAL NOTICE".
+          </div>
+</div>
+</div>
+<!-- High-Contrast Compliance Helpline Banner -->
+<div class="max-w-4xl mx-auto rounded-3xl bg-primary-container p-8 lg:p-10 shadow-lg text-on-primary flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="space-y-2 text-center md:text-left">
+<div class="flex items-center justify-center md:justify-start gap-2 text-secondary-fixed font-label-sm text-label-sm uppercase tracking-wider font-bold">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+            Direct Regulatory Grievance Cell
+          </div>
+<h3 class="font-headline-lg text-headline-lg font-bold">
+            Have Questions Regarding Terms or Consumer Rights?
+          </h3>
+<p class="font-body-md text-body-md text-on-primary/80">
+            Our specialized legal and member compliance officers are on standby 24/7 to resolve ambiguities.
+          </p>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-3 shrink-0">
+<a class="px-6 py-3 rounded-full bg-secondary-container text-on-secondary-container font-label-lg text-label-lg font-bold hover:bg-secondary-fixed transition-all flex items-center gap-2" href="tel:18004195868">
+<span class="material-symbols-outlined text-[20px]">call</span>
+            1800-419-5868
+          </a>
+<a class="px-6 py-3 rounded-full bg-surface-card/10 text-on-primary hover:bg-surface-card/20 transition-all font-label-lg text-label-lg font-bold flex items-center gap-2" href="https://wa.me/919205456671" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+            WhatsApp Grievance
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Registered Office & Regulatory Corporate Bar -->
+<section class="w-full py-12 px-4 sm:px-6 lg:px-12 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="bg-surface-card rounded-2xl p-8 shadow-sm">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<div class="lg:col-span-8 space-y-3">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm uppercase font-bold text-on-surface-variant tracking-wider">Corporate Identity &amp; Statutory Registration</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary font-bold">
+              RESTORE HEALTH SERVICES (OPC) PRIVATE LIMITED
+            </h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Office No. S-204, Second Floor, A-1, Sector 59, Noida, Gautam Buddha Nagar, Uttar Pradesh — 201301
+            </p>
+<div class="flex flex-wrap items-center gap-x-6 gap-y-2 font-body-sm text-body-sm text-on-surface-variant pt-1">
+<span><strong class="text-primary">CIN:</strong> U86909UW2026OPC257013</span>
+<span><strong class="text-primary">GSTIN:</strong> 09AAQCR1885F1ZU</span>
+<span><strong class="text-primary">RoC:</strong> Kanpur</span>
+<span><strong class="text-primary">Quality Standard:</strong> ISO 9001:2015</span>
+</div>
+</div>
+<div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 justify-end">
+<a class="px-5 py-2.5 rounded-full bg-surface-container-high text-primary font-label-lg text-label-lg font-bold text-center hover:bg-surface-container transition-all flex items-center justify-center gap-2" data-path="verify-credentials-grievance" href="#">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+              Verify Legal Credentials
+            </a>
+<a class="px-5 py-2.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg font-bold text-center hover:bg-primary transition-all flex items-center justify-center gap-2" data-path="contact-us" href="#">
+<span class="material-symbols-outlined text-[18px]">flag</span>
+              Raise a Formal Complaint
+            </a>
+</div>
+</div>
+</div>
+<div class="text-center mt-6">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Healthcare technology for modern India. All clinical operations adhere to the National Teleconsultation Guidelines and Digital Health Standards.
+        </p>
+</div>
+</div>
+</section>
+<!-- Client-Side Vanilla JS for Accordion, Filter & Search Interactions -->
+<script>
+    function toggleFaq(id) {
+      const element = document.getElementById(id);
+      const icon = document.getElementById('icon-' + id);
+      if (element.classList.contains('hidden')) {
+        element.classList.remove('hidden');
+        if (icon) icon.style.transform = 'rotate(180deg)';
+      } else {
+        element.classList.add('hidden');
+        if (icon) icon.style.transform = 'rotate(0deg)';
+      }
+    }
+
+    function filterClauses(category, btn) {
+      const cards = document.querySelectorAll('.clause-card');
+      const buttons = document.querySelectorAll('.filter-btn');
+
+      // Update button styling
+      buttons.forEach(b => {
+        b.classList.remove('bg-primary', 'text-on-primary');
+        b.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+      });
+      btn.classList.add('bg-primary', 'text-on-primary');
+      btn.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+
+      let visibleCount = 0;
+      cards.forEach(card => {
+        if (category === 'all' || card.classList.contains(category)) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      document.getElementById('clause-counter').innerText = 'Showing ' + visibleCount + ' of 19 Clauses';
+      const noRes = document.getElementById('no-search-results');
+      if (visibleCount === 0) {
+        noRes.classList.remove('hidden');
+      } else {
+        noRes.classList.add('hidden');
+      }
+    }
+
+    function searchClauses() {
+      const query = document.getElementById('terms-search').value.toLowerCase().trim();
+      const cards = document.querySelectorAll('.clause-card');
+      let visibleCount = 0;
+
+      cards.forEach(card => {
+        const text = card.innerText.toLowerCase();
+        const keywords = card.getAttribute('data-keywords') || '';
+        if (text.includes(query) || keywords.toLowerCase().includes(query)) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      document.getElementById('clause-counter').innerText = 'Showing ' + visibleCount + ' of 19 Clauses';
+      const noRes = document.getElementById('no-search-results');
+      if (visibleCount === 0) {
+        noRes.classList.remove('hidden');
+      } else {
+        noRes.classList.add('hidden');
+      }
+    }
+
+    function clearSearch() {
+      document.getElementById('terms-search').value = '';
+      const allBtn = document.querySelector('.filter-btn');
+      filterClauses('all', allBtn);
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low pt-12 pb-8"><div class="max-w-7xl mx-auto px-6 lg:px-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-12"><div class="space-y-3"><div class="flex items-center gap-2"><img alt="Restore Health Services Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDwwtDhMt6XbDGTH0gEw33LsXxTwYMewe4xPRwnBY95NwYTN8fNFaQJn7ZDmoHyQ4inClpodygXoSOn08ieC85mU78kYBpvGKpK7Vj0hQZ9NdlJygMBEWgi-1AE5o4kOJuzjlYdEvkdsZ5o01ScO2ItWE5G585vmGxbQxR72KqOuGKNrIzTM-b98XP-D6MhNhcR0g5w3wPHFdz2w1BH6dBLG6Afv5TKu8yZZswl-onn"/><span class="font-headline-sm text-headline-sm text-primary font-bold">Restore Health</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Restore Health Services (OPC) Pvt. Ltd. is committed to delivering proactive, friction-free healthcare solutions including diagnostic tele-consultation, certified outpatient hospital support, verified medicine deliveries, and personal accidental protection.</p><div class="flex items-center gap-3 pt-2"><span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-mint-subtle text-primary">MCA Recognized</span><span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-gold-light text-tertiary">ISO 9001:2015</span></div></div><div class="space-y-3"><h4 class="font-title-md text-title-md text-primary font-bold">Official Registry</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Office No. S-204, Second Floor, A-1, Sector 59, Noida, Gautam Buddha Nagar, Uttar Pradesh 201301</p><div class="space-y-1 font-body-sm text-body-sm text-on-surface-variant"><p><strong class="text-primary">CIN:</strong> U86909UW2026OPC257013</p><p><strong class="text-primary">GSTIN:</strong> 09AAQCR1885F1ZU</p></div></div><div class="space-y-3"><h4 class="font-title-md text-title-md text-primary font-bold">Emergency &amp; Support</h4><div class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><p class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-secondary">support_agent</span><strong class="text-primary">Toll-Free:</strong> 1800-419-5868</p><p class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-secondary">chat</span><strong class="text-primary">WhatsApp:</strong> +91 9205456671</p><p class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-secondary">mail</span><span>care@restorehealthservices.in</span></p><p class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-secondary">schedule</span><span>24x7 Clinical Verification Desk</span></p></div></div><div class="space-y-3"><h4 class="font-title-md text-title-md text-primary font-bold">Quick Navigation</h4><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="about" href="#">About Restore Health</a></li><li><a class="hover:text-primary transition-colors" data-path="certifications" href="#">Accreditations &amp; ISO Compliance</a></li><li><a class="hover:text-primary transition-colors" data-path="canc-and-refund-policy" href="#">Cancellation &amp; Refund Policy</a></li><li><a class="hover:text-primary transition-colors" data-path="terms-and-conditions" href="#">Terms &amp; Conditions</a></li><li><a class="hover:text-primary transition-colors" data-path="blood-test" href="#">Diagnostic Packages &amp; Labs</a></li><li><a class="hover:text-primary transition-colors" data-path="hospicash" href="#">Hospicash Daily Cash Benefit</a></li><li><a class="hover:text-primary transition-colors" data-path="doctor-consultation" href="#">Tele-Medicine Consultations</a></li><li><a class="hover:text-primary transition-colors" data-path="accident-cover" href="#">Accident Cover Plans</a></li><li><a class="hover:text-primary transition-colors" data-path="contact-us" href="#">Contact Us</a></li></ul></div></div><div class="bg-surface-container rounded-xl p-4 mb-8"><div class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary shrink-0 text-[20px] mt-0.5">verified_user</span><div><h5 class="font-label-lg text-label-lg text-primary font-bold mb-1">Statutory 7-Day Free-Look Cancellation Period</h5><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">All health protection subscriptions and benefit packages purchased through Restore Health Services (OPC) Pvt. Ltd. include an unconditional 7-day freelook review guarantee. Customers may review terms and request an immediate 100% refund within seven days of plan activation.</p></div></div></div><div class="flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-on-surface-variant"><p>© 2025 Restore Health Services (OPC) Pvt. Ltd. All rights reserved.</p><div class="flex items-center gap-4"><a class="hover:text-primary transition-colors" data-path="canc-and-refund-policy" href="#">Cancellation &amp; Refund Policy</a><a class="hover:text-primary transition-colors" data-path="terms-and-conditions" href="#">Terms &amp; Conditions</a><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a><a class="hover:text-primary transition-colors" href="#">Disclaimer</a></div></div></div></footer></body></html>

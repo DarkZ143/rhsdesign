@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>Restore Health Services</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-background": "#151d1a",
+          "on-secondary-fixed-variant": "#005236",
+          "on-primary": "#ffffff",
+          "emerald-deep": "#0A291E",
+          "inverse-primary": "#a5d0bc",
+          "border-glow": "rgba(16, 185, 129, 0.25)",
+          "on-secondary-container": "#00714d",
+          "on-secondary": "#ffffff",
+          "secondary-container": "#6cf8bb",
+          "on-error-container": "#93000a",
+          "on-primary-container": "#79a28f",
+          "on-secondary-fixed": "#002113",
+          "on-surface-variant": "#414844",
+          "surface-container-highest": "#dce5df",
+          "on-error": "#ffffff",
+          "primary-fixed-dim": "#a5d0bc",
+          "primary-container": "#0f382a",
+          "surface-card": "#FFFFFF",
+          "surface": "#f3fbf6",
+          "on-primary-fixed-variant": "#274e3f",
+          "surface-container": "#e7f0eb",
+          "surface-container-low": "#edf6f0",
+          "tertiary-fixed": "#ffdcc3",
+          "error": "#ba1a1a",
+          "surface-variant": "#dce5df",
+          "gold-light": "#FEF3C7",
+          "tertiary-fixed-dim": "#ffb77d",
+          "surface-container-lowest": "#ffffff",
+          "tertiary-container": "#4f2700",
+          "surface-bright": "#f3fbf6",
+          "surface-tint": "#3f6656",
+          "on-tertiary": "#ffffff",
+          "primary-fixed": "#c1ecd7",
+          "secondary-fixed": "#6ffbbe",
+          "border-glass": "rgba(15, 56, 42, 0.08)",
+          "surface-dim": "#d3dcd7",
+          "inverse-surface": "#2a322f",
+          "surface-container-high": "#e2eae5",
+          "on-tertiary-container": "#e48015",
+          "on-primary-fixed": "#002116",
+          "amber-highlight": "#F59E0B",
+          "tertiary": "#301600",
+          "on-tertiary-fixed": "#2f1500",
+          "outline-variant": "#c1c8c3",
+          "on-tertiary-fixed-variant": "#6e3900",
+          "surface-canvas": "#F8FAF8",
+          "secondary": "#006c49",
+          "on-surface": "#151d1a",
+          "inverse-on-surface": "#eaf3ee",
+          "primary": "#002217",
+          "mint-subtle": "#E8F5E9",
+          "secondary-fixed-dim": "#4edea3",
+          "outline": "#717974",
+          "error-container": "#ffdad6",
+          "background": "#f3fbf6"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin-mobile": "1.25rem",
+          "margin": "3rem",
+          "space-2xl": "4rem",
+          "space-lg": "1.5rem",
+          "gutter-mobile": "1rem",
+          "space-sm": "0.5rem",
+          "space-md": "1rem",
+          "space-xs": "0.25rem",
+          "gutter": "1.5rem",
+          "space-xl": "2.5rem"
+        },
+        "fontFamily": {
+          "headline-xl-mobile": ["Plus Jakarta Sans"],
+          "label-lg": ["Plus Jakarta Sans"],
+          "body-md": ["Plus Jakarta Sans"],
+          "body-lg": ["Plus Jakarta Sans"],
+          "body-sm": ["Plus Jakarta Sans"],
+          "title-md": ["Plus Jakarta Sans"],
+          "headline-lg": ["Plus Jakarta Sans"],
+          "display-lg-mobile": ["Plus Jakarta Sans"],
+          "headline-xl": ["Plus Jakarta Sans"],
+          "label-sm": ["Plus Jakarta Sans"],
+          "display-lg": ["Plus Jakarta Sans"],
+          "headline-sm": ["Plus Jakarta Sans"]
+        },
+        "fontSize": {
+          "headline-xl-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+          "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+          "body-md": ["15px", {"lineHeight": "24px", "fontWeight": "400"}],
+          "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+          "body-sm": ["13px", {"lineHeight": "20px", "fontWeight": "400"}],
+          "title-md": ["18px", {"lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "600"}],
+          "headline-lg": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+          "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+          "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.025em", "fontWeight": "700"}],
+          "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "700"}],
+          "display-lg": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+          "headline-sm": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+        }
+      }
+    }
+  }</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,56,42,0.04)]"><div class="bg-primary-container text-on-primary py-space-xs px-margin"><div class="max-w-7xl mx-auto flex items-center justify-between font-label-sm text-label-sm tracking-wide"><div class="flex items-center gap-space-lg"><span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[14px] text-amber-highlight">emergency</span>Emergency Hotline: <span class="font-bold">1800-419-5868</span></span><span class="hidden lg:inline text-on-primary-container">|</span><span class="hidden lg:flex items-center gap-1.5"><span class="material-symbols-outlined text-[14px] text-secondary-container">chat</span>Claims Desk: <span class="font-bold">+91 9205456671</span></span></div><div class="flex items-center gap-space-lg"><span class="hidden md:flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-secondary-fixed">verified</span>NABH &amp; ISO 9001:2015 Network</span><span class="hidden md:inline text-on-primary-container">|</span><span class="inline-flex items-center gap-1 bg-mint-subtle/20 text-on-primary px-2 py-0.5 rounded-full"><span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed animate-pulse"></span>Freelook 7 Working Days Active</span></div></div></div><div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm shrink-0"><img alt="Restore Health Services Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrA8-4pehKUMdUlciJxQrFa05NIEHXRR1WQ9lHdPoz0q7pqYG5yy9dyLh97yB79NCdunIW_RCSr_1orYcAhwTUCNvoEIyAPBSMNlCHyuw0oLcXZ1pEQMU4OgJT0jjZa881t_i3Ma3zsTeHdPU7dV3rc94-ATqukkd5-n7sQm-_OJKh_6EUfjXzeyNTZlZP6Hhqo6V2Da3eZG03tob2N1ZqkaZfdIP8ZOvOtyXqbo-X3w"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">Restore Health Services</span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium tracking-wide uppercase">(OPC) Pvt. Ltd.</span></div></div><nav class="hidden xl:flex items-center gap-1" data-active-classes="bg-mint-subtle text-secondary font-bold px-3 py-1.5 rounded-full shadow-[0_2px_4px_rgba(15,56,42,0.04)]"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-3 py-1.5 rounded-full transition-colors" data-path="home" href="#">Home</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-3 py-1.5 rounded-full transition-colors" data-path="blood-test" href="#">Blood Test</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-3 py-1.5 rounded-full transition-colors" data-path="hospicash" href="#">Hospicash</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-3 py-1.5 rounded-full transition-colors" data-path="online-medicine" href="#">Online Medicine</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-3 py-1.5 rounded-full transition-colors" data-path="doctor-consultation" href="#">Doctor Consultation</a><a aria-current="page" class="transition-colors bg-mint-subtle text-secondary font-bold px-3 py-1.5 rounded-full shadow-[0_2px_4px_rgba(15,56,42,0.04)]" data-path="accident-cover" href="#">Accident Cover</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-3 py-1.5 rounded-full transition-colors" data-path="certifications" href="#">Certifications</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-3 py-1.5 rounded-full transition-colors" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-sm shrink-0"><span class="hidden sm:inline-flex items-center gap-1.5 bg-mint-subtle text-secondary px-3 py-1 rounded-full font-label-sm text-label-sm font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-secondary animate-ping"></span>Triage Active</span><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary px-3 py-1.5 font-semibold transition-colors" data-path="login" href="#">Login</a><a class="inline-flex items-center justify-center bg-primary-container hover:bg-emerald-deep text-on-primary font-label-lg text-label-lg px-space-md py-2.5 rounded-full transition-all shadow-[0_2px_8px_rgba(15,56,42,0.12)]" data-path="accident-cover" href="#">Claim Protection Now</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-28 bg-surface-canvas min-h-screen"><div class="flex flex-col w-full">
+<!-- SECTION 1: HERO SECTION -->
+<section class="relative w-full overflow-hidden pb-space-2xl">
+<!-- Ambient organic green backdrops contained in parent -->
+<div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-secondary-fixed/20 blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/3 -right-24 w-96 h-96 rounded-full bg-secondary-container/15 blur-3xl pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center pt-space-md">
+<!-- Text Column (Col 7) -->
+<div class="lg:col-span-7 flex flex-col items-start">
+<!-- Pill Badge -->
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-container-high shadow-sm mb-space-md">
+<span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+<span class="font-label-sm text-label-sm text-on-secondary-fixed-variant tracking-wider uppercase">Comprehensive Trauma Shield • Pan-India Cashless Network</span>
+</div>
+<!-- Headline -->
+<h1 class="font-display-lg text-display-lg text-on-background mb-space-md tracking-tight">
+            Unpredictable Life Events Require <span class="text-secondary font-extrabold">Rock-Solid Backup</span>. Personal Accident Protection.
+          </h1>
+<!-- Subtitle -->
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-space-xl max-w-2xl">
+            Immediate financial protection when you need it most. Shield your family against accidental death, permanent total/partial disability, and emergency hospitalization costs with zero deductible hassles.
+          </p>
+<!-- CTA Group -->
+<div class="flex flex-wrap items-center gap-space-md w-full sm:w-auto mb-space-lg">
+<a class="inline-flex items-center justify-center gap-2.5 bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-4 rounded-full shadow-lg hover:shadow-xl transition-all" href="#plans">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">security</span>
+              Activate Accident Shield Now
+            </a>
+<a class="inline-flex items-center justify-center gap-2 bg-surface-card text-primary font-label-lg text-label-lg px-6 py-4 rounded-full shadow-sm hover:bg-surface-container transition-all" href="#calculator">
+<span class="material-symbols-outlined text-[20px]">calculate</span>
+              Calculate Family Premium
+            </a>
+</div>
+<!-- Trust Note -->
+<div class="flex items-center gap-2 font-label-sm text-label-sm text-secondary font-semibold">
+<span class="material-symbols-outlined text-amber-highlight text-[18px]">bolt</span>
+<span>100% Cashless at 10,000+ Hospitals nationwide • Instant Digital Policy Issuance</span>
+</div>
+</div>
+<!-- Hero Visual Column (Col 5) -->
+<div class="lg:col-span-5 relative mt-space-lg lg:mt-0">
+<div class="relative rounded-3xl overflow-hidden shadow-2xl bg-surface-card">
+<!-- Hero Image Provided by User -->
+<img alt="Restore Health Family Consultation &amp; Personal Trauma Protection Shield" class="w-full h-[480px] object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrA8-4pehKUMdUlciJxQrFa05NIEHXRR1WQ9lHdPoz0q7pqYG5yy9dyLh97yB79NCdunIW_RCSr_1orYcAhwTUCNvoEIyAPBSMNlCHyuw0oLcXZ1pEQMU4OgJT0jjZa881t_i3Ma3zsTeHdPU7dV3rc94-ATqukkd5-n7sQm-_OJKh_6EUfjXzeyNTZlZP6Hhqo6V2Da3eZG03tob2N1ZqkaZfdIP8ZOvOtyXqbo-X3w"/>
+<!-- Gradient Scrim for Card Overlays -->
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-primary/30 pointer-events-none"></div>
+<!-- Floating Card Top Right -->
+<div class="absolute top-4 right-4 bg-surface-card/90 backdrop-blur-md rounded-2xl p-3 shadow-lg flex items-center gap-2.5 max-w-[240px]">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-fixed text-[18px]">verified_user</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface font-bold truncate">Shield Status: Active</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">100% Cashless Sync</span>
+</div>
+</div>
+<!-- Floating Card Bottom Left -->
+<div class="absolute bottom-5 left-4 right-4 bg-surface-card/95 backdrop-blur-md rounded-2xl p-4 shadow-xl flex items-center justify-between gap-3">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-2xl bg-mint-subtle flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-[22px]">emergency</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Emergency Trauma Payout</span>
+<span class="font-title-md text-title-md text-on-surface font-extrabold truncate">₹15,00,000 Approved</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-[24px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<!-- Bottom Floating Badge (Decorative Accent) -->
+<div class="absolute -bottom-4 right-6 bg-primary-container text-on-primary px-4 py-2 rounded-full shadow-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-amber-highlight">local_hospital</span>
+<span class="font-label-sm text-label-sm tracking-wide">NABH Priority Desk: 24/7 Allotment</span>
+</div>
+</div>
+</div>
+<!-- 4-Item Trust Grid Bar -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md mt-space-2xl">
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm hover:shadow-md transition-shadow flex items-start gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center shrink-0 text-secondary">
+<span class="material-symbols-outlined text-[20px]">assignment_turned_in</span>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold">100% Paperless Claims</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Direct WhatsApp &amp; web instant intimation portal.</p>
+</div>
+</div>
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm hover:shadow-md transition-shadow flex items-start gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center shrink-0 text-secondary">
+<span class="material-symbols-outlined text-[20px]">domain</span>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold">10,000+ Cashless Hospitals</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Pan-India immediate trauma and emergency bed entry.</p>
+</div>
+</div>
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm hover:shadow-md transition-shadow flex items-start gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center shrink-0 text-secondary">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold">Up to ₹25 Lakhs Cover</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Total trauma, disability, and income preservation backup.</p>
+</div>
+</div>
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm hover:shadow-md transition-shadow flex items-start gap-3">
+<div class="w-10 h-10 rounded-xl bg-gold-light flex items-center justify-center shrink-0 text-amber-highlight">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold">4.9 / 5 Clinical Rating</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Trusted by over 40,000+ protected families across India.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: INTERACTIVE CALCULATOR & COVERAGE ESTIMATOR -->
+<section class="w-full py-space-2xl bg-surface-container-low" id="calculator">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="bg-surface-card rounded-3xl p-space-xl shadow-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Selector Column -->
+<div class="lg:col-span-7 flex flex-col">
+<div class="inline-flex items-center gap-2 text-secondary font-label-sm text-label-sm tracking-wider uppercase mb-space-xs">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+              Smart Underwriting Engine
+            </div>
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-space-md">
+              Estimate Your Family Protection Plan &amp; Premium
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-lg">
+              Adjust coverage variables to configure your financial safety net. All plans include 24/7 direct trauma triage and zero deductible allocations.
+            </p>
+<!-- Beneficiary Selector -->
+<label class="font-label-lg text-label-lg text-on-surface mb-2 block">1. Select Protected Profile:</label>
+<div class="grid grid-cols-3 gap-space-sm mb-space-lg" id="profile-selector">
+<button class="calc-type-btn active py-3 px-4 rounded-xl text-center font-label-lg text-label-lg transition-all bg-primary-container text-on-primary shadow-sm" data-multiplier="1" type="button">
+                Individual
+              </button>
+<button class="calc-type-btn py-3 px-4 rounded-xl text-center font-label-lg text-label-lg transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-multiplier="1.8" type="button">
+                Family (2A + 2C)
+              </button>
+<button class="calc-type-btn py-3 px-4 rounded-xl text-center font-label-lg text-label-lg transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-multiplier="1.4" type="button">
+                Senior Parents
+              </button>
+</div>
+<!-- Sum Assured Selector -->
+<label class="font-label-lg text-label-lg text-on-surface mb-2 block">2. Select Sum Assured Trauma Shield:</label>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm" id="sum-selector">
+<button class="sum-btn py-2.5 px-3 rounded-xl text-center font-label-lg text-label-lg bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-all" data-base="499" data-sum="₹5,00,000" type="button">
+                ₹5 Lakhs
+              </button>
+<button class="sum-btn active py-2.5 px-3 rounded-xl text-center font-label-lg text-label-lg bg-primary-container text-on-primary transition-all shadow-sm" data-base="799" data-sum="₹10,00,000" type="button">
+                ₹10 Lakhs
+              </button>
+<button class="sum-btn py-2.5 px-3 rounded-xl text-center font-label-lg text-label-lg bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-all" data-base="1199" data-sum="₹15,00,000" type="button">
+                ₹15 Lakhs
+              </button>
+<button class="sum-btn py-2.5 px-3 rounded-xl text-center font-label-lg text-label-lg bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-all" data-base="1799" data-sum="₹25,00,000" type="button">
+                ₹25 Lakhs
+              </button>
+</div>
+</div>
+<!-- Dynamic Output Card -->
+<div class="lg:col-span-5 bg-surface-container rounded-2xl p-space-lg flex flex-col justify-between">
+<div class="space-y-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Targeted Protection</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary font-bold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Instant Underwriting
+                </span>
+</div>
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Accidental Death &amp; PTD Cover</span>
+<div class="font-headline-xl text-headline-xl text-primary font-extrabold tracking-tight" id="display-sum">₹10,00,000</div>
+</div>
+<!-- Quick benefits micro checklist -->
+<div class="space-y-2 pt-2">
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px]">check_circle</span>
+<span>100% Cashless ICU &amp; Emergency Hospitalization</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px]">check_circle</span>
+<span>Child Education Grant Included</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px]">check_circle</span>
+<span>7-Day Freelook Guarantee Protected</span>
+</div>
+</div>
+</div>
+<!-- Price Output & CTA -->
+<div class="pt-space-md mt-space-md">
+<div class="flex items-baseline justify-between mb-space-sm">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Calculated Contribution:</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg text-secondary font-extrabold" id="display-premium">₹799</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ year</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-mint-subtle text-secondary font-bold px-2.5 py-1 rounded-full" id="display-daily">Only ₹2.19 / day</span>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 bg-primary hover:bg-emerald-deep text-on-primary font-label-lg text-label-lg py-3.5 rounded-full transition-all shadow-md" href="https://wa.me/919205456671?text=Hi%20Restore%20Health,%20I%20want%20to%20activate%20Personal%20Accident%20Shield" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+                Quick Activate via WhatsApp
+              </a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: ACCIDENT PROTECTION TIERS / PLANS GRID -->
+<section class="w-full py-space-2xl" id="plans">
+<div class="max-w-7xl mx-auto px-margin">
+<!-- Section Header -->
+<div class="text-center max-w-2xl mx-auto mb-space-2xl">
+<span class="font-label-sm text-label-sm text-secondary font-bold tracking-widest uppercase">Engineered For Resilience</span>
+<h2 class="font-headline-xl text-headline-xl text-on-background mt-1 mb-space-sm">
+          Guaranteed Personal Accident Shield Plans
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Transparent clinical allocations with zero hidden deductions. Transparent claims backed by institutional partners.
+        </p>
+</div>
+<!-- 4 Plans Responsive Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg items-stretch">
+<!-- Tier 1: Essential Trauma Shield -->
+<div class="bg-surface-card rounded-3xl p-space-lg shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-center mb-space-sm">
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface-variant px-2.5 py-1 rounded-full uppercase tracking-wider font-semibold">Tier 01</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-bold">Essential Trauma Shield</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 mb-space-md">Foundational coverage for sudden transit and workplace mishaps.</p>
+<div class="py-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sum Assured</span>
+<div class="font-headline-lg text-headline-lg text-primary font-extrabold">₹5,00,000</div>
+</div>
+<div class="my-space-md space-y-2.5 font-body-sm text-body-sm text-on-surface">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>Accidental Death Cover (100%)</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>Permanent Total Disability (100%)</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>Road Ambulance Cover up to ₹5,000</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>24/7 Digital Clinical Triage</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-md">
+<div class="flex items-baseline gap-1 mb-space-md">
+<span class="font-headline-sm text-headline-sm text-on-surface font-extrabold">₹499</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ year + GST</span>
+</div>
+<button class="w-full py-3 rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-lg text-label-lg transition-colors">
+              Select Essential
+            </button>
+</div>
+</div>
+<!-- Tier 2: Comprehensive Family Shield (Featured) -->
+<div class="relative bg-surface-card rounded-3xl p-space-lg shadow-2xl flex flex-col justify-between -translate-y-2">
+<!-- Featured Badge -->
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-amber-highlight text-on-primary font-label-sm text-label-sm uppercase tracking-widest px-4 py-1 rounded-full shadow-md font-bold">
+            Most Popular Choice
+          </div>
+<div>
+<div class="flex justify-between items-center mb-space-sm pt-2">
+<span class="font-label-sm text-label-sm bg-mint-subtle text-secondary px-2.5 py-1 rounded-full uppercase tracking-wider font-bold">Tier 02 • Family</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold">Comprehensive Family Shield</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 mb-space-md">Complete dual trauma, dependent care, and accidental fracture relief.</p>
+<div class="py-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sum Assured</span>
+<div class="font-headline-lg text-headline-lg text-secondary font-extrabold">₹12,00,000</div>
+</div>
+<div class="my-space-md space-y-2.5 font-body-sm text-body-sm text-on-surface">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span class="font-semibold">Accidental Death Payout (100%)</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>Permanent Total &amp; Partial Disability</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>Fractures &amp; Burns Trauma Grant (₹50k)</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>Child Education Support Grant (₹1 Lakh)</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>Cashless 10,000+ Hospital Network</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>Dedicated Single-Point Claims Manager</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-md">
+<div class="flex items-baseline gap-1 mb-space-md">
+<span class="font-headline-sm text-headline-sm text-primary font-extrabold">₹999</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ year (Inc. GST)</span>
+</div>
+<button class="w-full py-3.5 rounded-full bg-primary hover:bg-emerald-deep text-on-primary font-label-lg text-label-lg transition-all shadow-md">
+              Select Comprehensive
+            </button>
+</div>
+</div>
+<!-- Tier 3: Elite Platinum Shield -->
+<div class="bg-surface-card rounded-3xl p-space-lg shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-center mb-space-sm">
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface-variant px-2.5 py-1 rounded-full uppercase tracking-wider font-semibold">Tier 03</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-bold">Elite Platinum Shield</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 mb-space-md">High-altitude protection including air-ambulance and global support.</p>
+<div class="py-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sum Assured</span>
+<div class="font-headline-lg text-headline-lg text-primary font-extrabold">₹25,00,000</div>
+</div>
+<div class="my-space-md space-y-2.5 font-body-sm text-body-sm text-on-surface">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>Permanent Disability (125% payout bonus)</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>ICU Incidental Daily Allowance ₹5,000/day</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>Emergency Air Ambulance Facilitation</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>Global Emergency Repatriation Support</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>Instant Direct UPI Claim Disbursement</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-md">
+<div class="flex items-baseline gap-1 mb-space-md">
+<span class="font-headline-sm text-headline-sm text-on-surface font-extrabold">₹1,999</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ year (Inc. GST)</span>
+</div>
+<button class="w-full py-3 rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-lg text-label-lg transition-colors">
+              Select Elite Platinum
+            </button>
+</div>
+</div>
+<!-- Tier 4: Custom Enterprise Shield -->
+<div class="bg-surface-container rounded-3xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-center mb-space-sm">
+<span class="font-label-sm text-label-sm bg-surface-card text-primary px-2.5 py-1 rounded-full uppercase tracking-wider font-semibold">Tier 04 • Corporate</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-bold">Custom Enterprise &amp; Fleet</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 mb-space-md">Bespoke risk pool coverage for tech workforces, logistics, and field teams.</p>
+<div class="py-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sum Assured</span>
+<div class="font-headline-lg text-headline-lg text-primary font-extrabold">Up to ₹1 Cr</div>
+</div>
+<div class="my-space-md space-y-2.5 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>Automated Roster Bulk Enrolment API</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>Consolidated Corporate GST Invoicing</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>Dedicated SLA Underwriting Manager</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">check_circle</span>
+<span>Custom Group Hazard Add-ons</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-md">
+<div class="mb-space-md">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Custom Rates</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Volume discounts applied</span>
+</div>
+<a class="w-full inline-flex items-center justify-center py-3 rounded-full bg-surface-card hover:bg-surface-bright text-primary font-label-lg text-label-lg shadow-sm transition-colors" href="https://wa.me/919205456671?text=Requesting%20Corporate%20Accident%20Cover%20Quote" rel="noopener noreferrer" target="_blank">
+              Request Enterprise Quote
+            </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: AUTONOMOUS 4-STEP EMERGENCY CLAIM PROTOCOL -->
+<section class="w-full py-space-2xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="max-w-2xl mb-space-2xl">
+<span class="font-label-sm text-label-sm text-secondary font-bold tracking-widest uppercase">Streamlined Transparency</span>
+<h2 class="font-headline-xl text-headline-xl text-on-background mt-1 mb-space-sm">
+          Autonomous 4-Step Claim Protocol
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Emergency response should not involve tedious paper trails. Our instant triage protocol operates round-the-clock nationwide.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- Step 01 -->
+<div class="bg-surface-card rounded-3xl p-space-lg shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="absolute top-4 right-4 font-headline-xl text-headline-xl font-extrabold text-surface-container select-none">
+            01
+          </div>
+<div>
+<div class="w-12 h-12 rounded-2xl bg-mint-subtle flex items-center justify-center text-secondary mb-space-md">
+<span class="material-symbols-outlined text-[24px]">chat</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-bold mb-2">Immediate Incident Intimation</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Initiate claims within 48 hours via 1-click WhatsApp intimation or our toll-free trauma line <strong class="text-on-surface">1800-419-5868</strong>.
+            </p>
+</div>
+<div class="pt-space-md mt-space-md font-label-sm text-label-sm text-secondary font-semibold">
+            • Instant Ticket Generation
+          </div>
+</div>
+<!-- Step 02 -->
+<div class="bg-surface-card rounded-3xl p-space-lg shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="absolute top-4 right-4 font-headline-xl text-headline-xl font-extrabold text-surface-container select-none">
+            02
+          </div>
+<div>
+<div class="w-12 h-12 rounded-2xl bg-mint-subtle flex items-center justify-center text-secondary mb-space-md">
+<span class="material-symbols-outlined text-[24px]">badge</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-bold mb-2">Cashless Hospital Admission</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Present your Restore Health digital e-card at any of our 10,000+ NABH network hospitals for deposit-free bed entry.
+            </p>
+</div>
+<div class="pt-space-md mt-space-md font-label-sm text-label-sm text-secondary font-semibold">
+            • Zero Upfront Hospital Deposit
+          </div>
+</div>
+<!-- Step 03 -->
+<div class="bg-surface-card rounded-3xl p-space-lg shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="absolute top-4 right-4 font-headline-xl text-headline-xl font-extrabold text-surface-container select-none">
+            03
+          </div>
+<div>
+<div class="w-12 h-12 rounded-2xl bg-mint-subtle flex items-center justify-center text-secondary mb-space-md">
+<span class="material-symbols-outlined text-[24px]">document_scanner</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-bold mb-2">Digital Document Verification</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Upload discharge summaries, MLC/FIR copy (if applicable), and diagnostic bills through our 256-bit encrypted portal.
+            </p>
+</div>
+<div class="pt-space-md mt-space-md font-label-sm text-label-sm text-secondary font-semibold">
+            • 100% Paperless Upload
+          </div>
+</div>
+<!-- Step 04 -->
+<div class="bg-surface-card rounded-3xl p-space-lg shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="absolute top-4 right-4 font-headline-xl text-headline-xl font-extrabold text-surface-container select-none">
+            04
+          </div>
+<div>
+<div class="w-12 h-12 rounded-2xl bg-mint-subtle flex items-center justify-center text-secondary mb-space-md">
+<span class="material-symbols-outlined text-[24px]">account_balance_wallet</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-bold mb-2">Fast-Track Payout Settlement</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Direct bank transfer via NEFT or UPI within 48 to 72 business hours accompanied by real-time SMS status dispatches.
+            </p>
+</div>
+<div class="pt-space-md mt-space-md font-label-sm text-label-sm text-secondary font-semibold">
+            • Direct Account Credit
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: MANDATORY STATUTORY DISCLOSURE & REFUND POLICY (7-DAY FREELOOK GUARANTEE) -->
+<section class="w-full py-space-xl">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="bg-gold-light/40 rounded-3xl p-space-xl shadow-sm relative overflow-hidden">
+<div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-lg">
+<div class="flex items-start gap-4 max-w-3xl">
+<div class="w-12 h-12 rounded-2xl bg-gold-light flex items-center justify-center text-amber-highlight shrink-0 shadow-sm mt-1">
+<span class="material-symbols-outlined text-[28px]">policy</span>
+</div>
+<div>
+<div class="inline-flex items-center gap-1.5 font-label-sm text-label-sm text-tertiary-container uppercase tracking-wider font-bold mb-1">
+<span class="w-2 h-2 rounded-full bg-amber-highlight"></span> Statutory Disclosure &amp; Consumer Protection • Mandatory Protocol
+              </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-extrabold mb-space-sm">
+                Refund Policy &amp; 7-Day Freelook Guarantee
+              </h3>
+<!-- Verbatim reference text as mandated -->
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                After the policy or service enrollment is issued and active, the applicable coverage reserve is transferred instantly to the respective institutional underwriting service partner. Therefore, there will be no policy cancellation and no refund after the service/policy has been issued. The official freelook evaluation period spans <strong>7 working days</strong> from the date of enrollment. Once this period elapses, the policy premium is non-refundable and cannot be revoked.
+              </p>
+</div>
+</div>
+<a class="shrink-0 inline-flex items-center gap-2 bg-surface-card hover:bg-surface-bright text-primary font-label-lg text-label-lg px-6 py-3.5 rounded-full shadow-sm transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+            Review Full Policy Terms
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 6: COMPARISON MATRIX -->
+<section class="w-full py-space-2xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="text-center max-w-2xl mx-auto mb-space-2xl">
+<span class="font-label-sm text-label-sm text-secondary font-bold tracking-widest uppercase">Coverage Differentiation</span>
+<h2 class="font-headline-xl text-headline-xl text-on-background mt-1 mb-space-sm">
+          Standard Mediclaim vs. Restore Personal Accident Protection
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          See why specialized accident protection bridges the critical survival and income gaps left by standard hospitalization insurance.
+        </p>
+</div>
+<!-- Comparative Table Container -->
+<div class="bg-surface-card rounded-3xl shadow-lg overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container">
+<th class="py-space-md px-space-lg font-title-md text-title-md text-on-surface w-2/5">Feature &amp; Benefit Parameter</th>
+<th class="py-space-md px-space-lg font-title-md text-title-md text-on-surface-variant w-3/10">Standard Mediclaim</th>
+<th class="py-space-md px-space-lg font-title-md text-title-md text-secondary w-3/10 bg-mint-subtle/50">
+<div class="flex items-center gap-2">
+<span>Restore Accident Cover</span>
+<span class="font-label-sm text-label-sm bg-secondary text-on-secondary px-2 py-0.5 rounded-full">Recommended</span>
+</div>
+</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md">
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="py-space-md px-space-lg font-semibold text-on-surface">Accidental Death Benefit</td>
+<td class="py-space-md px-space-lg text-on-surface-variant">No (Only pays actual hospital bills)</td>
+<td class="py-space-md px-space-lg font-bold text-secondary bg-mint-subtle/30">100% Lump Sum Payout directly to family</td>
+</tr>
+<tr class="bg-surface-container-low/40 hover:bg-surface-container-lowest transition-colors">
+<td class="py-space-md px-space-lg font-semibold text-on-surface">Permanent Disability Support</td>
+<td class="py-space-md px-space-lg text-on-surface-variant">Excluded or heavily restricted</td>
+<td class="py-space-md px-space-lg font-bold text-secondary bg-mint-subtle/30">100% Guaranteed Disbursement based on schedule</td>
+</tr>
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="py-space-md px-space-lg font-semibold text-on-surface">Loss of Income Replacement</td>
+<td class="py-space-md px-space-lg text-on-surface-variant">Zero payout for recovery days</td>
+<td class="py-space-md px-space-lg font-bold text-secondary bg-mint-subtle/30">Weekly income support during temporary total disability</td>
+</tr>
+<tr class="bg-surface-container-low/40 hover:bg-surface-container-lowest transition-colors">
+<td class="py-space-md px-space-lg font-semibold text-on-surface">Deductibles &amp; Copayment</td>
+<td class="py-space-md px-space-lg text-on-surface-variant">10% – 20% co-pay commonly applied</td>
+<td class="py-space-md px-space-lg font-bold text-secondary bg-mint-subtle/30">Zero Copay / 100% Clean Fixed Payout</td>
+</tr>
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="py-space-md px-space-lg font-semibold text-on-surface">Pre-existing Disease Scrutiny</td>
+<td class="py-space-md px-space-lg text-on-surface-variant">Strict 2 to 4 year waiting periods</td>
+<td class="py-space-md px-space-lg font-bold text-secondary bg-mint-subtle/30">Zero Waiting Period (Active Day 1 of issuance)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 7: FREQUENTLY ASKED QUESTIONS -->
+<section class="w-full py-space-2xl">
+<div class="max-w-4xl mx-auto px-margin">
+<div class="text-center mb-space-2xl">
+<span class="font-label-sm text-label-sm text-secondary font-bold tracking-widest uppercase">Clear Guidance</span>
+<h2 class="font-headline-xl text-headline-xl text-on-background mt-1 mb-space-sm">
+          Frequently Asked Questions
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Everything you need to know about our trauma allocations, coverage timelines, and statutory safeguards.
+        </p>
+</div>
+<!-- Accordion Stack -->
+<div class="space-y-space-md" id="faq-accordion">
+<!-- Q1 -->
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm">
+<button aria-expanded="false" class="faq-toggle w-full flex items-center justify-between text-left gap-4">
+<span class="font-title-md text-title-md text-on-surface font-bold">Can I purchase Personal Accident Cover if I already have standard health insurance?</span>
+<span class="material-symbols-outlined text-secondary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden mt-3 pt-3 font-body-sm text-body-sm text-on-surface-variant">
+            Yes, absolutely. Personal accident protection is completely complementary to your regular mediclaim. Unlike standard hospital indemnity policies which only reimburse actual medical bills, our accident shield delivers a 100% lump-sum compensation directly to you or your nominee. It does not affect the No Claim Bonus (NCB) of your existing health plan.
+          </div>
+</div>
+<!-- Q2 -->
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm">
+<button aria-expanded="false" class="faq-toggle w-full flex items-center justify-between text-left gap-4">
+<span class="font-title-md text-title-md text-on-surface font-bold">What is covered under Permanent Total Disability (PTD)?</span>
+<span class="material-symbols-outlined text-secondary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden mt-3 pt-3 font-body-sm text-body-sm text-on-surface-variant">
+            Permanent Total Disability (PTD) covers severe, irreversible bodily impairments resulting from an accident, such as the total loss of sight in both eyes, amputation or loss of use of both limbs/hands/feet, permanent speech impairment, or irreversible paralysis. In all such validated circumstances, 100% of the selected Sum Assured is disbursed directly without hospital bill limitations.
+          </div>
+</div>
+<!-- Q3 -->
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm">
+<button aria-expanded="false" class="faq-toggle w-full flex items-center justify-between text-left gap-4">
+<span class="font-title-md text-title-md text-on-surface font-bold">How quickly does the coverage start after payment?</span>
+<span class="material-symbols-outlined text-secondary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden mt-3 pt-3 font-body-sm text-body-sm text-on-surface-variant">
+            Your protective shield activates instantaneously upon successful digital transaction processing. There is zero waiting time, zero medical check-up requirements, and no physical paperwork. Your authenticated policy credentials and digital emergency card are generated and dispatched instantly via WhatsApp and registered email.
+          </div>
+</div>
+<!-- Q4 -->
+<div class="bg-surface-card rounded-2xl p-space-md shadow-sm">
+<button aria-expanded="false" class="faq-toggle w-full flex items-center justify-between text-left gap-4">
+<span class="font-title-md text-title-md text-on-surface font-bold">How does the 7-Day Freelook Guarantee work?</span>
+<span class="material-symbols-outlined text-secondary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden mt-3 pt-3 font-body-sm text-body-sm text-on-surface-variant">
+            You enjoy an official 7 working day freelook window from the moment your policy is issued. If you decide that the coverage does not fit your family's criteria, you may submit a cancellation request through our claims desk prior to institutional underwriting allocation for a prompt, hassle-free cancellation. After this window concludes, reserves are finalized and premiums are non-refundable.
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 8: URGENT EMERGENCY CALLOUT BANNER -->
+<section class="w-full pb-space-2xl pt-space-md">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="bg-primary-container text-on-primary rounded-3xl p-space-xl shadow-2xl relative overflow-hidden">
+<div class="absolute -right-12 -top-12 w-64 h-64 bg-secondary-container/10 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex flex-col lg:flex-row items-center justify-between gap-space-xl relative z-10">
+<div class="max-w-2xl text-center lg:text-left">
+<div class="inline-flex items-center gap-2 bg-mint-subtle/20 text-on-primary px-3 py-1 rounded-full font-label-sm text-label-sm mb-space-md">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed animate-ping"></span>
+              24/7 Clinical Emergency Triage Desk Active Across India
+            </div>
+<h2 class="font-headline-lg text-headline-lg font-extrabold mb-space-xs text-on-primary">
+              Need Immediate Emergency Trauma Assistance or Claim Intimation?
+            </h2>
+<p class="font-body-md text-body-md text-on-primary-container">
+              Our NABH priority triage officers are available 24 hours a day, 365 days a year to arrange instant cashless beds and emergency trauma coordination.
+            </p>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-space-md shrink-0">
+<a class="inline-flex items-center gap-2 bg-surface-card text-primary font-label-lg text-label-lg px-6 py-4 rounded-full shadow-lg hover:bg-surface-bright transition-all" href="tel:18004195868">
+<span class="material-symbols-outlined text-[20px] text-amber-highlight">call</span>
+              Call 1800-419-5868
+            </a>
+<a class="inline-flex items-center gap-2 bg-secondary text-on-secondary font-label-lg text-label-lg px-6 py-4 rounded-full shadow-lg hover:opacity-95 transition-all" href="https://wa.me/919205456671" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+              Chat on WhatsApp (+91 9205456671)
+            </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Dynamic Calculator Micro-Interactions
+  (function() {
+    let currentMultiplier = 1;
+    let currentBase = 799;
+    let currentSum = "₹10,00,000";
+
+    const displaySum = document.getElementById('display-sum');
+    const displayPremium = document.getElementById('display-premium');
+    const displayDaily = document.getElementById('display-daily');
+
+    function updateCalculator() {
+      const finalPrice = Math.round(currentBase * currentMultiplier);
+      const dailyPrice = (finalPrice / 365).toFixed(1);
+
+      if (displaySum) displaySum.innerText = currentSum;
+      if (displayPremium) displayPremium.innerText = '₹' + finalPrice;
+      if (displayDaily) displayDaily.innerText = 'Only ₹' + dailyPrice + ' / day';
+    }
+
+    // Profile selectors
+    document.querySelectorAll('.calc-type-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('.calc-type-btn').forEach(b => {
+          b.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+          b.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+        this.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        this.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+        currentMultiplier = parseFloat(this.getAttribute('data-multiplier') || '1');
+        updateCalculator();
+      });
+    });
+
+    // Sum Assured selectors
+    document.querySelectorAll('.sum-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('.sum-btn').forEach(b => {
+          b.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+          b.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+        this.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        this.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+        currentBase = parseInt(this.getAttribute('data-base') || '799', 10);
+        currentSum = this.getAttribute('data-sum') || '₹10,00,000';
+        updateCalculator();
+      });
+    });
+
+    // Accordion Micro-Interactions
+    document.querySelectorAll('.faq-toggle').forEach(button => {
+      button.addEventListener('click', () => {
+        const content = button.nextElementSibling;
+        const icon = button.querySelector('.material-symbols-outlined');
+        const isOpen = !content.classList.contains('hidden');
+
+        // Close all
+        document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+        document.querySelectorAll('.faq-toggle .material-symbols-outlined').forEach(i => i.style.transform = 'rotate(0deg)');
+
+        if (!isOpen) {
+          content.classList.remove('hidden');
+          if (icon) icon.style.transform = 'rotate(180deg)';
+        }
+      });
+    });
+  })();
+</script></main><footer class="w-full bg-surface-container text-on-surface py-space-2xl border-t border-border-glass"><div class="max-w-7xl mx-auto px-margin"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl mb-space-2xl"><div><div class="flex items-center gap-space-sm mb-space-md"><img alt="Restore Health Services Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrA8-4pehKUMdUlciJxQrFa05NIEHXRR1WQ9lHdPoz0q7pqYG5yy9dyLh97yB79NCdunIW_RCSr_1orYcAhwTUCNvoEIyAPBSMNlCHyuw0oLcXZ1pEQMU4OgJT0jjZa881t_i3Ma3zsTeHdPU7dV3rc94-ATqukkd5-n7sQm-_OJKh_6EUfjXzeyNTZlZP6Hhqo6V2Da3eZG03tob2N1ZqkaZfdIP8ZOvOtyXqbo-X3w"/><span class="font-title-md text-title-md text-primary font-bold">Restore Health</span></div><p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">NABH-compliant digital primary healthcare network delivering instant emergency triage, specialized accident coverage, and door-to-door medical support.</p><div class="space-y-1 font-body-sm text-body-sm text-on-surface-variant"><p><span class="font-semibold text-on-surface">GSTIN:</span> 09AAQCR1885F1ZU</p><p><span class="font-semibold text-on-surface">CIN:</span> U86909UW2026OPC257013</p></div></div><div><h4 class="font-title-md text-title-md text-primary font-bold mb-space-md">Clinical Services</h4><ul class="space-y-space-sm font-body-sm text-body-sm"><li data-path="accident-cover"><a class="text-on-surface-variant hover:text-secondary transition-colors" data-path="accident-cover" href="#">Accident Cover Protection</a></li><li><a class="text-on-surface-variant hover:text-secondary transition-colors" data-path="hospicash" href="#">Daily Hospicash Allowance</a></li><li><a class="text-on-surface-variant hover:text-secondary transition-colors" data-path="blood-test" href="#">Home Blood Diagnostic Tests</a></li><li><a class="text-on-surface-variant hover:text-secondary transition-colors" data-path="online-medicine" href="#">Prescription Medicine Refills</a></li><li><a class="text-on-surface-variant hover:text-secondary transition-colors" data-path="doctor-consultation" href="#">Tele-Doctor Consultations</a></li><li><a class="text-on-surface-variant hover:text-secondary transition-colors" data-path="certifications" href="#">ISO &amp; NABH Compliance</a></li></ul></div><div><h4 class="font-title-md text-title-md text-primary font-bold mb-space-md">Corporate Office</h4><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-md">Office No. S-204, Second Floor, A-1, Sector 59, Noida, Gautam Buddha Nagar, Uttar Pradesh 201301</p><div class="space-y-1 font-body-sm text-body-sm"><p class="text-on-surface-variant"><span class="font-semibold text-on-surface">Hotline:</span> 1800-419-5868</p><p class="text-on-surface-variant"><span class="font-semibold text-on-surface">WhatsApp:</span> +91 9205456671</p><p class="text-on-surface-variant"><span class="font-semibold text-on-surface">Email:</span> support@restorehealthservices.in</p></div></div><div><h4 class="font-title-md text-title-md text-primary font-bold mb-space-md">7-Day Guarantee</h4><div class="bg-surface-card p-space-md rounded-xl shadow-[0_2px_4px_rgba(15,56,42,0.02)] mb-space-md"><div class="flex items-center gap-1.5 text-secondary font-label-lg text-label-lg mb-1"><span class="material-symbols-outlined text-[18px]">verified_user</span>Freelook Policy</div><p class="font-body-sm text-body-sm text-on-surface-variant">Review your subscription risk-free. Cancel within 7 working days for a 100% immediate processing refund guarantee.</p></div><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block">Operational Hours: 24/7/365</span></div></div><div class="pt-space-lg border-t border-border-glass flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-on-surface-variant"><p>© 2026 Restore Health Services (OPC) Pvt. Ltd. All rights reserved.</p><div class="flex items-center gap-space-lg"><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a><a class="hover:text-primary transition-colors" href="#">Terms of Service</a><a class="hover:text-primary transition-colors" href="#">Grievance Redressal</a><a class="hover:text-primary transition-colors" href="#">Regulatory Disclosures</a></div></div></div></footer></body></html>

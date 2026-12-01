@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth antialiased" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="web_standard" name="shell-type"/>
+<title>RESTORE Health Systems | Autonomous Health &amp; Membership Ecosystem</title>
+<!-- Premium Fonts: Plus Jakarta Sans & Outfit -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&amp;display=swap" rel="stylesheet"/>
+<!-- Google Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+        background-color: #F8FCF9;
+        color: #0c2018;
+      }
+      .font-display {
+        font-family: 'Outfit', sans-serif;
+      }
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+    /* Modern Glass & Specular Effects */
+    .glass-specular {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0.55) 100%);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      box-shadow: 0 20px 45px -12px rgba(10, 41, 30, 0.06), 0 1px 3px 0 rgba(10, 41, 30, 0.04), inset 0 1px 1px 0 rgba(255, 255, 255, 0.9);
+    }
+    .glass-card-hover {
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .glass-card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 25px 50px -12px rgba(16, 185, 129, 0.16), 0 0 0 1px rgba(16, 185, 129, 0.25);
+    }
+    .ambient-glow-emerald {
+      background: radial-gradient(circle, rgba(52, 211, 153, 0.18) 0%, rgba(16, 185, 129, 0.06) 45%, transparent 75%);
+    }
+    .ambient-glow-mint {
+      background: radial-gradient(circle, rgba(167, 243, 208, 0.28) 0%, rgba(240, 253, 244, 0.08) 60%, transparent 80%);
+    }
+    .carousel-no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .carousel-no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#002217",
+            "emerald-deep": "#08281D",
+            "secondary": "#007a53",
+            "secondary-container": "#6cf8bb",
+            "secondary-fixed": "#4edea3",
+            "secondary-fixed-dim": "#34d399",
+            "mint-subtle": "#E7F8F0",
+            "surface-canvas": "#F8FCF9",
+            "amber-highlight": "#F59E0B",
+            "gold-light": "#FEF3C7",
+            "border-glass": "rgba(255, 255, 255, 0.75)",
+            "border-glow": "rgba(16, 185, 129, 0.25)"
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Outfit"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-[#F8FCF9] text-[#13251e] selection:bg-secondary-fixed selection:text-emerald-deep relative overflow-x-hidden">
+<!-- ========================================================
+       TOP UTILITY BADGE & ULTRA-GLOSSY NAVBAR
+       ======================================================== -->
+<header class="fixed top-0 w-full z-50 transition-all duration-300">
+<!-- Live 2026 Micro Banner -->
+<div class="bg-emerald-deep text-[#a5d0bc] border-b border-emerald-800/40 py-1.5 px-4 text-center text-[11px] font-semibold tracking-wider uppercase flex items-center justify-center gap-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-900/90 text-secondary-fixed font-bold border border-emerald-500/30 text-[10px] shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed animate-ping"></span>
+        2026 Live Protocol
+      </span>
+<span class="hidden sm:inline text-white/90">Autonomous Health Tech &amp; Synchronized Care Infrastructure</span>
+<span class="text-white/30">•</span>
+<span class="text-white/95 font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-secondary-fixed">verified</span>
+        10,000+ Families Protected
+      </span>
+</div>
+<!-- Floating Frosted Glass Navbar -->
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-2.5">
+<div class="rounded-3xl glass-specular px-4 sm:px-6 py-2.5 flex items-center justify-between gap-4 border border-white/70 shadow-[0_12px_35px_rgba(8,40,29,0.06)]">
+<!-- Brand Logo Block -->
+<a class="flex items-center gap-3.5 shrink-0 group" href="#">
+<div class="relative w-11 h-11 rounded-2xl bg-white p-1 shadow-[0_4px_12px_rgba(0,0,0,0.04)] border border-emerald-900/10 flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
+<img alt="Restore Health Logo" class="h-9 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCFoQTAH0OUzZDDKu_FZkfAGQY1-NK5lYuTV27qVXkteUc5c8i6_LiVXEZ6ONGm-6t8LEJoc9E2D6Yc9H6kCC8J9crPIZp1LvycWmJDvZ12K7D5bDQyk0ccnpxFtZtTEhJMvBNKJO_CVfzlN9c9Ph4VqvSC_ESjoGkYP2FTF-auYimWxs2Tn60HC7klTtNWG_WPC1G8zGLuSw7G3E47ft9eUu_RK1RRFDWlTM9qCNaZ"/>
+</div>
+<div class="flex flex-col">
+<span class="font-display font-black text-[21px] tracking-tight text-primary leading-none">RESTORE</span>
+<span class="text-[10px] tracking-widest uppercase text-secondary font-bold mt-0.5">Health Systems</span>
+</div>
+</a>
+<!-- Desktop Pill Nav -->
+<nav class="hidden xl:flex items-center gap-1 bg-[#eef7f2]/80 p-1.5 rounded-full border border-emerald-900/5 text-[13.5px] font-semibold text-[#30483e]">
+<a class="px-4 py-1.5 rounded-full bg-white text-emerald-deep font-bold shadow-sm transition-all" data-path="home" href="#">Home</a>
+<a class="px-3.5 py-1.5 rounded-full hover:text-emerald-deep hover:bg-white/70 transition-all" data-path="blood-test" href="#">Blood Test</a>
+<a class="px-3.5 py-1.5 rounded-full hover:text-emerald-deep hover:bg-white/70 transition-all" data-path="hospicash" href="#">Hospicash</a>
+<a class="px-3.5 py-1.5 rounded-full hover:text-emerald-deep hover:bg-white/70 transition-all" data-path="online-medicine" href="#">Online Medicine</a>
+<a class="px-3.5 py-1.5 rounded-full hover:text-emerald-deep hover:bg-white/70 transition-all" data-path="doctor-consultation" href="#">Doctors</a>
+<a class="px-3.5 py-1.5 rounded-full hover:text-emerald-deep hover:bg-white/70 transition-all" data-path="personal-accident" href="#">Accident Cover</a>
+<a class="px-3.5 py-1.5 rounded-full hover:text-emerald-deep hover:bg-white/70 transition-all" data-path="certifications" href="#">Certifications</a>
+<a class="px-3.5 py-1.5 rounded-full hover:text-emerald-deep hover:bg-white/70 transition-all" data-path="contact-us" href="#">Contact</a>
+</nav>
+<!-- Right Quick Action Cluster -->
+<div class="flex items-center gap-2.5 shrink-0">
+<a class="hidden sm:inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100/60 text-emerald-900 hover:bg-emerald-100 text-[12px] font-bold border border-emerald-300/40 transition-all" data-path="raise-complaint" href="#">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            Emergency Triage
+          </a>
+<a class="hidden md:inline-flex items-center px-4 py-2 rounded-full text-[13.5px] font-bold text-primary hover:bg-emerald-50 transition-all" data-path="login" href="#">
+            Login
+          </a>
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-[13px] font-bold bg-emerald-deep text-white hover:bg-primary shadow-[0_6px_20px_rgba(8,40,29,0.22)] hover:scale-[1.02] transition-all group" data-path="membership" href="#plans">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+<span>Explore Plans</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</header>
+<!-- ========================================================
+       MAIN CONTAINER & AMBIENT MESH GRADIENTS
+       ======================================================== -->
+<main class="w-full pt-32 lg:pt-36 bg-[#F8FCF9] relative overflow-hidden">
+<!-- Luminous Layered Ambient Lights -->
+<div class="absolute top-10 left-1/2 -translate-x-1/2 w-[1300px] h-[640px] ambient-glow-emerald blur-[130px] pointer-events-none -z-10"></div>
+<div class="absolute top-80 right-[-10%] w-[580px] h-[580px] ambient-glow-mint blur-[120px] pointer-events-none -z-10"></div>
+<div class="absolute top-[900px] left-[-8%] w-[620px] h-[620px] ambient-glow-emerald blur-[140px] pointer-events-none -z-10"></div>
+<div class="flex flex-col w-full">
+<!-- ========================================================
+           HERO SECTION: 2026 High-Tech Flagship Aesthetics
+           ======================================================== -->
+<section class="relative w-full pb-20 pt-4 px-6 lg:px-12">
+<div class="max-w-7xl mx-auto">
+<!-- Top Interactive Pill Badge -->
+<div class="flex items-center justify-start mb-6">
+<a class="group inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-specular shadow-sm hover:border-emerald-500/40 transition-all" href="#plans">
+<span class="flex h-2.5 w-2.5 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary"></span>
+</span>
+<span class="text-[11.5px] uppercase tracking-wider text-emerald-deep font-black">Proactive Healthcare Engine</span>
+<span class="text-gray-300">•</span>
+<span class="text-[12px] text-secondary font-bold group-hover:translate-x-0.5 transition-transform flex items-center">
+                Discover 2026 Protection <span class="material-symbols-outlined text-[15px] ml-0.5">arrow_forward</span>
+</span>
+</a>
+</div>
+<!-- Main 12-col Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+<!-- Left Column: Typographic Brilliance & CTAs -->
+<div class="lg:col-span-7 space-y-8">
+<div class="space-y-4">
+<h1 class="font-display text-4xl sm:text-5xl lg:text-[66px] lg:leading-[72px] font-black tracking-tight text-primary">
+                  Better Health Today,<br/>
+<span class="bg-gradient-to-r from-secondary via-emerald-600 to-emerald-950 bg-clip-text text-transparent">
+                    Stronger Tomorrow.
+                  </span>
+</h1>
+<p class="text-base sm:text-lg text-[#3f574d] max-w-xl leading-relaxed font-normal">
+                  Restore Health synchronizes on-demand doctor consultations, zero-delay diagnostic labs, and instant hospicash coverage into one unified medical ecosystem for you and your family.
+                </p>
+</div>
+<!-- Action CTAs with Gloss Effect -->
+<div class="flex flex-wrap items-center gap-4 pt-1">
+<a class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-emerald-deep text-white font-bold text-[15px] shadow-[0_16px_36px_rgba(8,40,29,0.25)] hover:bg-primary hover:shadow-[0_20px_45px_rgba(8,40,29,0.35)] hover:-translate-y-0.5 transition-all group" href="#plans">
+<span>Explore Membership Plans</span>
+<span class="w-6 h-6 rounded-full bg-secondary-fixed text-emerald-deep flex items-center justify-center font-bold group-hover:rotate-45 transition-transform">
+<span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+</span>
+</a>
+<a class="inline-flex items-center gap-2.5 px-6 py-4 rounded-full glass-specular text-primary font-bold text-[15px] shadow-sm hover:bg-white hover:-translate-y-0.5 transition-all" href="#comparison">
+<span class="material-symbols-outlined text-secondary text-[22px]">calendar_month</span>
+<span>Book Doctor Consultation</span>
+</a>
+</div>
+<!-- 3 Micro Clinical Highlight Pills -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-2">
+<div class="p-4 rounded-2xl glass-specular glass-card-hover">
+<div class="flex items-center justify-between mb-2">
+<span class="w-9 h-9 rounded-xl bg-mint-subtle text-secondary flex items-center justify-center shadow-xs">
+<span class="material-symbols-outlined text-[19px]">verified</span>
+</span>
+<span class="px-2.5 py-0.5 rounded-full bg-gold-light text-[#804200] text-[10px] font-extrabold tracking-wider">TOP 1% MDs</span>
+</div>
+<p class="font-bold text-[15px] text-primary">Expert Doctors</p>
+<p class="text-[12px] text-[#4d665c] mt-0.5">Immediate video triage</p>
+</div>
+<div class="p-4 rounded-2xl glass-specular glass-card-hover">
+<div class="flex items-center justify-between mb-2">
+<span class="w-9 h-9 rounded-xl bg-mint-subtle text-secondary flex items-center justify-center shadow-xs">
+<span class="material-symbols-outlined text-[19px]">tune</span>
+</span>
+<span class="px-2.5 py-0.5 rounded-full bg-emerald-100/70 text-emerald-900 text-[10px] font-extrabold tracking-wider">FLEXIBLE</span>
+</div>
+<p class="font-bold text-[15px] text-primary">Personalized Care</p>
+<p class="text-[12px] text-[#4d665c] mt-0.5">Continuous vitals monitoring</p>
+</div>
+<div class="p-4 rounded-2xl glass-specular glass-card-hover">
+<div class="flex items-center justify-between mb-2">
+<span class="w-9 h-9 rounded-xl bg-mint-subtle text-secondary flex items-center justify-center shadow-xs">
+<span class="material-symbols-outlined text-[19px]">lock</span>
+</span>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed/40 text-emerald-950 text-[10px] font-extrabold tracking-wider">HIPAA SECURE</span>
+</div>
+<p class="font-bold text-[15px] text-primary">Zero Breach Guard</p>
+<p class="text-[12px] text-[#4d665c] mt-0.5">End-to-end medical records</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Interactive Clinical Device Card with Floating Badges -->
+<div class="lg:col-span-5 relative">
+<div class="relative rounded-3xl glass-specular p-5 sm:p-6 border border-white/80 shadow-[0_25px_60px_rgba(8,40,29,0.1)]">
+<!-- Card Header -->
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-xl bg-emerald-deep p-1 flex items-center justify-center shadow-xs">
+<img alt="Restore emblem" class="w-full h-full object-contain invert brightness-0" src="https://lh3.googleusercontent.com/aida/ALJJyrCFoQTAH0OUzZDDKu_FZkfAGQY1-NK5lYuTV27qVXkteUc5c8i6_LiVXEZ6ONGm-6t8LEJoc9E2D6Yc9H6kCC8J9crPIZp1LvycWmJDvZ12K7D5bDQyk0ccnpxFtZtTEhJMvBNKJO_CVfzlN9c9Ph4VqvSC_ESjoGkYP2FTF-auYimWxs2Tn60HC7klTtNWG_WPC1G8zGLuSw7G3E47ft9eUu_RK1RRFDWlTM9qCNaZ"/>
+</div>
+<span class="text-[12px] uppercase tracking-wider text-primary font-black">Restore Live Care</span>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 border border-emerald-300/50 text-[11px] font-bold">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+                    ACTIVE MONITORING
+                  </span>
+</div>
+<!-- Hero Image with Overlays -->
+<div class="relative h-72 sm:h-80 rounded-2xl overflow-hidden group shadow-inner">
+<img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="A joyful family laughing together in a sun-drenched modern living room with warm ambient lighting, representing holistic physical and mental health" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1wIPOwhicHzqK7kP306hioZUWBJq_2u6zqOxAjicsKSnyC0agbCEiWqFTnGghoQgIBpDUMcNGO2GWwb-iUWyOSwmQqNiI_7fSkC_W0qalwLHXi3szjiCMjMjaHGaIfxZ9ol1mJRlB4cOuVojFmTpf6n20bz82muzTXABtnM9NTX081hsf375NLnpyIAeOUc5OIhcJjYx5cAmCnnbjez3cCr4e7rPI6Wr7EB0iHAw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-emerald-deep/95 via-emerald-950/40 to-transparent"></div>
+<!-- Floating Doctor Triage Pill -->
+<div class="absolute top-3.5 right-3.5 bg-white/90 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/60 shadow-md flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></div>
+<span class="text-[11.5px] font-bold text-primary">Dr. Triage Online</span>
+</div>
+<!-- Floating Card Content -->
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<div class="flex items-center justify-between mb-1.5">
+<span class="font-display text-[20px] font-extrabold tracking-tight">Family Wellness Coverage</span>
+<div class="flex items-center gap-1 bg-white/20 backdrop-blur-md px-2.5 py-0.5 rounded-full border border-white/25 text-white text-[12px] font-bold">
+<span class="material-symbols-outlined text-[15px] text-amber-highlight" style="font-variation-settings: 'FILL' 1;">star</span>
+                        4.9 / 5.0
+                      </div>
+</div>
+<p class="text-[12.5px] text-white/85 line-clamp-2">Complete nuclear unit health security: 80+ labs, Hospicash allowance, and pediatrician on call.</p>
+</div>
+</div>
+<!-- Modern Feature Badges -->
+<div class="flex items-center gap-2 mt-4 overflow-x-auto pb-1">
+<span class="px-3.5 py-1.5 rounded-full bg-emerald-deep text-white text-[11.5px] font-semibold shrink-0 flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-[15px]">diversity_1</span> Family Floater
+                  </span>
+<span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-900 border border-emerald-200/50 text-[11px] font-semibold shrink-0 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px]">ecg_heart</span> Preventive Diagnostics
+                  </span>
+<span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-900 border border-emerald-200/50 text-[11px] font-semibold shrink-0 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px]">stethoscope</span> Specialist Triage
+                  </span>
+</div>
+<!-- Mini Live Metric Row -->
+<div class="mt-4 pt-4 border-t border-emerald-900/10 grid grid-cols-2 gap-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-mint-subtle text-secondary flex items-center justify-center shrink-0 shadow-xs">
+<span class="material-symbols-outlined text-[20px]">bolt</span>
+</div>
+<div>
+<p class="text-[10px] uppercase text-[#5a7369] font-bold tracking-wider">Avg. Response</p>
+<p class="font-display text-[15px] font-black text-primary">&lt; 90 Seconds</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-gold-light text-[#804200] flex items-center justify-center shrink-0 shadow-xs">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+</div>
+<div>
+<p class="text-[10px] uppercase text-[#5a7369] font-bold tracking-wider">Direct Claims</p>
+<p class="font-display text-[15px] font-black text-primary">100% Digital</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Glass Metric Banner Strip -->
+<div class="mt-16 rounded-3xl glass-specular p-6 sm:p-8 border border-white/80 shadow-[0_16px_40px_rgba(8,40,29,0.04)]">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6 lg:gap-8 divide-y md:divide-y-0 md:divide-x divide-emerald-900/10">
+<div class="flex items-center gap-4 pt-2 md:pt-0">
+<div class="w-12 h-12 rounded-2xl bg-emerald-50 text-secondary flex items-center justify-center shrink-0 border border-emerald-200/50 shadow-xs">
+<span class="material-symbols-outlined text-[26px]">medical_services</span>
+</div>
+<div>
+<p class="font-display text-3xl font-black text-primary tracking-tight">500+</p>
+<p class="text-[13px] text-[#4d665c] font-medium">Vetted MD Specialists</p>
+</div>
+</div>
+<div class="flex items-center gap-4 pt-4 md:pt-0 md:pl-6">
+<div class="w-12 h-12 rounded-2xl bg-emerald-50 text-secondary flex items-center justify-center shrink-0 border border-emerald-200/50 shadow-xs">
+<span class="material-symbols-outlined text-[26px]">biotech</span>
+</div>
+<div>
+<p class="font-display text-3xl font-black text-primary tracking-tight">400+</p>
+<p class="text-[13px] text-[#4d665c] font-medium">Certified Lab Panels</p>
+</div>
+</div>
+<div class="flex items-center gap-4 pt-4 md:pt-0 md:pl-6">
+<div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-700 flex items-center justify-center shrink-0 border border-amber-200/50 shadow-xs">
+<span class="material-symbols-outlined text-[26px]">location_city</span>
+</div>
+<div>
+<p class="font-display text-3xl font-black text-primary tracking-tight">100+</p>
+<p class="text-[13px] text-[#4d665c] font-medium">Pan-India Cities</p>
+</div>
+</div>
+<div class="flex items-center gap-4 pt-4 md:pt-0 md:pl-6">
+<div class="w-12 h-12 rounded-2xl bg-emerald-deep text-secondary-fixed flex items-center justify-center shrink-0 shadow-xs">
+<span class="material-symbols-outlined text-[26px]">thumb_up</span>
+</div>
+<div>
+<p class="font-display text-3xl font-black text-primary tracking-tight">98.4%</p>
+<p class="text-[13px] text-[#4d665c] font-medium">Patient Satisfaction</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================
+           NEW CURVY INTERACTIVE SLIDER / SHOWCASE MODULE
+           ======================================================== -->
+<section class="w-full py-16 px-6 lg:px-12 relative overflow-hidden">
+<div class="max-w-7xl mx-auto space-y-8">
+<!-- Slider Header with Rounded Pebble Controls -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+<div class="space-y-2">
+<div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-100/70 text-emerald-900 border border-emerald-300/40 text-[11px] font-bold uppercase tracking-wider">
+<span class="material-symbols-outlined text-[15px] text-secondary">view_carousel</span>
+<span>Autonomous Care In Action</span>
+</div>
+<h2 class="font-display text-3xl sm:text-4xl font-extrabold text-primary tracking-tight">
+                Experience Synchronized Healthtech
+              </h2>
+</div>
+<!-- Pebble Controls -->
+<div class="flex items-center gap-3">
+<button aria-label="Previous card" class="w-11 h-11 rounded-full glass-specular hover:bg-white text-primary flex items-center justify-center shadow-xs transition-all active:scale-95" onclick="scrollShowcase('left')">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+</button>
+<button aria-label="Next card" class="w-11 h-11 rounded-full bg-emerald-deep hover:bg-primary text-white flex items-center justify-center shadow-md transition-all active:scale-95" onclick="scrollShowcase('right')">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Horizontal Smooth Scrolling Showcase Track -->
+<div class="flex gap-6 overflow-x-auto pb-6 pt-2 carousel-no-scrollbar snap-x snap-mandatory scroll-smooth" id="showcase-carousel">
+<!-- Slide 1 -->
+<div class="min-w-[320px] sm:min-w-[400px] lg:min-w-[440px] rounded-3xl glass-specular p-6 border border-white/90 shadow-[0_16px_40px_rgba(8,40,29,0.06)] snap-start flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<span class="px-3 py-1 rounded-full bg-mint-subtle text-secondary font-bold text-[11px] uppercase tracking-wider border border-emerald-200/50">
+                    Live Diagnostics
+                  </span>
+<div class="flex items-center gap-1 text-amber-500">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-[12px] text-primary">5.0 Triage Score</span>
+</div>
+</div>
+<h3 class="font-display text-xl font-bold text-primary">Instant In-Home Blood Biomarkers</h3>
+<p class="text-[13.5px] text-[#425d51] leading-relaxed">
+                  "Within 35 minutes of booking, the phlebotomist arrived with a digital cold-chain kit. 80 parameters delivered straight to my RESTORE vault the same evening."
+                </p>
+</div>
+<div class="flex items-center gap-3 pt-4 border-t border-emerald-900/10">
+<div class="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center font-black text-secondary text-[14px]">
+                  AS
+                </div>
+<div>
+<p class="font-bold text-[14px] text-primary">Ananya Sharma</p>
+<p class="text-[12px] text-[#5c776b]">Family Floater Member • Bengaluru</p>
+</div>
+</div>
+</div>
+<!-- Slide 2 -->
+<div class="min-w-[320px] sm:min-w-[400px] lg:min-w-[440px] rounded-3xl bg-gradient-to-br from-emerald-950 via-emerald-900 to-primary text-white p-6 border border-emerald-700/40 shadow-[0_20px_50px_rgba(8,40,29,0.2)] snap-start flex flex-col justify-between space-y-6 relative overflow-hidden">
+<div class="absolute -right-8 -bottom-8 w-36 h-36 bg-secondary/20 rounded-full blur-2xl pointer-events-none"></div>
+<div class="space-y-4 relative z-10">
+<div class="flex items-center justify-between">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed/20 text-secondary-fixed font-bold text-[11px] uppercase tracking-wider border border-secondary-fixed/30">
+                    Hospicash Relief
+                  </span>
+<span class="px-2.5 py-0.5 rounded-full bg-white/20 text-[11px] font-bold text-white">Cashless Processed</span>
+</div>
+<h3 class="font-display text-xl font-bold text-white">Emergency Hospitalization Backstop</h3>
+<p class="text-[13.5px] text-[#a5d0bc] leading-relaxed">
+                  "When my father had to be admitted for acute observation, RESTORE’s dedicated care coordinator unlocked direct daily hospicash without endless paperwork or reimbursement queues."
+                </p>
+</div>
+<div class="flex items-center gap-3 pt-4 border-t border-white/15 relative z-10">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed text-emerald-deep flex items-center justify-center font-black text-[14px]">
+                  RM
+                </div>
+<div>
+<p class="font-bold text-[14px] text-white">Rajeev Mukherjee</p>
+<p class="text-[12px] text-[#a5d0bc]">Enhanced Floater Member • New Delhi</p>
+</div>
+</div>
+</div>
+<!-- Slide 3 -->
+<div class="min-w-[320px] sm:min-w-[400px] lg:min-w-[440px] rounded-3xl glass-specular p-6 border border-white/90 shadow-[0_16px_40px_rgba(8,40,29,0.06)] snap-start flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<span class="px-3 py-1 rounded-full bg-mint-subtle text-secondary font-bold text-[11px] uppercase tracking-wider border border-emerald-200/50">
+                    Tele-Specialist
+                  </span>
+<div class="flex items-center gap-1 text-emerald-700">
+<span class="material-symbols-outlined text-[16px]">speed</span>
+<span class="font-bold text-[12px]">68 Sec Wait</span>
+</div>
+</div>
+<h3 class="font-display text-xl font-bold text-primary">Paediatric On-Demand Video Triage</h3>
+<p class="text-[13.5px] text-[#425d51] leading-relaxed">
+                  "At 2 AM on a Sunday, my daughter ran a high fever. Within 70 seconds we had a senior paediatrician live assessing symptoms with an immediate digital prescription dispatched."
+                </p>
+</div>
+<div class="flex items-center gap-3 pt-4 border-t border-emerald-900/10">
+<div class="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center font-black text-secondary text-[14px]">
+                  PV
+                </div>
+<div>
+<p class="font-bold text-[14px] text-primary">Pooja &amp; Vikram Verma</p>
+<p class="text-[12px] text-[#5c776b]">Floater (Family) Member • Mumbai</p>
+</div>
+</div>
+</div>
+<!-- Slide 4 -->
+<div class="min-w-[320px] sm:min-w-[400px] lg:min-w-[440px] rounded-3xl glass-specular p-6 border border-white/90 shadow-[0_16px_40px_rgba(8,40,29,0.06)] snap-start flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<span class="px-3 py-1 rounded-full bg-gold-light text-[#804200] font-bold text-[11px] uppercase tracking-wider border border-amber-300/40">
+                    Executive Concierge
+                  </span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container text-[11px] font-bold text-primary">VIP Plan</span>
+</div>
+<h3 class="font-display text-xl font-bold text-primary">White-Glove Healthcare Management</h3>
+<p class="text-[13.5px] text-[#425d51] leading-relaxed">
+                  "Managing family health across three generations used to be a logistical nightmare. The Exec Plan's personal health concierge coordinates everything seamlessly."
+                </p>
+</div>
+<div class="flex items-center gap-3 pt-4 border-t border-emerald-900/10">
+<div class="w-10 h-10 rounded-full bg-amber-100 flex items-center justify-center font-black text-[#804200] text-[14px]">
+                  KK
+                </div>
+<div>
+<p class="font-bold text-[14px] text-primary">Karan Kapoor</p>
+<p class="text-[12px] text-[#5c776b]">Exec Floater VIP • Gurugram</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Dynamic Dot Indicator -->
+<div class="flex items-center justify-center gap-2 pt-2">
+<span class="w-8 h-2 rounded-full bg-secondary"></span>
+<span class="w-2 h-2 rounded-full bg-emerald-300/60"></span>
+<span class="w-2 h-2 rounded-full bg-emerald-300/60"></span>
+<span class="w-2 h-2 rounded-full bg-emerald-300/60"></span>
+</div>
+</div>
+</section>
+<!-- ========================================================
+           MEMBERSHIP PLANS SECTION: Exact 5 Plans with Guaranteed Disclaimers
+           ======================================================== -->
+<section class="w-full py-24 relative" id="plans">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 space-y-16">
+<!-- Section Header -->
+<div class="text-center max-w-3xl mx-auto space-y-4">
+<div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-100/70 border border-emerald-300/40 text-emerald-900 text-[11px] font-extrabold uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px] text-secondary">workspace_premium</span>
+<span>Annual Membership Ecosystem</span>
+</div>
+<h2 class="font-display text-3xl sm:text-4xl lg:text-[44px] text-primary font-black tracking-tight">
+              Comprehensive Health &amp; Wellness Plans
+            </h2>
+<p class="text-base text-[#425d51] leading-relaxed">
+              Choose a synchronized tier providing full lab diagnostics, cashless hospicash hospitalization allowance, and specialist tele-consultations.
+            </p>
+</div>
+<!-- 5 Membership Tier Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5 items-stretch">
+<!-- PLAN 1: Floater ₹30,000 -->
+<div class="rounded-3xl glass-specular p-6 border border-white/80 shadow-[0_12px_32px_rgba(8,40,29,0.04)] glass-card-hover flex flex-col justify-between group">
+<div class="space-y-4">
+<div class="w-12 h-12 rounded-2xl bg-mint-subtle flex items-center justify-center text-primary group-hover:bg-emerald-deep group-hover:text-secondary-fixed transition-colors shadow-xs">
+<span class="material-symbols-outlined text-[24px]">favorite</span>
+</div>
+<div>
+<h3 class="font-display text-[20px] font-bold text-primary">Floater</h3>
+<p class="text-[11px] text-secondary font-bold uppercase tracking-wider mt-0.5">Family Coverage: 2A</p>
+</div>
+<div class="pt-2">
+<div class="flex items-baseline gap-1">
+<span class="font-display text-3xl font-black text-primary tracking-tight">₹30,000</span>
+</div>
+<span class="text-[12px] text-[#5c776b] font-medium">+ GST (5%) / Year</span>
+</div>
+<ul class="space-y-2.5 pt-4 border-t border-emerald-900/10 text-[13px] text-[#425d51]">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span>
+<span>Enhanced 80+ lab parameters</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span>
+<span>Hospicash daily allowance relief</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span>
+<span>Priority specialist video queues</span>
+</li>
+</ul>
+</div>
+<div class="pt-6 space-y-3">
+<p class="text-[11px] text-[#5c776b] leading-tight border-l-2 border-emerald-600/40 pl-2 font-medium">
+                  Freelook period is for 7 working days. Non-refundable once elapsed.
+                </p>
+<button class="w-full inline-flex items-center justify-center py-2.5 rounded-full bg-emerald-100/60 hover:bg-emerald-deep hover:text-white text-primary text-[13px] font-bold transition-all shadow-xs" onclick="setPresetAmount(30000)">
+                  Select Floater ₹30K
+                </button>
+</div>
+</div>
+<!-- PLAN 2: Floater Family ₹50,000 (MOST POPULAR HIGHLIGHTED) -->
+<div class="rounded-3xl bg-white p-6 border-2 border-emerald-500 shadow-[0_20px_50px_rgba(16,185,129,0.18)] relative flex flex-col justify-between transform lg:-translate-y-3 glass-card-hover group">
+<!-- Luminous Most Popular Pill -->
+<div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-emerald-deep text-secondary-fixed text-[11px] font-black uppercase tracking-widest shadow-lg border border-emerald-400/40 flex items-center gap-1.5 whitespace-nowrap">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed animate-ping"></span>
+                MOST POPULAR
+              </div>
+<div class="space-y-4 pt-2">
+<div class="w-12 h-12 rounded-2xl bg-mint-subtle flex items-center justify-center text-secondary shadow-xs">
+<span class="material-symbols-outlined text-[24px]">escalator_warning</span>
+</div>
+<div>
+<h3 class="font-display text-[20px] font-bold text-primary">Floater (Family)</h3>
+<p class="text-[11px] text-secondary font-bold uppercase tracking-wider mt-0.5">Coverage: 2A + 2C</p>
+</div>
+<div class="pt-2">
+<div class="flex items-baseline gap-1">
+<span class="font-display text-3xl font-black text-primary tracking-tight">₹50,000</span>
+</div>
+<span class="text-[12px] text-[#5c776b] font-medium">+ GST (5%) / Year</span>
+</div>
+<ul class="space-y-2.5 pt-4 border-t border-emerald-900/10 text-[13px] text-[#425d51]">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5 font-bold">check_circle</span>
+<span class="font-bold text-primary">Full nuclear unit: 2 Adults + 2 Kids</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span>
+<span>Pediatric on-call emergency line</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span>
+<span>Personal accident cover inclusion</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span>
+<span>Direct digital pharmacy discount</span>
+</li>
+</ul>
+</div>
+<div class="pt-6 space-y-3">
+<p class="text-[11px] text-emerald-900 font-semibold leading-tight border-l-2 border-emerald-500 pl-2">
+                  Freelook period is for 7 working days. Non-refundable once elapsed.
+                </p>
+<button class="w-full inline-flex items-center justify-center py-3 rounded-full bg-emerald-deep text-white text-[13px] font-bold shadow-md hover:bg-primary transition-all" onclick="setPresetAmount(50000)">
+                  Select Family ₹50K
+                </button>
+</div>
+</div>
+<!-- PLAN 3: Enhanced Floater ₹75,000 -->
+<div class="rounded-3xl glass-specular p-6 border border-white/80 shadow-[0_12px_32px_rgba(8,40,29,0.04)] glass-card-hover flex flex-col justify-between group">
+<div class="space-y-4">
+<div class="w-12 h-12 rounded-2xl bg-mint-subtle flex items-center justify-center text-primary group-hover:bg-emerald-deep group-hover:text-secondary-fixed transition-colors shadow-xs">
+<span class="material-symbols-outlined text-[24px]">shield</span>
+</div>
+<div>
+<h3 class="font-display text-[20px] font-bold text-primary">Enhanced Floater</h3>
+<p class="text-[11px] text-secondary font-bold uppercase tracking-wider mt-0.5">Coverage: 2A + 2C / Enhanced</p>
+</div>
+<div class="pt-2">
+<div class="flex items-baseline gap-1">
+<span class="font-display text-3xl font-black text-primary tracking-tight">₹75,000</span>
+</div>
+<span class="text-[12px] text-[#5c776b] font-medium">+ GST (5%) / Year</span>
+</div>
+<ul class="space-y-2.5 pt-4 border-t border-emerald-900/10 text-[13px] text-[#425d51]">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span>
+<span>Full 2A + 2C + Dependent elder care</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span>
+<span>Priority diagnostic slots with zero wait</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span>
+<span>Double Hospicash daily allowance</span>
+</li>
+</ul>
+</div>
+<div class="pt-6 space-y-3">
+<p class="text-[11px] text-[#5c776b] leading-tight border-l-2 border-emerald-600/40 pl-2 font-medium">
+                  Freelook period is for 7 working days. Non-refundable once elapsed.
+                </p>
+<button class="w-full inline-flex items-center justify-center py-2.5 rounded-full bg-emerald-100/60 hover:bg-emerald-deep hover:text-white text-primary text-[13px] font-bold transition-all shadow-xs" onclick="setPresetAmount(75000)">
+                  Select Enhanced ₹75K
+                </button>
+</div>
+</div>
+<!-- PLAN 4: Exec Floater ₹1,00,000 (VIP) -->
+<div class="rounded-3xl glass-specular p-6 border border-amber-300/70 shadow-[0_12px_32px_rgba(245,158,11,0.08)] glass-card-hover flex flex-col justify-between group">
+<div class="space-y-4">
+<div class="w-12 h-12 rounded-2xl bg-gold-light flex items-center justify-center text-[#804200] shadow-xs">
+<span class="material-symbols-outlined text-[24px]">diamond</span>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<h3 class="font-display text-[20px] font-bold text-primary">Exec Floater</h3>
+<span class="px-2 py-0.5 rounded bg-amber-100 text-[#804200] text-[10px] font-black uppercase">VIP</span>
+</div>
+<p class="text-[11px] text-secondary font-bold uppercase tracking-wider mt-0.5">Coverage: 2A + 2C</p>
+</div>
+<div class="pt-2">
+<div class="flex items-baseline gap-1">
+<span class="font-display text-3xl font-black text-primary tracking-tight">₹1,00,000</span>
+</div>
+<span class="text-[12px] text-[#5c776b] font-medium">+ GST (5%) / Year</span>
+</div>
+<ul class="space-y-2.5 pt-4 border-t border-emerald-900/10 text-[13px] text-[#425d51]">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span>
+<span>Unlimited super-specialist visits</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span>
+<span>Zero waiting period hospicash</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span>
+<span>24/7 dedicated executive concierge</span>
+</li>
+</ul>
+</div>
+<div class="pt-6 space-y-3">
+<p class="text-[11px] text-[#5c776b] leading-tight border-l-2 border-amber-400 pl-2 font-medium">
+                  Freelook period is for 7 working days. Non-refundable once elapsed.
+                </p>
+<button class="w-full inline-flex items-center justify-center py-2.5 rounded-full bg-amber-highlight text-primary text-[13px] font-bold shadow-sm hover:bg-amber-400 transition-all" onclick="setPresetAmount(100000)">
+                  Select Exec Plan
+                </button>
+</div>
+</div>
+<!-- PLAN 5: Custom Plan (Flexible / Tailor-Made) -->
+<div class="rounded-3xl glass-specular p-6 border border-white/80 shadow-[0_12px_32px_rgba(8,40,29,0.04)] glass-card-hover flex flex-col justify-between group">
+<div class="space-y-4">
+<div class="w-12 h-12 rounded-2xl bg-secondary-fixed/40 flex items-center justify-center text-secondary shadow-xs">
+<span class="material-symbols-outlined text-[24px]">tune</span>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<h3 class="font-display text-[20px] font-bold text-primary">Custom Plan</h3>
+<span class="px-2 py-0.5 rounded bg-mint-subtle text-secondary text-[10px] font-black uppercase">Flexible</span>
+</div>
+<p class="text-[11px] text-secondary font-bold uppercase tracking-wider mt-0.5">Tailor-Made Tier</p>
+</div>
+<div class="pt-2">
+<div class="flex items-baseline gap-1">
+<span class="font-display text-3xl font-black text-primary tracking-tight">Flexible</span>
+</div>
+<span class="text-[12px] text-[#5c776b] font-medium">Custom Amount + GST (5%)</span>
+</div>
+<ul class="space-y-2.5 pt-4 border-t border-emerald-900/10 text-[13px] text-[#425d51]">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span>
+<span>Tailored family or corporate members</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span>
+<span>Choose diagnostic &amp; teleconsult mix</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span>
+<span>Instant custom checkout &amp; GST invoice</span>
+</li>
+</ul>
+</div>
+<div class="pt-6 space-y-3">
+<p class="text-[11px] text-[#5c776b] leading-tight border-l-2 border-emerald-600/40 pl-2 font-medium">
+                  Freelook period is for 7 working days. Non-refundable once elapsed.
+                </p>
+<a class="w-full inline-flex items-center justify-center py-2.5 rounded-full bg-emerald-deep text-white text-[13px] font-bold shadow-sm hover:bg-primary transition-all" href="#custom-checkout-card">
+                  Configure &amp; Pay
+                </a>
+</div>
+</div>
+</div>
+<!-- Interactive Custom Payment Calculator Card -->
+<div class="rounded-3xl glass-specular p-6 sm:p-8 border border-white/90 shadow-[0_16px_40px_rgba(8,40,29,0.05)] max-w-4xl mx-auto" id="custom-checkout-card">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+<div class="md:col-span-7 space-y-4">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<h4 class="font-display text-[19px] font-bold text-primary">Direct Membership / Custom Invoice Payment</h4>
+</div>
+<p class="text-[13px] text-[#425d51] leading-relaxed">
+                  Enter any authorized membership tier amount or quotation value. Real-time GST (5%) calculation is automatically applied before checkout.
+                </p>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
+<div class="relative flex-1">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 text-primary font-bold text-lg">₹</span>
+<input class="w-full pl-9 pr-4 py-3 rounded-2xl bg-white/90 border border-emerald-900/15 focus:outline-none focus:ring-2 focus:ring-secondary text-lg font-bold text-primary" id="custom-amount-input" oninput="updateCustomPaymentCalculations()" placeholder="50,000" type="number" value="50000"/>
+</div>
+<button class="px-6 py-3 rounded-2xl bg-emerald-deep text-white text-[14px] font-bold hover:bg-primary transition-all shadow-md shrink-0 flex items-center justify-center gap-2" onclick="alert('Proceeding to secure PCI-DSS checkout gateway with configured amount: ' + document.getElementById('calc-total-amount').textContent)">
+<span>Pay Securely</span>
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</button>
+</div>
+</div>
+<div class="md:col-span-5 bg-white/80 rounded-2xl p-5 border border-emerald-900/10 space-y-3 text-[13px]">
+<div class="flex justify-between items-center text-[#425d51]">
+<span>Base Membership Amount</span>
+<span class="font-bold text-primary" id="calc-base-amount">₹50,000</span>
+</div>
+<div class="flex justify-between items-center text-[#425d51]">
+<span>Standard Healthcare GST (5%)</span>
+<span class="font-bold text-primary" id="calc-gst-amount">₹2,500</span>
+</div>
+<div class="pt-3 border-t border-emerald-900/10 flex justify-between items-center">
+<span class="font-bold text-primary">Net Payable</span>
+<span class="font-display text-2xl font-black text-secondary" id="calc-total-amount">₹52,500</span>
+</div>
+<p class="text-[10px] text-[#5c776b] text-right font-medium">Instant invoice generated via registered GSTIN</p>
+</div>
+</div>
+</div>
+<!-- Legal Assurance & Freelook Guarantee Banner -->
+<div class="p-6 sm:p-7 rounded-3xl glass-specular border border-white/90 shadow-[0_12px_32px_rgba(8,40,29,0.03)] max-w-4xl mx-auto">
+<div class="flex flex-col sm:flex-row items-start gap-4">
+<div class="w-12 h-12 rounded-2xl bg-gold-light text-[#804200] border border-amber-300/60 flex items-center justify-center shrink-0 shadow-xs">
+<span class="material-symbols-outlined text-[26px]">verified_user</span>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center gap-2">
+<h4 class="font-display text-[18px] font-bold text-primary">Refund Policy &amp; 7-Day Freelook Guarantee</h4>
+<span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900 text-[10px] font-black uppercase tracking-wider">Statutory</span>
+</div>
+<p class="text-[13px] text-[#425d51] leading-relaxed">
+<strong>Freelook period is for 7 working days.</strong> After the 7 working days freelook period has elapsed, the premium amount will not be refunded and the policy cannot be cancelled as the amount is allocated immediately to hospital network partners and diagnostic nodes to secure pre-booked cashless privileges for the full tenure.
+                </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================
+           BEFORE VS AFTER RESTORE: Modern Dark-to-Light Cards
+           ======================================================== -->
+<section class="w-full py-24 relative overflow-hidden bg-white/60">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 space-y-16">
+<!-- Section Header -->
+<div class="text-center max-w-3xl mx-auto space-y-4">
+<div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-100/70 text-emerald-900 border border-emerald-300/40 text-[11px] font-bold uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px] text-secondary">sync_alt</span>
+<span>Before &amp; After RESTORE</span>
+</div>
+<h2 class="font-display text-3xl sm:text-4xl lg:text-[44px] text-primary font-black tracking-tight">
+              Healthcare Is Hard. It Shouldn't Be.
+            </h2>
+<p class="text-base text-[#425d51] leading-relaxed">
+              You don't wake up wanting healthcare admin — you wake up wanting peace of mind. Here is how modern RESTORE infrastructure eliminates legacy medical friction.
+            </p>
+</div>
+<!-- 4 Comparison Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+<!-- Comparison 01 -->
+<div class="rounded-3xl glass-specular p-6 sm:p-7 border border-white/90 shadow-[0_12px_32px_rgba(8,40,29,0.03)] glass-card-hover flex flex-col justify-between">
+<div class="flex items-center justify-between pb-4 border-b border-emerald-900/10">
+<span class="text-[11px] font-black uppercase text-secondary tracking-widest">Protocol Delta • 01</span>
+<span class="material-symbols-outlined text-gray-400 text-[20px]">schedule</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
+<!-- Legacy -->
+<div class="p-4 rounded-2xl bg-white border border-gray-200/80 space-y-2">
+<span class="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200 text-[10px] uppercase font-bold">Traditional System</span>
+<h4 class="font-display text-[16px] font-bold text-primary">Weeks of Waiting</h4>
+<p class="text-[12px] text-[#556e63] leading-relaxed">Stuck on phone hold, enduring endless triage delays, only to get an appointment a month out.</p>
+</div>
+<!-- RESTORE -->
+<div class="p-4 rounded-2xl bg-emerald-950 text-white border border-emerald-700/50 space-y-2 relative overflow-hidden">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 bg-secondary/30 rounded-full blur-xl pointer-events-none"></div>
+<span class="px-2 py-0.5 rounded-full bg-emerald-500/20 text-secondary-fixed border border-secondary-fixed/30 text-[10px] uppercase font-bold">With RESTORE</span>
+<h4 class="font-display text-[16px] font-bold text-white">Instant Tele-Triage</h4>
+<p class="text-[12px] text-[#a5d0bc] leading-relaxed">Connect to verified specialists in under 90 seconds. Same-day clinical lab collections at home.</p>
+</div>
+</div>
+</div>
+<!-- Comparison 02 -->
+<div class="rounded-3xl glass-specular p-6 sm:p-7 border border-white/90 shadow-[0_12px_32px_rgba(8,40,29,0.03)] glass-card-hover flex flex-col justify-between">
+<div class="flex items-center justify-between pb-4 border-b border-emerald-900/10">
+<span class="text-[11px] font-black uppercase text-secondary tracking-widest">Protocol Delta • 02</span>
+<span class="material-symbols-outlined text-gray-400 text-[20px]">folder_shared</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
+<div class="p-4 rounded-2xl bg-white border border-gray-200/80 space-y-2">
+<span class="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200 text-[10px] uppercase font-bold">Traditional System</span>
+<h4 class="font-display text-[16px] font-bold text-primary">Scattered Records</h4>
+<p class="text-[12px] text-[#556e63] leading-relaxed">Paper files, lost radiology scans, and disconnected clinics with zero shared clinical context.</p>
+</div>
+<div class="p-4 rounded-2xl bg-emerald-950 text-white border border-emerald-700/50 space-y-2 relative overflow-hidden">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 bg-secondary/30 rounded-full blur-xl pointer-events-none"></div>
+<span class="px-2 py-0.5 rounded-full bg-emerald-500/20 text-secondary-fixed border border-secondary-fixed/30 text-[10px] uppercase font-bold">With RESTORE</span>
+<h4 class="font-display text-[16px] font-bold text-white">Unified Electronic EHR</h4>
+<p class="text-[12px] text-[#a5d0bc] leading-relaxed">Every diagnosis, blood biomarker, and digital prescription synchronized into one encrypted vault.</p>
+</div>
+</div>
+</div>
+<!-- Comparison 03 -->
+<div class="rounded-3xl glass-specular p-6 sm:p-7 border border-white/90 shadow-[0_12px_32px_rgba(8,40,29,0.03)] glass-card-hover flex flex-col justify-between">
+<div class="flex items-center justify-between pb-4 border-b border-emerald-900/10">
+<span class="text-[11px] font-black uppercase text-secondary tracking-widest">Protocol Delta • 03</span>
+<span class="material-symbols-outlined text-gray-400 text-[20px]">receipt_long</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
+<div class="p-4 rounded-2xl bg-white border border-gray-200/80 space-y-2">
+<span class="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200 text-[10px] uppercase font-bold">Traditional System</span>
+<h4 class="font-display text-[16px] font-bold text-primary">Surprise Invoices</h4>
+<p class="text-[12px] text-[#556e63] leading-relaxed">Unclear doctor fees, hidden lab markups, and denied claims discovered weeks after treatment.</p>
+</div>
+<div class="p-4 rounded-2xl bg-emerald-950 text-white border border-emerald-700/50 space-y-2 relative overflow-hidden">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 bg-secondary/30 rounded-full blur-xl pointer-events-none"></div>
+<span class="px-2 py-0.5 rounded-full bg-emerald-500/20 text-secondary-fixed border border-secondary-fixed/30 text-[10px] uppercase font-bold">With RESTORE</span>
+<h4 class="font-display text-[16px] font-bold text-white">100% Upfront Pricing</h4>
+<p class="text-[12px] text-[#a5d0bc] leading-relaxed">Transparent costs pre-approved before booking, paired with automated direct hospicash disbursements.</p>
+</div>
+</div>
+</div>
+<!-- Comparison 04 -->
+<div class="rounded-3xl glass-specular p-6 sm:p-7 border border-white/90 shadow-[0_12px_32px_rgba(8,40,29,0.03)] glass-card-hover flex flex-col justify-between">
+<div class="flex items-center justify-between pb-4 border-b border-emerald-900/10">
+<span class="text-[11px] font-black uppercase text-secondary tracking-widest">Protocol Delta • 04</span>
+<span class="material-symbols-outlined text-gray-400 text-[20px]">volunteer_activism</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
+<div class="p-4 rounded-2xl bg-white border border-gray-200/80 space-y-2">
+<span class="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200 text-[10px] uppercase font-bold">Traditional System</span>
+<h4 class="font-display text-[16px] font-bold text-primary">Rushed Visits</h4>
+<p class="text-[12px] text-[#556e63] leading-relaxed">5-minute superficial consultations where patient context is dismissed and symptoms brushed aside.</p>
+</div>
+<div class="p-4 rounded-2xl bg-emerald-950 text-white border border-emerald-700/50 space-y-2 relative overflow-hidden">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 bg-secondary/30 rounded-full blur-xl pointer-events-none"></div>
+<span class="px-2 py-0.5 rounded-full bg-emerald-500/20 text-secondary-fixed border border-secondary-fixed/30 text-[10px] uppercase font-bold">With RESTORE</span>
+<h4 class="font-display text-[16px] font-bold text-white">Dedicated Care Concierge</h4>
+<p class="text-[12px] text-[#a5d0bc] leading-relaxed">Unrushed diagnostic deep dives, proactive follow-ups, and human care coordinators whenever you need.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================
+           WHY RESTORE & CLINICAL COMPARISON MATRIX TABLE
+           ======================================================== -->
+<section class="w-full py-24 relative" id="comparison">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 space-y-16">
+<div class="space-y-10">
+<div class="text-center max-w-3xl mx-auto space-y-3">
+<div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-mint-subtle text-emerald-900 border border-emerald-300/40 text-[11px] uppercase tracking-wider font-extrabold">
+<span class="material-symbols-outlined text-[16px] text-secondary">military_tech</span>
+<span>Clinical Advantage</span>
+</div>
+<h2 class="font-display text-3xl sm:text-4xl font-black text-primary tracking-tight">Why People Choose Restore Health Services</h2>
+<p class="text-base text-[#425d51]">
+                A smarter, clinical-grade architecture designed to give you continuous protection, instant cashless support, and complete digital transparency.
+              </p>
+</div>
+<!-- 3 Advantage Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="p-6 rounded-3xl glass-specular flex items-start gap-4 glass-card-hover">
+<div class="w-12 h-12 rounded-2xl bg-mint-subtle text-secondary flex items-center justify-center shrink-0 border border-emerald-300/40 shadow-xs">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+</div>
+<div>
+<h3 class="font-display text-[18px] font-bold text-primary">Certified Practitioners</h3>
+<p class="text-[13px] text-[#425d51] mt-1 leading-relaxed">Vetted MDs and specialists adhering to standardized national protocols.</p>
+</div>
+</div>
+<div class="p-6 rounded-3xl glass-specular flex items-start gap-4 glass-card-hover">
+<div class="w-12 h-12 rounded-2xl bg-secondary-fixed/30 text-emerald-deep flex items-center justify-center shrink-0 border border-secondary-fixed/60 shadow-xs">
+<span class="material-symbols-outlined text-[24px]">devices</span>
+</div>
+<div>
+<h3 class="font-display text-[18px] font-bold text-primary">Digital-First Architecture</h3>
+<p class="text-[13px] text-[#425d51] mt-1 leading-relaxed">Automated pathology reports, digital Rx delivery, and zero-wait video visits.</p>
+</div>
+</div>
+<div class="p-6 rounded-3xl glass-specular flex items-start gap-4 glass-card-hover">
+<div class="w-12 h-12 rounded-2xl bg-gold-light text-[#804200] flex items-center justify-center shrink-0 border border-amber-300/50 shadow-xs">
+<span class="material-symbols-outlined text-[24px]">hub</span>
+</div>
+<div>
+<h3 class="font-display text-[18px] font-bold text-primary">Pan-India Network</h3>
+<p class="text-[13px] text-[#425d51] mt-1 leading-relaxed">Pre-negotiated, cashless priority across 10,000+ top hospitals and labs.</p>
+</div>
+</div>
+</div>
+<!-- Clinical Visual Banner -->
+<div class="relative rounded-3xl overflow-hidden shadow-2xl min-h-[320px] flex items-end p-8 lg:p-12 border border-emerald-950/20">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Modern clinical operating theatre and smiling medical specialists in surgical scrubs looking down with empathy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA52Uj7ZRyKTO6eSNNvG6Hti39nnJv1AtsztOrt26yid04rGYceAaOg53-j51GYXBtyCVtXyTDO7MB-J_cyivbFBhLrKUmGmN27IjE4yXMy0dSbHaSu8jJc7cmU-tQOg3_bWK2Y_lwQsTsCBuzjtS93FLsWbhuF6stounou6z_NSEaC6LzBNeuOvhXmGammqJWmiltEeTNvtWedBM3UGsF4k8rllKRUXJ9AOzhB2pc"/>
+<div class="absolute inset-0 bg-gradient-to-r from-emerald-950/95 via-emerald-900/80 to-transparent"></div>
+<div class="relative z-10 max-w-xl text-white space-y-3">
+<span class="px-3.5 py-1 rounded-full bg-secondary-fixed/20 text-secondary-fixed border border-secondary-fixed/40 text-[11px] uppercase tracking-wider font-extrabold inline-flex items-center gap-1.5 backdrop-blur-md">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed animate-ping"></span>
+                  2026 Protocol
+                </span>
+<h3 class="font-display text-3xl sm:text-4xl font-black text-white tracking-tight">Healthcare designed around you.</h3>
+<p class="text-base text-[#a5d0bc] leading-relaxed">Autonomous triage, transparent pricing, and comprehensive family coverage engineered to protect every stage of life.</p>
+</div>
+</div>
+</div>
+<!-- Feature Matrix Comparison Table -->
+<div class="space-y-6 pt-4">
+<div class="flex items-center justify-between flex-wrap gap-4">
+<div>
+<p class="text-[11px] uppercase tracking-widest text-secondary font-black">System Comparison</p>
+<h3 class="font-display text-2xl sm:text-3xl font-bold text-primary">Healthcare Benefits Breakdown</h3>
+</div>
+<div class="flex items-center gap-4 text-[12px] font-semibold bg-white/80 px-4 py-2 rounded-full border border-emerald-900/10 shadow-xs">
+<span class="flex items-center gap-1.5 text-primary font-bold">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span> Fully Covered
+                </span>
+<span class="flex items-center gap-1.5 text-[#556e63]">
+<span class="w-2.5 h-2.5 rounded-full bg-amber-highlight"></span> Partial
+                </span>
+<span class="flex items-center gap-1.5 text-[#556e63]">
+<span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span> Unavailable
+                </span>
+</div>
+</div>
+<div class="overflow-x-auto rounded-3xl glass-specular border border-white/80 shadow-[0_12px_32px_rgba(8,40,29,0.03)]">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-emerald-50/50 text-primary border-b border-emerald-900/10">
+<th class="p-5 text-[15px] font-bold">System Feature / Benefit</th>
+<th class="p-5 text-[15px] font-bold text-center bg-mint-subtle/50 text-emerald-900">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-deep text-secondary-fixed text-[11px] font-bold uppercase tracking-wider shadow-xs">
+                        RESTORE Health
+                      </span>
+</th>
+<th class="p-5 text-[15px] font-bold text-center text-[#556e63]">Traditional System</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-emerald-900/10 text-[13px] text-[#13251e]">
+<tr class="hover:bg-white/60 transition-colors">
+<td class="p-5 font-semibold text-primary flex items-center">
+<span class="w-5 h-5 rounded-md bg-mint-subtle text-secondary font-bold text-[11px] flex items-center justify-center mr-3">01</span>
+                      Nationwide Provider Network (10,000+ facilities)
+                    </td>
+<td class="p-5 text-center bg-mint-subtle/20">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-emerald-100 text-secondary">
+<span class="material-symbols-outlined text-[18px] font-bold">check</span>
+</span>
+</td>
+<td class="p-5 text-center text-[#556e63]">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-rose-50 text-rose-500">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</span>
+</td>
+</tr>
+<tr class="hover:bg-white/60 transition-colors">
+<td class="p-5 font-semibold text-primary flex items-center">
+<span class="w-5 h-5 rounded-md bg-mint-subtle text-secondary font-bold text-[11px] flex items-center justify-center mr-3">02</span>
+                      Real-time Claims &amp; Hospicash Allowance
+                    </td>
+<td class="p-5 text-center bg-mint-subtle/20">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-emerald-100 text-secondary">
+<span class="material-symbols-outlined text-[18px] font-bold">check</span>
+</span>
+</td>
+<td class="p-5 text-center text-[#556e63]">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-rose-50 text-rose-500">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</span>
+</td>
+</tr>
+<tr class="hover:bg-white/60 transition-colors">
+<td class="p-5 font-semibold text-primary flex items-center">
+<span class="w-5 h-5 rounded-md bg-mint-subtle text-secondary font-bold text-[11px] flex items-center justify-center mr-3">03</span>
+                      Digital Family Onboarding in Under 24 Hours
+                    </td>
+<td class="p-5 text-center bg-mint-subtle/20">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-emerald-100 text-secondary">
+<span class="material-symbols-outlined text-[18px] font-bold">check</span>
+</span>
+</td>
+<td class="p-5 text-center text-[#556e63]">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-rose-50 text-rose-500">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</span>
+</td>
+</tr>
+<tr class="hover:bg-white/60 transition-colors">
+<td class="p-5 font-semibold text-primary flex items-center">
+<span class="w-5 h-5 rounded-md bg-mint-subtle text-secondary font-bold text-[11px] flex items-center justify-center mr-3">04</span>
+                      AI Driven Health Analytics &amp; Biomarker Tracking
+                    </td>
+<td class="p-5 text-center bg-mint-subtle/20">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-emerald-100 text-secondary">
+<span class="material-symbols-outlined text-[18px] font-bold">check</span>
+</span>
+</td>
+<td class="p-5 text-center text-[#556e63]">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-rose-50 text-rose-500">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</span>
+</td>
+</tr>
+<tr class="hover:bg-white/60 transition-colors">
+<td class="p-5 font-semibold text-primary flex items-center">
+<span class="w-5 h-5 rounded-md bg-mint-subtle text-secondary font-bold text-[11px] flex items-center justify-center mr-3">05</span>
+                      Proactive Preventive Care Programmes (80+ Tests)
+                    </td>
+<td class="p-5 text-center bg-mint-subtle/20">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-emerald-100 text-secondary">
+<span class="material-symbols-outlined text-[18px] font-bold">check</span>
+</span>
+</td>
+<td class="p-5 text-center text-[#556e63]">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-amber-50 text-amber-600">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</span>
+</td>
+</tr>
+<tr class="hover:bg-white/60 transition-colors">
+<td class="p-5 font-semibold text-primary flex items-center">
+<span class="w-5 h-5 rounded-md bg-mint-subtle text-secondary font-bold text-[11px] flex items-center justify-center mr-3">06</span>
+                      24/7 Digital &amp; Dedicated Human Care Concierge
+                    </td>
+<td class="p-5 text-center bg-mint-subtle/20">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-emerald-100 text-secondary">
+<span class="material-symbols-outlined text-[18px] font-bold">check</span>
+</span>
+</td>
+<td class="p-5 text-center text-[#556e63]">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-rose-50 text-rose-500">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</span>
+</td>
+</tr>
+<tr class="hover:bg-white/60 transition-colors">
+<td class="p-5 font-semibold text-primary flex items-center">
+<span class="w-5 h-5 rounded-md bg-mint-subtle text-secondary font-bold text-[11px] flex items-center justify-center mr-3">07</span>
+                      Affordable Tier Packages for Nuclear Families &amp; SMBs
+                    </td>
+<td class="p-5 text-center bg-mint-subtle/20">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-emerald-100 text-secondary">
+<span class="material-symbols-outlined text-[18px] font-bold">check</span>
+</span>
+</td>
+<td class="p-5 text-center text-[#556e63]">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-rose-50 text-rose-500">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</span>
+</td>
+</tr>
+<tr class="hover:bg-white/60 transition-colors">
+<td class="p-5 font-semibold text-primary flex items-center">
+<span class="w-5 h-5 rounded-md bg-mint-subtle text-secondary font-bold text-[11px] flex items-center justify-center mr-3">08</span>
+                      HR &amp; Corporate Policy Integration via Instant API
+                    </td>
+<td class="p-5 text-center bg-mint-subtle/20">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-emerald-100 text-secondary">
+<span class="material-symbols-outlined text-[18px] font-bold">check</span>
+</span>
+</td>
+<td class="p-5 text-center text-[#556e63]">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-rose-50 text-rose-500">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================
+           QUESTIONS, ANSWERED HONESTLY (INTERACTIVE FAQ)
+           ======================================================== -->
+<section class="w-full py-24 relative">
+<div class="max-w-4xl mx-auto px-6 lg:px-12 space-y-12">
+<div class="text-center space-y-3">
+<div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-50 border border-amber-200/60 text-[#804200] text-[11px] font-bold uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px] text-amber-600">help</span>
+<span>Transparent Due Diligence</span>
+</div>
+<h2 class="font-display text-3xl sm:text-4xl font-black text-primary tracking-tight">Questions, Answered Honestly</h2>
+<p class="text-base text-[#425d51]">
+              Everything you need to know about Restore Health Services memberships, clinical network standards, and data security.
+            </p>
+</div>
+<!-- 3 Tenet Chips -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="p-4 rounded-2xl glass-specular text-center">
+<p class="font-bold text-[15px] text-primary">100% Transparent</p>
+<p class="text-[12px] text-[#556e63] mt-0.5">No hidden terms or clauses</p>
+</div>
+<div class="p-4 rounded-2xl glass-specular text-center">
+<p class="font-bold text-[15px] text-primary">Health First</p>
+<p class="text-[12px] text-[#556e63] mt-0.5">Proactive medical triage</p>
+</div>
+<div class="p-4 rounded-2xl glass-specular text-center">
+<p class="font-bold text-[15px] text-primary">Real Human Support</p>
+<p class="text-[12px] text-[#556e63] mt-0.5">Direct coordinator on-call</p>
+</div>
+</div>
+<!-- Accordion List -->
+<div class="space-y-3.5" id="faq-list">
+<div class="rounded-2xl glass-specular overflow-hidden transition-all duration-300">
+<button class="w-full p-5 sm:p-6 text-left flex items-center justify-between gap-4 font-bold text-[16px] text-primary hover:text-secondary transition-colors" onclick="toggleFaq(this)">
+<span class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-lg bg-mint-subtle text-secondary font-bold text-[11px] flex items-center justify-center shrink-0">01</span>
+<span>Is Restore Health Services genuine — who's actually behind it?</span>
+</span>
+<span class="material-symbols-outlined text-gray-400 transition-transform duration-300">expand_more</span>
+</button>
+<div class="px-6 pb-6 pt-0 text-[#425d51] text-[14px] hidden leading-relaxed border-t border-emerald-900/5 mt-2">
+                We are backed by top-tier healthcare professionals and a trusted nationwide clinical network. Operating under CIN U86909UW2026OPC257013 and fully GSTIN registered (09AAECR4405E1Z7), our goal is to make modern healthcare fully transparent, affordable, and frictionless for every Indian household without any hidden clauses.
+              </div>
+</div>
+<div class="rounded-2xl glass-specular overflow-hidden transition-all duration-300">
+<button class="w-full p-5 sm:p-6 text-left flex items-center justify-between gap-4 font-bold text-[16px] text-primary hover:text-secondary transition-colors" onclick="toggleFaq(this)">
+<span class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-lg bg-mint-subtle text-secondary font-bold text-[11px] flex items-center justify-center shrink-0">02</span>
+<span>How affordable is a membership, really?</span>
+</span>
+<span class="material-symbols-outlined text-gray-400 transition-transform duration-300">expand_more</span>
+</button>
+<div class="px-6 pb-6 pt-0 text-[#425d51] text-[14px] hidden leading-relaxed border-t border-emerald-900/5 mt-2">
+                You receive immediate access to unlimited free doctor teleconsultations, heavily discounted lab packages, and hospicash daily benefits. Just two specialist consultations and an annual blood panel routinely exceed the value of the annual membership.
+              </div>
+</div>
+<div class="rounded-2xl glass-specular overflow-hidden transition-all duration-300">
+<button class="w-full p-5 sm:p-6 text-left flex items-center justify-between gap-4 font-bold text-[16px] text-primary hover:text-secondary transition-colors" onclick="toggleFaq(this)">
+<span class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-lg bg-mint-subtle text-secondary font-bold text-[11px] flex items-center justify-center shrink-0">03</span>
+<span>Will my whole family actually benefit?</span>
+</span>
+<span class="material-symbols-outlined text-gray-400 transition-transform duration-300">expand_more</span>
+</button>
+<div class="px-6 pb-6 pt-0 text-[#425d51] text-[14px] hidden leading-relaxed border-t border-emerald-900/5 mt-2">
+                Absolutely. Our Floater and Family plans cover you, your spouse, children, and dependent seniors under a unified dashboard. Each family member enjoys their own discrete electronic health profile, personalized triage, and priority specialist queues.
+              </div>
+</div>
+<div class="rounded-2xl glass-specular overflow-hidden transition-all duration-300">
+<button class="w-full p-5 sm:p-6 text-left flex items-center justify-between gap-4 font-bold text-[16px] text-primary hover:text-secondary transition-colors" onclick="toggleFaq(this)">
+<span class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-lg bg-mint-subtle text-secondary font-bold text-[11px] flex items-center justify-center shrink-0">04</span>
+<span>Is support actually available when I need it?</span>
+</span>
+<span class="material-symbols-outlined text-gray-400 transition-transform duration-300">expand_more</span>
+</button>
+<div class="px-6 pb-6 pt-0 text-[#425d51] text-[14px] hidden leading-relaxed border-t border-emerald-900/5 mt-2">
+                Yes. We provide 24/7 digital care support and instant emergency triage. You are assigned a dedicated care coordinator who is an empathetic, certified human, ready to guide you through hospitalization, hospicash documentation, and appointments.
+              </div>
+</div>
+<div class="rounded-2xl glass-specular overflow-hidden transition-all duration-300">
+<button class="w-full p-5 sm:p-6 text-left flex items-center justify-between gap-4 font-bold text-[16px] text-primary hover:text-secondary transition-colors" onclick="toggleFaq(this)">
+<span class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-lg bg-mint-subtle text-secondary font-bold text-[11px] flex items-center justify-center shrink-0">05</span>
+<span>Is my health data safe with Restore Health Services?</span>
+</span>
+<span class="material-symbols-outlined text-gray-400 transition-transform duration-300">expand_more</span>
+</button>
+<div class="px-6 pb-6 pt-0 text-[#425d51] text-[14px] hidden leading-relaxed border-t border-emerald-900/5 mt-2">
+                We adhere strictly to HIPAA compliance benchmarks and Indian digital health data protection standards. Your lab results, prescription history, and physician notes are protected by 256-bit encryption and are never sold to advertisers or third-party underwriters.
+              </div>
+</div>
+</div>
+<!-- Care Hotline Reassurance Banner -->
+<div class="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-emerald-950 via-emerald-900 to-primary text-white border border-emerald-700/40 shadow-xl flex flex-col sm:flex-row items-center justify-between gap-6">
+<div class="space-y-1 text-center sm:text-left">
+<h4 class="font-display text-xl font-bold text-white">Have a specific medical or plan query?</h4>
+<p class="text-sm text-[#a5d0bc]">Our medical officers and billing advisors are available 24/7.</p>
+</div>
+<a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-secondary-fixed text-emerald-deep font-bold text-[14px] hover:bg-emerald-300 shadow-md transition-all shrink-0" href="#plans">
+<span class="material-symbols-outlined text-[20px]">support_agent</span>
+<span>Speak to Care Team</span>
+</a>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- ========================================================
+       FOOTER: World-Class Clean Healthtech Architecture
+       ======================================================== -->
+<footer class="w-full bg-white text-[#13251e] pt-16 pb-12 border-t border-emerald-900/10">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12">
+<!-- Brand & Entity details -->
+<div class="lg:col-span-2 space-y-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-white p-1 border border-emerald-900/10 flex items-center justify-center shadow-xs">
+<img alt="Restore Health Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCFoQTAH0OUzZDDKu_FZkfAGQY1-NK5lYuTV27qVXkteUc5c8i6_LiVXEZ6ONGm-6t8LEJoc9E2D6Yc9H6kCC8J9crPIZp1LvycWmJDvZ12K7D5bDQyk0ccnpxFtZtTEhJMvBNKJO_CVfzlN9c9Ph4VqvSC_ESjoGkYP2FTF-auYimWxs2Tn60HC7klTtNWG_WPC1G8zGLuSw7G3E47ft9eUu_RK1RRFDWlTM9qCNaZ"/>
+</div>
+<span class="font-display text-xl font-black text-primary tracking-tight">RESTORE HEALTH</span>
+</div>
+<p class="text-[14px] text-secondary font-bold">Your Autonomous Partner in Better Health</p>
+<p class="text-[13px] text-[#4d665c] max-w-sm leading-relaxed">
+            Pioneering proactive clinical precision, instant virtual consultations, transparent diagnostics, and round-the-clock emergency medical relief across India.
+          </p>
+<div class="pt-2 space-y-1 text-[12px] text-[#4d665c]">
+<p><span class="font-bold text-primary">CIN:</span> U85300UP2022PTC168924</p>
+<p><span class="font-bold text-primary">GSTIN:</span> 09AAECR4405E1Z7</p>
+<p class="text-[#647f73]">Regd. Office: Tower B, Sector 59, Noida, Uttar Pradesh 201309</p>
+</div>
+</div>
+<!-- Services -->
+<div class="space-y-4">
+<p class="text-[13px] font-bold text-primary uppercase tracking-wider">Services</p>
+<ul class="space-y-2.5 text-[13px] text-[#4d665c]">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">biotech</span><a class="hover:text-primary transition-colors" data-path="blood-test" href="#">Diagnostic Blood Tests</a></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">payments</span><a class="hover:text-primary transition-colors" data-path="hospicash" href="#">Hospicash Protection</a></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">medication</span><a class="hover:text-primary transition-colors" data-path="online-medicine" href="#">Online Pharmacy</a></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">stethoscope</span><a class="hover:text-primary transition-colors" data-path="doctor-consultation" href="#">Doctor Consultations</a></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">health_and_safety</span><a class="hover:text-primary transition-colors" data-path="personal-accident" href="#">Personal Accident Cover</a></li>
+</ul>
+</div>
+<!-- Quick Links -->
+<div class="space-y-4">
+<p class="text-[13px] font-bold text-primary uppercase tracking-wider">Quick Links</p>
+<ul class="space-y-2.5 text-[13px] text-[#4d665c]">
+<li><a class="hover:text-primary transition-colors" data-path="about-us" href="#">About Restore</a></li>
+<li><a class="hover:text-primary transition-colors" data-path="certifications" href="#">Accreditations &amp; Certs</a></li>
+<li><a class="hover:text-primary transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors" data-path="terms-conditions" href="#">Terms &amp; Conditions</a></li>
+<li><a class="hover:text-primary transition-colors" data-path="cancellation-refund" href="#">Cancellation &amp; Refund</a></li>
+</ul>
+</div>
+<!-- Emergency Helpline -->
+<div class="space-y-4">
+<p class="text-[13px] font-bold text-primary uppercase tracking-wider">Emergency Support</p>
+<div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-900/10 space-y-2">
+<span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-gold-light text-[#804200] text-[10px] font-bold uppercase">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-highlight animate-ping"></span>
+              24/7 Clinical Hotline
+            </span>
+<p class="font-display text-[18px] font-extrabold text-primary">1800-419-5868</p>
+<p class="text-[12px] text-[#4d665c]">Instant clinical triage and emergency assistance anytime.</p>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-mint-subtle text-emerald-950 text-[13px] font-bold hover:bg-emerald-100 transition-all border border-emerald-300/60" data-path="raise-complaint" href="#">
+<span class="material-symbols-outlined text-[18px] text-secondary">chat</span>WhatsApp Support
+          </a>
+</div>
+</div>
+<!-- Bottom Copyright -->
+<div class="pt-8 mt-4 border-t border-emerald-900/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-[12px] text-[#4d665c]">
+<p>© 2025–2026 Restore Health Services Private Limited. All rights reserved.</p>
+<div class="flex items-center gap-3">
+<a class="hover:text-primary flex items-center justify-center w-8 h-8 rounded-full bg-emerald-50 hover:bg-mint-subtle transition-all" href="#">
+<span class="material-symbols-outlined text-[16px]">share</span>
+</a>
+<a class="hover:text-primary flex items-center justify-center w-8 h-8 rounded-full bg-emerald-50 hover:bg-mint-subtle transition-all" href="#">
+<span class="material-symbols-outlined text-[16px]">hub</span>
+</a>
+<a class="hover:text-primary flex items-center justify-center w-8 h-8 rounded-full bg-emerald-50 hover:bg-mint-subtle transition-all" href="#">
+<span class="material-symbols-outlined text-[16px]">public</span>
+</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- Interactive JavaScript Logic -->
+<script>
+    function updateCustomPaymentCalculations() {
+      var input = document.getElementById('custom-amount-input');
+      var base = parseFloat(input && input.value ? input.value : 0);
+      if (isNaN(base) || base < 0) base = 0;
+      var gst = Math.round(base * 0.05);
+      var total = base + gst;
+      var baseEl = document.getElementById('calc-base-amount');
+      var gstEl = document.getElementById('calc-gst-amount');
+      var totalEl = document.getElementById('calc-total-amount');
+      if (baseEl) baseEl.textContent = '₹' + base.toLocaleString('en-IN');
+      if (gstEl) gstEl.textContent = '₹' + gst.toLocaleString('en-IN');
+      if (totalEl) totalEl.textContent = '₹' + total.toLocaleString('en-IN');
+    }
+
+    function setPresetAmount(val) {
+      var input = document.getElementById('custom-amount-input');
+      if (input) {
+        input.value = val;
+        updateCustomPaymentCalculations();
+        var card = document.getElementById('custom-checkout-card');
+        if (card) {
+          card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          card.classList.add('ring-2', 'ring-secondary');
+          setTimeout(function() {
+            card.classList.remove('ring-2', 'ring-secondary');
+          }, 1500);
+        }
+      }
+    }
+
+    function toggleFaq(btn) {
+      const content = btn.nextElementSibling;
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const isHidden = content.classList.contains('hidden');
+      
+      document.querySelectorAll('#faq-list > div').forEach(item => {
+        const c = item.querySelector('div:last-child');
+        const ic = item.querySelector('button .material-symbols-outlined');
+        if (c && !c.classList.contains('hidden')) {
+          c.classList.add('hidden');
+          if (ic) ic.style.transform = 'rotate(0deg)';
+        }
+      });
+
+      if (isHidden) {
+        content.classList.remove('hidden');
+        if (icon) icon.style.transform = 'rotate(180deg)';
+      }
+    }
+
+    function scrollShowcase(direction) {
+      const carousel = document.getElementById('showcase-carousel');
+      if (carousel) {
+        const offset = 420;
+        carousel.scrollBy({
+          left: direction === 'left' ? -offset : offset,
+          behavior: 'smooth'
+        });
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      updateCustomPaymentCalculations();
+    });
+  </script>
+</body></html>

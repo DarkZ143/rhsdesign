@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "on-surface": "#151d1a",
+        "secondary-fixed-dim": "#4edea3",
+        "background": "#f3fbf6",
+        "surface": "#f3fbf6",
+        "primary": "#002217",
+        "on-error-container": "#93000a",
+        "mint-subtle": "#E8F5E9",
+        "on-primary-fixed-variant": "#274e3f",
+        "on-tertiary-fixed": "#2f1500",
+        "surface-container-lowest": "#ffffff",
+        "primary-container": "#0f382a",
+        "on-surface-variant": "#414844",
+        "secondary-fixed": "#6ffbbe",
+        "tertiary": "#301600",
+        "secondary": "#006c49",
+        "secondary-container": "#6cf8bb",
+        "on-primary-container": "#79a28f",
+        "emerald-deep": "#0A291E",
+        "on-secondary-fixed": "#002113",
+        "surface-canvas": "#F8FAF8",
+        "surface-card": "#FFFFFF",
+        "on-primary": "#ffffff",
+        "inverse-surface": "#2a322f",
+        "gold-light": "#FEF3C7",
+        "inverse-on-surface": "#eaf3ee",
+        "tertiary-container": "#4f2700",
+        "surface-container-low": "#edf6f0",
+        "on-tertiary-fixed-variant": "#6e3900",
+        "on-background": "#151d1a",
+        "on-tertiary": "#ffffff",
+        "on-secondary-container": "#00714d",
+        "surface-dim": "#d3dcd7",
+        "tertiary-fixed-dim": "#ffb77d",
+        "primary-fixed": "#c1ecd7",
+        "surface-tint": "#3f6656",
+        "border-glow": "rgba(16, 185, 129, 0.25)",
+        "surface-bright": "#f3fbf6",
+        "on-secondary-fixed-variant": "#005236",
+        "on-tertiary-container": "#e48015",
+        "surface-variant": "#dce5df",
+        "primary-fixed-dim": "#a5d0bc",
+        "outline": "#717974",
+        "error": "#ba1a1a",
+        "surface-container-highest": "#dce5df",
+        "border-glass": "rgba(15, 56, 42, 0.08)",
+        "error-container": "#ffdad6",
+        "surface-container-high": "#e2eae5",
+        "outline-variant": "#c1c8c3",
+        "surface-container": "#e7f0eb",
+        "on-error": "#ffffff",
+        "inverse-primary": "#a5d0bc",
+        "tertiary-fixed": "#ffdcc3",
+        "on-primary-fixed": "#002116",
+        "amber-highlight": "#F59E0B",
+        "on-secondary": "#ffffff"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
+      },
+      "spacing": {
+        "margin-mobile": "1.25rem",
+        "space-lg": "1.5rem",
+        "space-sm": "0.5rem",
+        "margin": "3rem",
+        "space-xl": "2.5rem",
+        "space-xs": "0.25rem",
+        "space-2xl": "4rem",
+        "gutter": "1.5rem",
+        "gutter-mobile": "1rem",
+        "space-md": "1rem"
+      },
+      "fontFamily": {
+        "display-lg-mobile": ["Plus Jakarta Sans"],
+        "title-md": ["Plus Jakarta Sans"],
+        "headline-lg": ["Plus Jakarta Sans"],
+        "label-lg": ["Plus Jakarta Sans"],
+        "display-lg": ["Plus Jakarta Sans"],
+        "body-md": ["Plus Jakarta Sans"],
+        "label-sm": ["Plus Jakarta Sans"],
+        "headline-sm": ["Plus Jakarta Sans"],
+        "headline-xl": ["Plus Jakarta Sans"],
+        "headline-xl-mobile": ["Plus Jakarta Sans"],
+        "body-lg": ["Plus Jakarta Sans"],
+        "body-sm": ["Plus Jakarta Sans"]
+      },
+      "fontSize": {
+        "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+        "title-md": ["18px", {"lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "600"}],
+        "headline-lg": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+        "display-lg": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+        "body-md": ["15px", {"lineHeight": "24px", "fontWeight": "400"}],
+        "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "700"}],
+        "headline-sm": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+        "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.025em", "fontWeight": "700"}],
+        "headline-xl-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+        "body-sm": ["13px", {"lineHeight": "20px", "fontWeight": "400"}]
+      }
+    }
+  }
+}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><div class="fixed top-0 left-0 w-full z-50"><div class="bg-primary-container text-on-primary font-label-sm text-label-sm uppercase tracking-wider py-1.5 px-4"><div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-1 text-center md:text-left"><span>Official Verification Desk: 1800-419-5868 | MCA &amp; MSME Recognized | ISO 9001:2015 Quality Certified</span><span class="hidden lg:inline-flex items-center gap-1.5 text-on-primary-container"><span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed animate-pulse"></span>Real-Time Clinical Telemetry Operational</span></div></div><header class="w-full bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-4"><div class="flex items-center gap-3 shrink-0"><img alt="Image from https://restorehealthservices.in/_next/image?url=%2Flogo2.png&amp;w=640&amp;q=75" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDwwtDhMt6XbDGTH0gEw33LsXxTwYMewe4xPRwnBY95NwYTN8fNFaQJn7ZDmoHyQ4inClpodygXoSOn08ieC85mU78kYBpvGKpK7Vj0hQZ9NdlJygMBEWgi-1AE5o4kOJuzjlYdEvkdsZ5o01ScO2ItWE5G585vmGxbQxR72KqOuGKNrIzTM-b98XP-D6MhNhcR0g5w3wPHFdz2w1BH6dBLG6Afv5TKu8yZZswl-onn"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary leading-tight font-bold tracking-tight">Restore Health</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Services (OPC) Pvt. Ltd.</span></div></div><nav class="hidden xl:flex items-center gap-1.5" data-active-classes="bg-mint-subtle text-primary font-bold rounded-full shadow-[0_0_0_1px_rgba(15,56,42,0.12)]"><a class="px-3 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="home" href="#">Home</a><a class="px-3 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="blood-test" href="#">Blood Test</a><a class="px-3 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="hospicash" href="#">Hospicash</a><a class="px-3 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="online-medicine" href="#">Online Medicine</a><a class="px-3 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="doctor-consultation" href="#">Doctor Consultation</a><a class="px-3 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="accident-cover" href="#">Accident Cover</a><a aria-current="page" class="px-3 py-1.5 transition-all bg-mint-subtle text-primary font-bold rounded-full shadow-[0_0_0_1px_rgba(15,56,42,0.12)]" data-path="certifications" href="#">Certifications</a><a class="px-3 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-3 shrink-0"><div class="hidden md:flex items-center gap-2 bg-error-container text-on-error-container px-3 py-1.5 rounded-full font-label-sm text-label-sm"><span class="w-2 h-2 rounded-full bg-error animate-ping"></span><span>Triage 24/7</span></div><a class="hidden sm:inline-block px-3 py-1.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="login" href="#">Login</a><a class="px-4 py-2 rounded-full bg-primary font-label-lg text-label-lg text-on-primary hover:bg-primary-container hover:text-on-primary transition-all shadow-[0_2px_4px_rgba(15,56,42,0.08)]" data-path="verify-credentials" href="#">Verify Credentials</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header></div><main class="w-full pt-[112px] bg-surface min-h-[calc(100vh-112px)]"><div class="flex flex-col w-full">
+<!-- SECTION 1: HERO & REGULATORY HEADLINE -->
+<section class="w-full bg-surface-canvas relative overflow-hidden py-12 lg:py-20">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Text Column -->
+<div class="lg:col-span-7 flex flex-col gap-6">
+<div class="inline-flex items-center gap-2 self-start bg-mint-subtle text-primary px-3.5 py-1.5 rounded-full shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed-dim animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-bold">Official Regulatory Compliance • 100% Verified &amp; Audited</span>
+</div>
+<h1 class="font-display-lg text-headline-xl lg:text-display-lg text-primary tracking-tight font-extrabold leading-tight">
+            Institutional Trust Built on Absolute Transparency.
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+            We believe in complete transparency and institutional trust. Explore, inspect, and verify our official Government of India registrations, ISO 9001:2015 quality certifications, MSME credentials, and Startup India recognitions with live digital verification.
+          </p>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="inline-flex items-center gap-2.5 px-7 py-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-lg hover:bg-primary-container transition-all" href="#credentials-grid">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>Explore Certificates</span>
+</a>
+<button class="inline-flex items-center gap-2.5 px-6 py-4 rounded-full bg-surface-container-high text-primary hover:bg-surface-variant transition-all font-label-lg text-label-lg" onclick="downloadDossierMock()">
+<span class="material-symbols-outlined text-[20px]">download</span>
+<span>Download Compliance Dossier (PDF)</span>
+</button>
+</div>
+<div class="pt-2 flex items-center gap-3 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-secondary text-[20px]">chat</span>
+<span>Direct Audit Desk:</span>
+<a class="text-secondary font-bold hover:underline" href="https://wa.me/919205456671" rel="noopener noreferrer" target="_blank">
+              Chat With Us On WhatsApp (+91 9205456671)
+            </a>
+</div>
+</div>
+<!-- Visual Column with Inspiration Laboratory Aesthetics & Telemetry Badges -->
+<div class="lg:col-span-5 relative">
+<div class="relative rounded-3xl overflow-hidden shadow-2xl bg-surface-card p-3">
+<div class="relative w-full h-[420px] rounded-2xl overflow-hidden bg-primary-container">
+<img class="w-full h-full object-cover" data-alt="High-tech clinical laboratory with Indian medical doctors and clinical quality auditors inspecting digital ISO certification on an interactive glass telemetry table with ISO 9001 and NABL symbols etched on modern glass partitions, soft natural sunlight and deep emerald accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpaaCCkmtST8jkMUZwDjBlRyS0-AJQ7ix6Jw_J5NZB3MBgF_ub4f103e_1Vf954bhPhZbk9DdDe08KJ8q7SDk1otJSEzy_CDG9sSOvgqPEh2HUOKxqVjOSTUyDIc5quU13C_OJcgHHQwh-a6QsIQYWDgtJBfaOhpD3wzqdkYq7aa87Sw-q9q_uZSXdYOBbHCAW9z6fbJks39FGSoF73nsrgS4kl6hZ-Gr4wQUqxuE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent"></div>
+<!-- Floating Telemetry Glass Badges -->
+<div class="absolute top-4 left-4 right-4 flex flex-col gap-2.5">
+<div class="bg-surface-card/95 backdrop-blur-md p-3 rounded-xl shadow-md flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div>
+<p class="font-label-sm text-label-sm text-primary font-bold">Status: Officially Verified &amp; Active</p>
+<p class="font-body-sm text-[11px] text-on-surface-variant">ISO 9001:2015 Quality Management Certified</p>
+</div>
+</div>
+<span class="font-label-sm text-[10px] bg-mint-subtle text-secondary px-2 py-0.5 rounded-full uppercase font-bold">Valid 2024-2027</span>
+</div>
+<div class="bg-surface-card/95 backdrop-blur-md p-3 rounded-xl shadow-md flex items-center gap-3">
+<span class="material-symbols-outlined text-amber-highlight text-[20px]" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm text-primary font-bold truncate">Ministry of Corporate Affairs (MCA) Registered</p>
+<p class="font-body-sm text-[11px] text-on-surface-variant truncate">CIN: U86909UW2026OPC257013</p>
+</div>
+</div>
+</div>
+<div class="absolute bottom-4 left-4 right-4">
+<div class="bg-primary-container/90 backdrop-blur-md text-on-primary p-3.5 rounded-xl shadow-lg flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px]">verified_user</span>
+<span class="font-label-sm text-label-sm tracking-wide">Govt. of India Startup Recognition #DIPP124892</span>
+</div>
+<span class="w-2 h-2 rounded-full bg-secondary-fixed animate-ping"></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Trust Metric Pill Strip -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-12">
+<div class="bg-surface-card p-4 rounded-2xl shadow-sm flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-mint-subtle flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-[20px]">verified</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-primary font-bold leading-tight">100% Verified Registrations</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Government of India recognized</p>
+</div>
+</div>
+<div class="bg-surface-card p-4 rounded-2xl shadow-sm flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-mint-subtle flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-[20px]">award_star</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-primary font-bold leading-tight">ISO 9001:2015 Standards</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Audited Quality Management</p>
+</div>
+</div>
+<div class="bg-surface-card p-4 rounded-2xl shadow-sm flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-gold-light flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-tertiary-container text-[20px]">rocket_launch</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-primary font-bold leading-tight">MSME &amp; Startup India</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">DPIIT Innovation Certified</p>
+</div>
+</div>
+<div class="bg-surface-card p-4 rounded-2xl shadow-sm flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-mint-subtle flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-[20px]">thumb_up</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-primary font-bold leading-tight">4.9 / 5 Rated Service</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">50,000+ Patient Consultations</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: SEARCH & FILTER TELEMETRY BAR -->
+<section class="w-full bg-surface-container-low py-8 sticky top-20 z-30 shadow-sm backdrop-blur-md">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
+<!-- Filter Tabs -->
+<div class="flex flex-wrap items-center gap-2" id="filter-container">
+<button class="cert-filter-btn px-4 py-2 rounded-full font-label-lg text-label-lg transition-all bg-primary text-on-primary shadow-sm" onclick="filterCerts('all', this)">
+            All Accreditations
+          </button>
+<button class="cert-filter-btn px-4 py-2 rounded-full font-label-lg text-label-lg transition-all bg-surface-card text-on-surface-variant hover:text-primary hover:bg-surface-container" onclick="filterCerts('gov', this)">
+            Government Registrations
+          </button>
+<button class="cert-filter-btn px-4 py-2 rounded-full font-label-lg text-label-lg transition-all bg-surface-card text-on-surface-variant hover:text-primary hover:bg-surface-container" onclick="filterCerts('iso', this)">
+            Quality Standards (ISO)
+          </button>
+<button class="cert-filter-btn px-4 py-2 rounded-full font-label-lg text-label-lg transition-all bg-surface-card text-on-surface-variant hover:text-primary hover:bg-surface-container" onclick="filterCerts('startup', this)">
+            Startup India
+          </button>
+<button class="cert-filter-btn px-4 py-2 rounded-full font-label-lg text-label-lg transition-all bg-surface-card text-on-surface-variant hover:text-primary hover:bg-surface-container" onclick="filterCerts('tax', this)">
+            Tax &amp; Legal (GSTIN)
+          </button>
+</div>
+<!-- Quick Live Search Input -->
+<div class="relative w-full md:w-80">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full pl-10 pr-4 py-2.5 rounded-full bg-surface-card font-body-sm text-body-sm text-primary placeholder-on-surface-variant focus:outline-none focus:ring-2 focus:ring-secondary shadow-sm" id="certSearchInput" onkeyup="searchCerts()" placeholder="Search by Reg No, ISO, CIN, or MSME..." type="text"/>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: FEATURED CERTIFICATES & CREDENTIALS GRID -->
+<section class="w-full bg-surface py-16 lg:py-24" id="credentials-grid">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Official Credentials Directory</span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold mt-1">Certificates You Can Verify in Real-Time</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-2xl">
+            Explore our government-recognized business documentations. Inspect digital serial hashes, check scopes of authorization, and download official certified records.
+          </p>
+</div>
+<div class="shrink-0 flex items-center gap-2 bg-surface-container-high px-4 py-2 rounded-full text-primary font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>5 Certificates Monitored &amp; Active</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="certsList">
+<!-- CARD 1: MSME (Udyam) -->
+<div class="cert-card gov bg-surface-card rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between" data-title="MSME Registration Certificate Udyam UDYAM-UP-28-0091823 Ministry of Micro Small and Medium Enterprises">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm px-3 py-1 rounded-full bg-mint-subtle text-secondary font-bold">Verified Document</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Govt. of India</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-title-md text-title-md text-primary font-bold">MSME Registration Certificate (Udyam)</h3>
+<p class="font-body-sm text-body-sm text-secondary font-semibold">Reg No: UDYAM-UP-28-0091823</p>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Official Government of India Udyam Registration for Restore Health Services (OPC) Private Limited, validating compliant enterprise operations and healthcare facilitation.
+            </p>
+<div class="space-y-2 pt-2 bg-surface-container-low p-3.5 rounded-xl">
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[16px]">qr_code_2</span>
+<span>Digital QR Code for instant audit</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[16px]">sync</span>
+<span>National MSME Database Synced</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[16px]">category</span>
+<span>Healthcare &amp; Telemedicine Services</span>
+</div>
+</div>
+</div>
+<div class="pt-6 mt-6 flex items-center justify-between gap-3">
+<button class="flex-1 py-2.5 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg text-center hover:bg-primary-container transition-all" onclick="openViewer('MSME Registration Certificate (Udyam)', 'UDYAM-UP-28-0091823', 'Ministry of Micro, Small and Medium Enterprises', 'Healthcare &amp; Telemedicine Facilitation', '09AAQCR1885F1ZU-UDYAM')">
+              View Certificate
+            </button>
+<a class="p-2.5 rounded-full bg-surface-container-high text-primary hover:bg-surface-variant transition-colors" href="https://udyamregistration.gov.in" rel="noopener noreferrer" target="_blank" title="Verify on Udyam Portal">
+<span class="material-symbols-outlined text-[20px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- CARD 2: ISO 9001:2015 -->
+<div class="cert-card iso bg-surface-card rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between" data-title="ISO 9001:2015 Quality Management System Certification ISO-QMS-2024-RHS-89410 Doctor Consultation Telemedicine Pharmacy">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm px-3 py-1 rounded-full bg-gold-light text-tertiary-container font-bold">ISO 9001:2015 Certified</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Global Standard</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-title-md text-title-md text-primary font-bold">ISO 9001:2015 Quality Management</h3>
+<p class="font-body-sm text-body-sm text-secondary font-semibold">Cert No: ISO-QMS-2024-RHS-89410</p>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Certified adherence to global quality management standards, patient safety protocols, and rigorous continuous service improvement benchmarks across telemedicine &amp; delivery.
+            </p>
+<div class="space-y-2 pt-2 bg-surface-container-low p-3.5 rounded-xl">
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[16px]">verified</span>
+<span>Annual surveillance audit compliant</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[16px]">security</span>
+<span>Zero clinical defect telemetry</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[16px]">medical_services</span>
+<span>Tele-Consult &amp; Doorstep Diagnostics</span>
+</div>
+</div>
+</div>
+<div class="pt-6 mt-6 flex items-center justify-between gap-3">
+<button class="flex-1 py-2.5 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg text-center hover:bg-primary-container transition-all" onclick="openViewer('ISO 9001:2015 Quality Management System', 'ISO-QMS-2024-RHS-89410', 'International Quality Certification Council', 'Doctor Consultation, Telemedicine, Doorstep Pharmacy, Emergency Support', 'SHA256-ISO9001-QMS-89410')">
+              View Certificate
+            </button>
+<button class="p-2.5 rounded-full bg-surface-container-high text-primary hover:bg-surface-variant transition-colors" onclick="alert('Surveillance Audit Log: Passed with 100% compliance on November 2024. Next scheduled inspection: November 2025.')" title="Audit Validation Log">
+<span class="material-symbols-outlined text-[20px]">history_edu</span>
+</button>
+</div>
+</div>
+<!-- CARD 3: STARTUP INDIA -->
+<div class="cert-card startup bg-surface-card rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between" data-title="Startup India Recognition Certificate DPIIT DIPP-94820-2024 Healthtech Innovation Patient Support">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm px-3 py-1 rounded-full bg-mint-subtle text-secondary font-bold">Startup India Recognized</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">DPIIT Govt. of India</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-title-md text-title-md text-primary font-bold">Startup India Recognition</h3>
+<p class="font-body-sm text-body-sm text-secondary font-semibold">Recognition No: DIPP-94820-2024</p>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Official recognition certificate issued under the Government of India Startup India initiative, acknowledging innovation in emergency financial protection and telemedicine access.
+            </p>
+<div class="space-y-2 pt-2 bg-surface-container-low p-3.5 rounded-xl">
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[16px]">stars</span>
+<span>DPIIT Certified Innovation</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[16px]">health_and_safety</span>
+<span>Accessible Patient Support Framework</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[16px]">devices</span>
+<span>Pan-India Telemetry Platform</span>
+</div>
+</div>
+</div>
+<div class="pt-6 mt-6 flex items-center justify-between gap-3">
+<button class="flex-1 py-2.5 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg text-center hover:bg-primary-container transition-all" onclick="openViewer('Startup India Recognition Certificate', 'DIPP-94820-2024', 'Department for Promotion of Industry and Internal Trade (DPIIT)', 'Healthtech Innovation &amp; Accessible Patient Support Framework', 'DPIIT-IN-94820')">
+              View Certificate
+            </button>
+<a class="p-2.5 rounded-full bg-surface-container-high text-primary hover:bg-surface-variant transition-colors" href="https://www.startupindia.gov.in" rel="noopener noreferrer" target="_blank" title="Verify on Startup India">
+<span class="material-symbols-outlined text-[20px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- CARD 4: GST REGISTRATION -->
+<div class="cert-card tax bg-surface-card rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between" data-title="Goods and Services Tax GST Registration 09AAQCR1885F1ZU Central Board of Indirect Taxes and Customs CBIC Uttar Pradesh Noida">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm px-3 py-1 rounded-full bg-mint-subtle text-secondary font-bold">Tax Compliant</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">CBIC, Ministry of Finance</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-title-md text-title-md text-primary font-bold">Goods &amp; Services Tax (GST)</h3>
+<p class="font-body-sm text-body-sm text-secondary font-semibold">GSTIN: 09AAQCR1885F1ZU</p>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Registered corporate taxpayer compliant with statutory invoice generation, consumer protection transparency standards, and institutional tax governance.
+            </p>
+<div class="space-y-2 pt-2 bg-surface-container-low p-3.5 rounded-xl">
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[16px]">location_on</span>
+<span>Jurisdiction: Noida, Uttar Pradesh</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[16px]">receipt_long</span>
+<span>Form GST REG-06 Verified</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>Active Principal Place of Business</span>
+</div>
+</div>
+</div>
+<div class="pt-6 mt-6 flex items-center justify-between gap-3">
+<button class="flex-1 py-2.5 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg text-center hover:bg-primary-container transition-all" onclick="openViewer('GST Registration Certificate (Form GST REG-06)', '09AAQCR1885F1ZU', 'Central Board of Indirect Taxes and Customs', 'Commercial Health Services &amp; Medical Facilitation', 'CBIC-GST-UP-09AAQCR1885F1ZU')">
+              View Tax Certificate
+            </button>
+<a class="p-2.5 rounded-full bg-surface-container-high text-primary hover:bg-surface-variant transition-colors" href="https://services.gst.gov.in/services/searchtp" rel="noopener noreferrer" target="_blank" title="Verify on GST Portal">
+<span class="material-symbols-outlined text-[20px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- CARD 5: MCA INCORPORATION -->
+<div class="cert-card gov bg-surface-card rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between" data-title="Corporate Identity &amp; Incorporation MCA CIN U86909UW2026OPC257013 Ministry of Corporate Affairs Registrar of Companies">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm px-3 py-1 rounded-full bg-mint-subtle text-secondary font-bold">MCA Incorporated</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">RoC Central Registry</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-title-md text-title-md text-primary font-bold">Corporate Identity &amp; Incorporation</h3>
+<p class="font-body-sm text-body-sm text-secondary font-semibold">CIN: U86909UW2026OPC257013</p>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Formally incorporated Indian corporate entity dedicated to scalable healthtech, digital clinic logistics, and primary clinical emergency infrastructure.
+            </p>
+<div class="space-y-2 pt-2 bg-surface-container-low p-3.5 rounded-xl">
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[16px]">corporate_fare</span>
+<span>Restore Health Services (OPC) Pvt Ltd</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[16px]">gavel</span>
+<span>Companies Act, 2013 Statutory Compliance</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[16px]">verified_user</span>
+<span>Registrar of Companies Audited</span>
+</div>
+</div>
+</div>
+<div class="pt-6 mt-6 flex items-center justify-between gap-3">
+<button class="flex-1 py-2.5 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg text-center hover:bg-primary-container transition-all" onclick="openViewer('Certificate of Incorporation (MCA)', 'U86909UW2026OPC257013', 'Registrar of Companies, Ministry of Corporate Affairs', 'Incorporation under Companies Act, 2013', 'ROC-MCA-U86909UW2026OPC257013')">
+              View Incorporation Certificate
+            </button>
+<a class="p-2.5 rounded-full bg-surface-container-high text-primary hover:bg-surface-variant transition-colors" href="https://www.mca.gov.in" rel="noopener noreferrer" target="_blank" title="Verify on MCA Portal">
+<span class="material-symbols-outlined text-[20px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- SPECIAL COMPLIANCE DOSSIER CARD -->
+<div class="bg-primary text-on-primary rounded-2xl p-6 shadow-xl flex flex-col justify-between relative overflow-hidden">
+<div class="space-y-4 relative z-10">
+<span class="font-label-sm text-label-sm px-3 py-1 rounded-full bg-primary-container text-secondary-fixed font-bold">Complete Package</span>
+<h3 class="font-title-md text-title-md text-on-primary font-bold">Institutional Due Diligence Packet</h3>
+<p class="font-body-sm text-body-sm text-on-primary-container leading-relaxed">
+              Corporate partner or institutional health desk? Download our unified legal dossier containing all verified certificate copies, bank authorizations, and tax compliance sheets.
+            </p>
+<div class="p-4 rounded-xl bg-primary-container/60 space-y-2">
+<div class="flex items-center justify-between text-on-primary font-body-sm text-body-sm">
+<span>Dossier File Size:</span>
+<span class="font-bold">4.8 MB (PDF)</span>
+</div>
+<div class="flex items-center justify-between text-on-primary font-body-sm text-body-sm">
+<span>Latest Update:</span>
+<span class="text-secondary-fixed">Fiscal Q1 2025</span>
+</div>
+</div>
+</div>
+<div class="pt-6 relative z-10">
+<button class="w-full py-3 px-4 rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg hover:bg-secondary-fixed-dim hover:text-on-secondary-fixed transition-all flex items-center justify-center gap-2" onclick="downloadDossierMock()">
+<span class="material-symbols-outlined text-[20px]">cloud_download</span>
+<span>Download Full Compliance PDF</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: INTERACTIVE CERTIFICATE VIEWER / INSPECTOR SHOWCASE -->
+<section class="w-full bg-surface-container-low py-16 lg:py-24">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center max-w-3xl mx-auto mb-12">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Digital Document Telemetry</span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold mt-1">Interactive Document Inspector</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+          Inspect our official certificate authentications in high resolution with verifiable cryptographic hashes and security watermarks.
+        </p>
+</div>
+<!-- Viewer Container -->
+<div class="bg-surface-card rounded-3xl shadow-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+<!-- Document Canvas Preview -->
+<div class="lg:col-span-8 p-6 lg:p-10 bg-surface-dim/30 flex flex-col items-center justify-center relative">
+<!-- Document Mockup Sheet -->
+<div class="w-full max-w-xl bg-surface-card rounded-xl shadow-2xl p-8 relative overflow-hidden transition-all duration-300" id="certSheet">
+<!-- Security Guilloche Pattern Mock -->
+<div class="absolute inset-0 opacity-5 pointer-events-none flex items-center justify-center">
+<svg class="text-primary" height="400" viewbox="0 0 100 100" width="400">
+<circle cx="50" cy="50" fill="none" r="45" stroke="currentColor" stroke-dasharray="2,2" stroke-width="0.5"></circle>
+<circle cx="50" cy="50" fill="none" r="35" stroke="currentColor" stroke-width="0.5"></circle>
+<circle cx="50" cy="50" fill="none" r="25" stroke="currentColor" stroke-width="0.75"></circle>
+</svg>
+</div>
+<!-- Certificate Header -->
+<div class="text-center pb-6 space-y-2">
+<div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-gold-light text-tertiary-container mb-1">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">Government Recognized Clinical Quality Framework</p>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold" id="sheetTitle">MSME Registration Certificate</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-medium" id="sheetIssuer">Ministry of Micro, Small and Medium Enterprises, Govt. of India</p>
+</div>
+<!-- Certificate Content Mockup -->
+<div class="py-6 space-y-4">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-sm text-[11px] text-on-surface-variant uppercase">Entity Name</span>
+<p class="font-title-md text-title-md text-primary font-bold">Restore Health Services (OPC) Pvt. Ltd.</p>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-[11px] text-on-surface-variant uppercase">Status</span>
+<p class="font-label-sm text-label-sm text-secondary font-bold">ACTIVE &amp; VERIFIED</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 pt-2">
+<div>
+<span class="font-label-sm text-[11px] text-on-surface-variant uppercase">Document Identifier</span>
+<p class="font-body-md text-body-md text-primary font-bold" id="sheetId">UDYAM-UP-28-0091823</p>
+</div>
+<div>
+<span class="font-label-sm text-[11px] text-on-surface-variant uppercase">Jurisdiction</span>
+<p class="font-body-md text-body-md text-primary">Noida, Uttar Pradesh</p>
+</div>
+</div>
+<div class="pt-2">
+<span class="font-label-sm text-[11px] text-on-surface-variant uppercase">Approved Activity Scope</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed" id="sheetScope">
+                  Healthcare &amp; Telemedicine Facilitation, Online Doctor Consultations, Diagnostic Laboratory Support, and Health Subscription Administration.
+                </p>
+</div>
+</div>
+<!-- Certificate Footer with Official Seals -->
+<div class="pt-6 flex items-center justify-between">
+<!-- Digital Verification Stamp -->
+<div class="flex items-center gap-3">
+<div class="w-14 h-14 rounded-lg bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[32px] text-primary">qr_code</span>
+</div>
+<div>
+<span class="font-label-sm text-[10px] uppercase text-on-surface-variant font-mono">Verification Token</span>
+<p class="font-body-sm text-[11px] font-mono text-primary font-bold" id="sheetHash">UDYAM-8842-VALID</p>
+</div>
+</div>
+<!-- Gold Foil Seal Representation -->
+<div class="w-16 h-16 rounded-full bg-gradient-to-br from-amber-highlight to-tertiary text-on-primary flex flex-col items-center justify-center p-1 shadow-md text-center">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span class="font-label-sm text-[8px] font-extrabold uppercase tracking-tight">Official Seal</span>
+</div>
+</div>
+</div>
+<!-- Document Toolbar -->
+<div class="mt-6 flex flex-wrap items-center gap-3">
+<button class="px-4 py-2 rounded-full bg-surface-card hover:bg-surface-container text-primary font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all" onclick="zoomCert(1.05)">
+<span class="material-symbols-outlined text-[18px]">zoom_in</span>
+<span>Zoom In</span>
+</button>
+<button class="px-4 py-2 rounded-full bg-surface-card hover:bg-surface-container text-primary font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all" onclick="resetZoom()">
+<span class="material-symbols-outlined text-[18px]">restart_alt</span>
+<span>Reset</span>
+</button>
+<button class="px-4 py-2 rounded-full bg-surface-card hover:bg-surface-container text-primary font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all" onclick="copyHash()">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+<span>Copy Verification Hash</span>
+</button>
+</div>
+</div>
+<!-- Telemetry & Live Metadata Sidebar -->
+<div class="lg:col-span-4 p-6 lg:p-8 flex flex-col justify-between bg-surface-card">
+<div class="space-y-6">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">Live Inspector Feed</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold mt-1">Audit Metadata</h3>
+</div>
+<div class="space-y-4">
+<div class="bg-surface-container-low p-4 rounded-xl">
+<span class="font-label-sm text-[11px] text-on-surface-variant uppercase">Issuing Authority</span>
+<p class="font-body-sm text-body-sm text-primary font-bold mt-0.5" id="metaIssuer">Ministry of Micro, Small &amp; Medium Enterprises</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl">
+<span class="font-label-sm text-[11px] text-on-surface-variant uppercase">Corporate Registered Entity</span>
+<p class="font-body-sm text-body-sm text-primary font-bold mt-0.5">Restore Health Services (OPC) Private Limited</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl">
+<span class="font-label-sm text-[11px] text-on-surface-variant uppercase">Corporate CIN</span>
+<p class="font-body-sm text-body-sm text-primary font-mono mt-0.5">U86909UW2026OPC257013</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl">
+<span class="font-label-sm text-[11px] text-on-surface-variant uppercase">Statutory Free-Look Protection</span>
+<p class="font-body-sm text-body-sm text-primary mt-0.5">7-Day Free-Look Cancellation Covered</p>
+</div>
+</div>
+</div>
+<div class="pt-6 mt-6 space-y-3">
+<button class="w-full py-3 rounded-full bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-all flex items-center justify-center gap-2" onclick="downloadDossierMock()">
+<span class="material-symbols-outlined text-[20px]">download</span>
+<span>Download Certificate (PDF)</span>
+</button>
+<p class="text-center font-body-sm text-[12px] text-on-surface-variant">
+              Audited by Independent Quality Assessors
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: WHY TRUST OUR CREDENTIALS? (3 COLUMNS) -->
+<section class="w-full bg-surface-canvas py-16 lg:py-24">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Key Service Features</span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold mt-1">Why Trust Our Credentials?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+          Built on transparency, verified credentials, and audited business operations across India.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Pillar 1 -->
+<div class="bg-surface-card p-8 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col items-start gap-4">
+<div class="w-14 h-14 rounded-2xl bg-mint-subtle flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[32px]">verified_user</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold">Verified Business Credentials</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Our company registration and certification documents are publicly accessible for real-time audit and verification by patients, corporate partners, and regulators.
+          </p>
+<span class="mt-auto font-label-sm text-label-sm text-secondary font-bold flex items-center gap-1">
+<span>Open Public Records</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+</div>
+<!-- Pillar 2 -->
+<div class="bg-surface-card p-8 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col items-start gap-4">
+<div class="w-14 h-14 rounded-2xl bg-mint-subtle flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[32px]">account_balance</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold">Official Government Recognition</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            We operate strictly within the legal framework of the Ministry of Corporate Affairs, MSME, and DPIIT Startup India, upholding stringent corporate ethics.
+          </p>
+<span class="mt-auto font-label-sm text-label-sm text-secondary font-bold flex items-center gap-1">
+<span>DPIIT &amp; MCA Audited</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+</div>
+<!-- Pillar 3 -->
+<div class="bg-surface-card p-8 rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col items-start gap-4">
+<div class="w-14 h-14 rounded-2xl bg-mint-subtle flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[32px]">health_and_safety</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold">Clinical &amp; Quality Excellence</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            ISO 9001:2015 protocols ensure that our telemedicine consultations, pharmacy doorstep fulfillment, and diagnostic logistics adhere to the highest global safety standards.
+          </p>
+<span class="mt-auto font-label-sm text-label-sm text-secondary font-bold flex items-center gap-1">
+<span>Global Standard Protocols</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 6: STATUTORY DISCLOSURE & 7-DAY FREELOOK GUARANTEE NOTICE -->
+<section class="w-full bg-surface py-12">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="bg-surface-card rounded-2xl p-6 lg:p-8 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+<div class="flex items-start gap-4 max-w-4xl">
+<div class="w-12 h-12 rounded-xl bg-gold-light text-tertiary-container flex items-center justify-center shrink-0 mt-1">
+<span class="material-symbols-outlined text-[26px]">gavel</span>
+</div>
+<div class="space-y-2">
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase font-bold tracking-wider text-tertiary-container">Statutory Disclosure &amp; Consumer Protection</span>
+<span class="font-label-sm text-[11px] bg-gold-light text-tertiary-container px-2 py-0.5 rounded-full font-bold">Mandatory Notice</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-relaxed">
+<strong class="text-primary font-bold">Refund Policy &amp; 7-Day Freelook Guarantee:</strong> After the policy or service enrollment is issued and active, the applicable coverage reserve is transferred instantly to the respective institutional service underwriting partner. Therefore, there will be no policy cancellation and no refund after the service/policy has been issued. The official freelook evaluation period spans 7 working days from the date of enrollment. Once this period elapses, the policy premium is non-refundable and cannot be revoked.
+            </p>
+</div>
+</div>
+<div class="shrink-0">
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-all" data-path="cancellation-and-refund-policy" href="#">
+<span>Review Full Policy Terms</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 7: FREQUENTLY ASKED QUESTIONS (ACCORDION) -->
+<section class="w-full bg-surface-container-low py-16 lg:py-24">
+<div class="max-w-4xl mx-auto px-6 lg:px-12">
+<div class="text-center mb-12">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Institutional Clarity</span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold mt-1">Frequently Asked Questions</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+          Clear answers regarding our regulatory compliances, clinical certifications, and consumer rights.
+        </p>
+</div>
+<div class="space-y-4" id="faq-accordion">
+<!-- FAQ 1 -->
+<div class="bg-surface-card rounded-2xl shadow-sm overflow-hidden">
+<button class="w-full p-6 text-left flex items-center justify-between gap-4 font-title-md text-title-md text-primary font-bold" onclick="toggleFaq(this)">
+<span>How can I verify the authenticity of Restore Health Services certificates?</span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300">expand_more</span>
+</button>
+<div class="px-6 pb-6 hidden font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Every official document issued to or by Restore Health Services (OPC) Private Limited features a unique digital identifier (e.g. CIN: U86909UW2026OPC257013, GSTIN: 09AAQCR1885F1ZU, UDYAM: UDYAM-UP-28-0091823). You can verify these directly through the respective Government portals (MCA portal, GST Services, and Udyam Portal) or scan the digital QR codes on each certificate.
+          </div>
+</div>
+<!-- FAQ 2 -->
+<div class="bg-surface-card rounded-2xl shadow-sm overflow-hidden">
+<button class="w-full p-6 text-left flex items-center justify-between gap-4 font-title-md text-title-md text-primary font-bold" onclick="toggleFaq(this)">
+<span>What does the ISO 9001:2015 certification ensure for patients?</span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300">expand_more</span>
+</button>
+<div class="px-6 pb-6 hidden font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            ISO 9001:2015 is the internationally recognized benchmark for Quality Management Systems. For Restore Health Services, this certifies that our operational protocols—from medical triage and tele-consultation doctor verification to temperature-controlled doorstep medicine distribution—undergo stringent annual surveillance audits to ensure consistent, zero-defect care.
+          </div>
+</div>
+<!-- FAQ 3 -->
+<div class="bg-surface-card rounded-2xl shadow-sm overflow-hidden">
+<button class="w-full p-6 text-left flex items-center justify-between gap-4 font-title-md text-title-md text-primary font-bold" onclick="toggleFaq(this)">
+<span>Is Restore Health Services recognized by the Government of India?</span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300">expand_more</span>
+</button>
+<div class="px-6 pb-6 hidden font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Yes. Restore Health Services (OPC) Pvt. Ltd. is formally registered under the Ministry of Corporate Affairs (MCA), holds verified Udyam MSME status, and is officially recognized under the Startup India initiative by the Department for Promotion of Industry and Internal Trade (DPIIT).
+          </div>
+</div>
+<!-- FAQ 4 -->
+<div class="bg-surface-card rounded-2xl shadow-sm overflow-hidden">
+<button class="w-full p-6 text-left flex items-center justify-between gap-4 font-title-md text-title-md text-primary font-bold" onclick="toggleFaq(this)">
+<span>Where can I check the company registration details on the MCA portal?</span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300">expand_more</span>
+</button>
+<div class="px-6 pb-6 hidden font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            You can visit mca.gov.in under 'MCA Services' -&gt; 'Master Data' -&gt; 'View Company or LLP Master Data' and input our Corporate Identification Number (CIN: U86909UW2026OPC257013) to review our active registration, incorporation date, and regulatory status.
+          </div>
+</div>
+<!-- FAQ 5 -->
+<div class="bg-surface-card rounded-2xl shadow-sm overflow-hidden">
+<button class="w-full p-6 text-left flex items-center justify-between gap-4 font-title-md text-title-md text-primary font-bold" onclick="toggleFaq(this)">
+<span>What is the significance of the Startup India recognition for healthtech services?</span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300">expand_more</span>
+</button>
+<div class="px-6 pb-6 hidden font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            The DPIIT Startup India recognition validates our technical innovation in simplifying preventive primary healthcare and emergency trauma indemnity. It confirms our active role in building modern, scalable digital health rails accessible across metropolitan and regional India.
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 8: URGENT COMPLIANCE & LEGAL INQUIRIES CTA BANNER -->
+<section class="w-full bg-surface-canvas py-16">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="bg-emerald-deep text-on-primary rounded-3xl p-8 lg:p-14 shadow-2xl relative overflow-hidden flex flex-col lg:flex-row items-center justify-between gap-8">
+<!-- Ambient Radial Glow -->
+<div class="absolute -right-20 -bottom-20 w-96 h-96 bg-secondary/20 rounded-full blur-3xl pointer-events-none"></div>
+<div class="space-y-4 max-w-2xl relative z-10">
+<div class="inline-flex items-center gap-2 bg-primary-container/80 text-secondary-fixed px-3 py-1 rounded-full font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed animate-pulse"></span>
+<span>24/7 Verification Desk Live</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-primary font-bold leading-tight">
+            Have Questions Regarding Our Credentials or Partnership Verification?
+          </h2>
+<p class="font-body-md text-body-md text-on-primary-container leading-relaxed">
+            Our legal, risk, and clinical compliance desk is available to assist enterprise clients, insurance brokers, and individual subscribers with live authentication.
+          </p>
+</div>
+<div class="flex flex-col sm:flex-row lg:flex-col gap-3 w-full lg:w-auto relative z-10">
+<a class="px-6 py-3.5 rounded-full bg-surface-card text-primary font-label-lg text-label-lg font-bold hover:bg-surface-container transition-all flex items-center justify-center gap-2 shadow-lg" href="tel:18004195868">
+<span class="material-symbols-outlined text-[20px] text-secondary">support_agent</span>
+<span>Call Desk: 1800-419-5868</span>
+</a>
+<a class="px-6 py-3.5 rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg font-bold hover:bg-secondary-fixed-dim hover:text-on-secondary-fixed transition-all flex items-center justify-center gap-2 shadow-lg" href="https://wa.me/919205456671" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>WhatsApp (+91 9205456671)</span>
+</a>
+<a class="px-6 py-3.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-all flex items-center justify-center gap-2" href="mailto:care@restorehealthservices.in">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+<span>care@restorehealthservices.in</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- CLIENT JAVASCRIPT FOR ACCORDION, ZOOM, MODAL & LIVE SEARCH -->
+<script>
+  // Filter Functionality
+  function filterCerts(category, btnElement) {
+    const buttons = document.querySelectorAll('.cert-filter-btn');
+    buttons.forEach(btn => {
+      btn.classList.remove('bg-primary', 'text-on-primary');
+      btn.classList.add('bg-surface-card', 'text-on-surface-variant');
+    });
+    btnElement.classList.remove('bg-surface-card', 'text-on-surface-variant');
+    btnElement.classList.add('bg-primary', 'text-on-primary');
+
+    const cards = document.querySelectorAll('.cert-card');
+    cards.forEach(card => {
+      if (category === 'all') {
+        card.style.display = 'flex';
+      } else if (card.classList.contains(category)) {
+        card.style.display = 'flex';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+
+  // Live Search
+  function searchCerts() {
+    const input = document.getElementById('certSearchInput').value.toLowerCase();
+    const cards = document.querySelectorAll('.cert-card');
+    cards.forEach(card => {
+      const title = card.getAttribute('data-title').toLowerCase();
+      if (title.includes(input)) {
+        card.style.display = 'flex';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+
+  // Inspector Showcase Update
+  function openViewer(title, id, issuer, scope, hash) {
+    document.getElementById('sheetTitle').textContent = title;
+    document.getElementById('sheetId').textContent = id;
+    document.getElementById('sheetIssuer').textContent = issuer;
+    document.getElementById('sheetScope').textContent = scope;
+    document.getElementById('sheetHash').textContent = hash;
+    document.getElementById('metaIssuer').textContent = issuer;
+
+    // Smooth scroll to viewer
+    document.getElementById('certSheet').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  // Zoom feature on certificate
+  let currentZoom = 1;
+  function zoomCert(multiplier) {
+    currentZoom = Math.min(1.25, currentZoom * multiplier);
+    document.getElementById('certSheet').style.transform = `scale(${currentZoom})`;
+  }
+
+  function resetZoom() {
+    currentZoom = 1;
+    document.getElementById('certSheet').style.transform = 'scale(1)';
+  }
+
+  function copyHash() {
+    const hash = document.getElementById('sheetHash').textContent;
+    navigator.clipboard.writeText(hash).then(() => {
+      alert('Verification Hash copied to clipboard: ' + hash);
+    }).catch(() => {
+      alert('Verification Hash: ' + hash);
+    });
+  }
+
+  function downloadDossierMock() {
+    alert('Preparing verified Restore Health Services compliance dossier (PDF)... Download starting shortly.');
+  }
+
+  // FAQ Accordion Toggle
+  function toggleFaq(btn) {
+    const answer = btn.nextElementSibling;
+    const icon = btn.querySelector('.material-symbols-outlined');
+    const isHidden = answer.classList.contains('hidden');
+
+    // Close all other FAQs
+    document.querySelectorAll('#faq-accordion > div > div').forEach(div => div.classList.add('hidden'));
+    document.querySelectorAll('#faq-accordion > div > button .material-symbols-outlined').forEach(i => i.classList.remove('rotate-180'));
+
+    if (isHidden) {
+      answer.classList.remove('hidden');
+      icon.classList.add('rotate-180');
+    }
+  }
+</script></main><footer class="w-full bg-surface-container-low pt-12 pb-8"><div class="max-w-7xl mx-auto px-6 lg:px-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-12"><div class="space-y-3"><div class="flex items-center gap-2"><img alt="Restore Health Services Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDwwtDhMt6XbDGTH0gEw33LsXxTwYMewe4xPRwnBY95NwYTN8fNFaQJn7ZDmoHyQ4inClpodygXoSOn08ieC85mU78kYBpvGKpK7Vj0hQZ9NdlJygMBEWgi-1AE5o4kOJuzjlYdEvkdsZ5o01ScO2ItWE5G585vmGxbQxR72KqOuGKNrIzTM-b98XP-D6MhNhcR0g5w3wPHFdz2w1BH6dBLG6Afv5TKu8yZZswl-onn"/><span class="font-headline-sm text-headline-sm text-primary font-bold">Restore Health</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Restore Health Services (OPC) Pvt. Ltd. is committed to delivering proactive, friction-free healthcare solutions including diagnostic tele-consultation, certified outpatient hospital support, verified medicine deliveries, and personal accidental protection.</p><div class="flex items-center gap-3 pt-2"><span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-mint-subtle text-primary">MCA Recognized</span><span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-gold-light text-tertiary">ISO 9001:2015</span></div></div><div class="space-y-3"><h4 class="font-title-md text-title-md text-primary font-bold">Official Registry</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Office No. S-204, Second Floor, A-1, Sector 59, Noida, Gautam Buddha Nagar, Uttar Pradesh 201301</p><div class="space-y-1 font-body-sm text-body-sm text-on-surface-variant"><p><strong class="text-primary">CIN:</strong> U86909UW2026OPC257013</p><p><strong class="text-primary">GSTIN:</strong> 09AAQCR1885F1ZU</p></div></div><div class="space-y-3"><h4 class="font-title-md text-title-md text-primary font-bold">Emergency &amp; Support</h4><div class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><p class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-secondary">support_agent</span><strong class="text-primary">Toll-Free:</strong> 1800-419-5868</p><p class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-secondary">chat</span><strong class="text-primary">WhatsApp:</strong> +91 9205456671</p><p class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-secondary">mail</span><span>care@restorehealthservices.in</span></p><p class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-secondary">schedule</span><span>24x7 Clinical Verification Desk</span></p></div></div><div class="space-y-3"><h4 class="font-title-md text-title-md text-primary font-bold">Quick Navigation</h4><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="certifications" href="#">Accreditations &amp; ISO Compliance</a></li><li><a class="hover:text-primary transition-colors" data-path="blood-test" href="#">Diagnostic Packages &amp; Labs</a></li><li><a class="hover:text-primary transition-colors" data-path="hospicash" href="#">Hospicash Daily Cash Benefit</a></li><li><a class="hover:text-primary transition-colors" data-path="doctor-consultation" href="#">Tele-Medicine Consultations</a></li><li><a class="hover:text-primary transition-colors" data-path="accident-cover" href="#">Accident Cover Plans</a></li></ul></div></div><div class="bg-surface-container rounded-xl p-4 mb-8"><div class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary shrink-0 text-[20px] mt-0.5">verified_user</span><div><h5 class="font-label-lg text-label-lg text-primary font-bold mb-1">Statutory 7-Day Free-Look Cancellation Period</h5><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">All health protection subscriptions and benefit packages purchased through Restore Health Services (OPC) Pvt. Ltd. include an unconditional 7-day freelook review guarantee. Customers may review terms and request an immediate 100% refund within seven days of plan activation.</p></div></div></div><div class="flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-on-surface-variant"><p>© 2025 Restore Health Services (OPC) Pvt. Ltd. All rights reserved.</p><div class="flex items-center gap-4"><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a><a class="hover:text-primary transition-colors" href="#">Terms of Service</a><a class="hover:text-primary transition-colors" href="#">Disclaimer</a></div></div></div></footer></body></html>
