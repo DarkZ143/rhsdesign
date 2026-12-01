@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState, type FormEvent } from "react";
 import { Icon } from "@/components/icon";
 import { companyInfo, type MembershipPlan } from "@/lib/site-content";
+import { MEMBERSHIP_TERMS_VERSION, membershipTerms } from "@/lib/membership-terms";
 
 type PaymentMethod = "debit-card" | "credit-card" | "upi";
 type CheckoutResult = {
@@ -20,41 +21,6 @@ const paymentMethods: { id: PaymentMethod; title: string; mark: string }[] = [
   { id: "debit-card", title: "Debit card", mark: "DC" },
   { id: "credit-card", title: "Credit card", mark: "CC" },
   { id: "upi", title: "UPI", mark: "UPI" },
-];
-
-const membershipTerms = [
-  {
-    title: "1. Membership period and issue",
-    body: "These plans are annual memberships. The membership start and end dates, covered members and final benefits must match the membership schedule issued for the selected plan.",
-  },
-  {
-    title: "2. Benefits and service limits",
-    body: "Doctor consultations, diagnostics, medicine services, Hospicash and personal accident benefits are available only where included in your selected membership schedule. Eligibility, usage limits, exclusions, provider availability and claim conditions vary by plan and service partner. Review the written schedule before purchase.",
-  },
-  {
-    title: "3. Price and tax",
-    body: "The displayed plan price is before GST. This checkout adds 5% GST and shows the payable total before you continue. Custom memberships are quoted separately; no payment is accepted until a quote and its schedule are confirmed.",
-  },
-  {
-    title: "4. Cancellation and refund",
-    body: "Under the published Cancellation and Refund Policy, once a policy has been issued it cannot be cancelled and its premium is not refunded. The stated reason is that the applicable amount is transferred to the service partner after issue. Contact the team before purchase or issue if you have questions.",
-  },
-  {
-    title: "5. Healthcare and service availability",
-    body: "Website information is not medical advice or a substitute for diagnosis or treatment. Services depend on location, eligibility and partner availability. In a medical emergency, contact an appropriate emergency healthcare provider.",
-  },
-  {
-    title: "6. Demo payment on this checkout",
-    body: "Debit card, credit card and UPI are currently simulated choices. No card number, UPI PIN or bank credential is requested, and no money is collected. A successful demo creates a demo order reference only; it does not activate insurance, policy cover or a real paid membership.",
-  },
-  {
-    title: "7. Order reference and email",
-    body: "A demo order ID is generated after the simulated payment step. It is also shown as the demo membership reference. A demo confirmation email is sent only when the site owner has configured email delivery; otherwise the result stays on screen.",
-  },
-  {
-    title: "8. Other terms",
-    body: "These membership notes supplement the website Terms and Conditions and the published Cancellation and Refund Policy. If a detail is not listed here, ask the care team for the approved membership schedule before purchase.",
-  },
 ];
 
 function formatRupees(amount: number) {
@@ -125,7 +91,7 @@ export function MembershipCheckout({ plan }: { plan: MembershipPlan }) {
           phone: String(formData.get("phone") || ""),
           paymentMethod,
           termsAccepted,
-          termsVersion: "membership-terms-v1",
+          termsVersion: MEMBERSHIP_TERMS_VERSION,
         }),
       });
       const payload = await response.json();

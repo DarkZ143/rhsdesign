@@ -1,21 +1,12 @@
-import { Icon } from "@/components/icon";
-import { companyInfo } from "@/lib/site-content";
+import { CareTeamChat } from "@/components/care-team-chat";
+import { LUCKY_AI_LANGUAGE_STORAGE_KEY } from "@/lib/localization/app_language";
+import { RhsLanguageProvider } from "@/lib/localization/app_language_provider";
+import { companyInfo, plans } from "@/lib/site-content";
 
 export function FloatingSupport() {
   return (
-    <a
-      className="floating-support"
-      href={companyInfo.whatsapp}
-      target="_blank"
-      rel="noreferrer"
-      aria-label="Chat with the Restore Health Services care team on WhatsApp"
-    >
-      <span className="floating-support-icon"><Icon name="chat" /></span>
-      <span className="floating-support-copy">
-        <small>CARE TEAM</small>
-        <strong>Chat with us</strong>
-      </span>
-      <Icon name="arrow" className="floating-support-arrow" />
-    </a>
+    <RhsLanguageProvider updateDocumentLanguage={false} storageKey={LUCKY_AI_LANGUAGE_STORAGE_KEY}>
+      <CareTeamChat plans={plans} whatsapp={companyInfo.whatsapp} />
+    </RhsLanguageProvider>
   );
 }

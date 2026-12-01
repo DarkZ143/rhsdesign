@@ -123,10 +123,14 @@ function ContactPage() {
 
 export function ServicePage({ service }: { service: ServiceContent }) {
   const serviceGuide = service.guide;
+  const isAccidentCover = service.slug === "personal-accident-covered";
 
   return (
-    <main id="main-content" className="inner-page">
-      <section className="inner-hero">
+    <main
+      id="main-content"
+      className={isAccidentCover ? "inner-page service-detail-page accident-cover-page" : "inner-page service-detail-page"}
+    >
+      <section className={isAccidentCover ? "inner-hero accident-cover-hero" : "inner-hero"}>
         <div className="site-container inner-hero-grid">
           <div className="inner-hero-copy">
             <div className="breadcrumbs">
@@ -148,11 +152,19 @@ export function ServicePage({ service }: { service: ServiceContent }) {
                 Talk to our team
               </Link>
             </div>
+            {isAccidentCover && (
+              <div className="accident-cover-highlights" aria-label="Accident cover details to review">
+                <span><Icon name="check" />Eligibility varies by plan</span>
+                <span><Icon name="check" />Check limits and exclusions</span>
+              </div>
+            )}
           </div>
           <div
             className={
               service.photo
-                ? "service-hero-visual has-photo"
+                ? isAccidentCover
+                  ? "service-hero-visual has-photo accident-cover-visual"
+                  : "service-hero-visual has-photo"
                 : service.slug === "certificate"
                   ? "service-hero-visual has-certificate"
                   : "service-hero-visual"
@@ -180,6 +192,9 @@ export function ServicePage({ service }: { service: ServiceContent }) {
                   preload
                 />
                 <div className="service-photo-shade" aria-hidden="true" />
+                {isAccidentCover && (
+                  <span className="accident-photo-tag"><Icon name="hospital" /> HOSPITAL RECOVERY</span>
+                )}
                 {service.photo.source && service.photo.photographer && (
                   <a
                     className="service-photo-credit"
@@ -207,12 +222,22 @@ export function ServicePage({ service }: { service: ServiceContent }) {
         </div>
       </section>
 
-      <section className="section service-detail-section">
+      <section className={isAccidentCover ? "section service-detail-section accident-cover-details" : "section service-detail-section"}>
         <div className="site-container">
           <Reveal className="section-heading centered">
-            <span className="eyebrow">WHAT YOU CAN EXPECT</span>
-            <h2>Support at every <span>step.</span></h2>
-            <p>We make it easier to understand the service and get help when you need it.</p>
+            {isAccidentCover ? (
+              <>
+                <span className="eyebrow">WHAT TO CHECK FIRST</span>
+                <h2>Know the details before you choose.</h2>
+                <p>Review covered members, benefits and claim conditions in the written schedule.</p>
+              </>
+            ) : (
+              <>
+                <span className="eyebrow">WHAT YOU CAN EXPECT</span>
+                <h2>Support at every <span>step.</span></h2>
+                <p>We make it easier to understand the service and get help when you need it.</p>
+              </>
+            )}
           </Reveal>
           <div className="service-feature-grid">
             {service.features.map((feature, index) => (
@@ -230,7 +255,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
       </section>
 
       {serviceGuide && (
-        <section className="section service-guide-section">
+        <section className={isAccidentCover ? "section service-guide-section accident-cover-guide" : "section service-guide-section"}>
           <div className="site-container">
             <Reveal className="section-heading section-heading-row">
               <div>
@@ -264,8 +289,8 @@ export function ServicePage({ service }: { service: ServiceContent }) {
         </section>
       )}
 
-      {(service.slug === "hospicase" || service.slug === "personal-accident-covered") && (
-        <section className="site-container policy-callout">
+      {(service.slug === "hospicase" || isAccidentCover) && (
+        <section className={isAccidentCover ? "site-container policy-callout accident-cover-policy" : "site-container policy-callout"}>
           <span className="policy-callout-icon"><CareIcon name="shield" /></span>
           <div>
             <strong>Please review the plan terms before purchase.</strong>
@@ -309,11 +334,11 @@ export function ServicePage({ service }: { service: ServiceContent }) {
           <div className="final-cta-icon"><CareIcon name={service.icon} /></div>
           <div>
             <span className="eyebrow eyebrow-light">HERE TO HELP</span>
-            <h2>Want to know if this is right for you?</h2>
-            <p>Talk with our team about availability, eligibility and next steps.</p>
+            <h2>{isAccidentCover ? "Questions before choosing a cover?" : "Want to know if this is right for you?"}</h2>
+            <p>{isAccidentCover ? "Talk with our team about eligibility, benefits and the policy details to review." : "Talk with our team about availability, eligibility and next steps."}</p>
           </div>
           <Link href="/services/contact-us" className="button button-mint">
-            Contact our team <Icon name="arrow" />
+            {isAccidentCover ? "Ask about accident cover" : "Contact our team"} <Icon name="arrow" />
           </Link>
         </Reveal>
       </section>

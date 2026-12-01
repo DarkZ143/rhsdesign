@@ -299,25 +299,25 @@ export const servicePages: ServiceContent[] = [
     summary:
       "Explore personal accident cover options and understand the benefits, eligibility and terms before choosing a plan.",
     icon: "shield",
-    facts: ["Personal accident cover", "Plan support", "Clear terms"],
+    facts: ["Eligible members", "Benefit limits", "Claim steps"],
     photo: {
       src: "/accident-hospital-care.png",
       alt: "An accident patient recovering in a hospital bed with a bandaged arm and a supportive doctor and family",
     },
     features: [
       {
-        title: "Understand your cover",
-        body: "Review the benefits, exclusions and eligibility that apply to each plan.",
+        title: "Confirm who is covered",
+        body: "Check the covered members and eligibility rules listed in the policy schedule.",
         icon: "check",
       },
       {
-        title: "Help when you need it",
-        body: "Speak with the support team for guidance about your plan and next steps.",
+        title: "Understand the benefits",
+        body: "Review benefit amounts alongside limits, exclusions and plan conditions before choosing.",
         icon: "heart",
       },
       {
-        title: "Straightforward information",
-        body: "Get clear answers before you decide whether a plan is right for you.",
+        title: "Know the claim steps",
+        body: "Ask which documents and steps apply so you know how to contact support if an accident occurs.",
         icon: "clock",
       },
     ],
